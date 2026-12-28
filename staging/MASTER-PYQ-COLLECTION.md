@@ -158,3 +158,6 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - School-board and open-school inventory expanded to 26 entries. Added NIOS public previous-paper indexes (2012–2015 and October 2023 subject PDFs), CGBSE PARAKH 2025–26 models, and UPMSP subject-wise question banks. NIOS current centre-only password-protected exam papers remain excluded.
 
 - Assam source audit now includes actual ASSEB Division-I HSLC papers (2024/2025 English, Maths, Social Science) plus SLRC Grade-IV 2024 Paper-I/II Sets A–F and Special Assam TET 2026 LPT/UPT Sets A–F, each with official final-key links. These are source leads only; no new questions imported.
+
+## National exam authority inventory
+- Structured 25-authority inventory: `staging/NATIONAL-EXAM-SOURCE-INVENTORY.csv`. It records central recruitment/entrance bodies, school boards and selected State PSCs, classifies actual papers vs sample/model vs answer-key-only/candidate-only sources, and flags reuse restrictions. It is a discovery inventory, not an import count.
