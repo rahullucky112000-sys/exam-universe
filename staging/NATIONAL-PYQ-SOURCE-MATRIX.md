@@ -258,3 +258,43 @@ This pass rechecked the live official index pages. The following are source-inde
 - JPSC: official previous-paper interface confirmed; dynamic listing not enumerated; official key examples confirmed.
 - CGPSC: official archive route identified; amended keys confirmed through official press material, but per-paper question PDFs still need direct capture.
 - No source-page, key-PDF or archive-entry count is added to the imported-question total.
+
+
+## Assam, West Bengal, Haryana and Gujarat PSC — discovery audit, 28 December 2026
+
+### Assam Public Service Commission (APSC)
+- Official question-paper archive route: https://apsc.nic.in/questions_2023.php
+- Official answer-key route: https://apsc.nic.in/answer_keys.php
+- A current third-party index points to APSC's own PDF files and reports a 2023–2025 collection of CCE Prelims and Mains papers plus departmental recruitment papers. This is a discovery index; canonical URLs must be captured from the official APSC archive for each paper.
+- Reported coverage includes CCE Mains 2025 Essay and GS-I to GS-V, CCE Prelims 2025/2024/2023, and recruitment papers. Another index reports 237 official PDFs across 72 exams/posts; this is not independently reconciled here and must not be counted as project imports.
+- APSC answer-key route has separate answer-key postings. Search index says CCE 2023–2025 papers have provisional keys; check whether a final key supersedes each provisional key.
+- APSC's 2018 notice on model papers explicitly distinguishes APSC model papers from UPSC previous papers it linked as pattern guidance. Keep those classifications separate.
+- Import rule: capture the exact official PDF, exam cycle, post, paper, language, date, set, and final-key status. No APSC questions imported in this audit.
+
+### West Bengal Public Service Commission (WBPSC)
+- Official previous-year question-paper route: https://psc.wb.gov.in/previous_year_question_paper.jsp
+- Official general question-paper page: https://psc.wb.gov.in/question_paper.jsp
+- The official page is indexed with Previous Years Question Paper and Answer Key navigation, but the currently parsed departmental-question-paper table returned no rows and the page also displayed a login/captcha panel. Do not infer that there are no archived papers.
+- National Digital Library of India (IIT Kharagpur) catalogue lists WBCS papers supplied by WBPSC: Prelims 2015–2022 (specific years 2015–2019, 2021, 2022) and Mains compulsory/optional papers for several of 2018–2022. NDLI is an institutional discovery host; preserve WBPSC as content provider and check the exact item licence/access terms.
+- Third-party indexes also identify a WBPSC 2024 prelims paper with answer sourced from official key, but the actual official PDF and key need to be matched before any record import.
+- Import rule: use official WBPSC paper and final key when accessible; NDLI may be used for discovery and retrieval only after its item-level rights/access conditions are checked. No WBPSC questions imported in this audit.
+
+### Haryana Public Service Commission (HPSC)
+- Official portal: https://hpsc.gov.in/
+- Search did not establish a stable, complete official previous-question-paper archive route in this pass. The portal publishes recruitment notices, exam schedules and results; question paper/answer-key availability may be notice-specific.
+- Do not use third-party PDFs as official HPSC PYQ without matching the original HPSC notice/file. Capture the exact advertisement, post, exam date, paper/series, and provisional/final key if found.
+- Status: official portal identified; comprehensive PYQ archive not verified. No HPSC questions imported.
+
+### Gujarat Public Service Commission (GPSC)
+- Official portal: https://gpsc.gujarat.gov.in/
+- Official paper/key route is described as advertisement-specific: open the relevant advertisement/exam entry and check its Question Paper, Provisional Key and Final Key attachments. A stable archive page with a complete historic paper inventory was not independently parsed in this pass.
+- Third-party discovery sources identify 2021 Gujarat Administrative/Gujarat Civil Services Prelims Paper I and II question papers attached to provisional keys, and a 2020 mains paper set. These are leads only until the exact GPSC-hosted attachments and final keys are captured.
+- Some third-party solved archives claim 2023–2026 prelims coverage; do not use their question transcriptions as official records without the original official file.
+- Import rule: capture advertisement number, exam stage, subject, exam date, language, paper set and final-key status. No GPSC questions imported in this audit.
+
+### Audit outcome
+- APSC: official archive and key routes identified; recent official PDF inventory surfaced through an index but needs direct per-file validation.
+- WBPSC: official archive route identified; NDLI institutional catalogue gives historical year coverage; official portal currently requires further direct inspection.
+- HPSC: official portal found; archive not verified.
+- GPSC: official portal and advertisement-specific paper/key workflow identified; no complete official archive inventory verified.
+- No new question records imported. Third-party index counts and NDLI catalogue entries are not Exam Universe imported questions.
