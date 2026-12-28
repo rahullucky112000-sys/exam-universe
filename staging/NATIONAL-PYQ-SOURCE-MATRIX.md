@@ -543,3 +543,28 @@ This pass rechecked the live official index pages. The following are source-inde
 - CUET (UG) 2024: NTA's 25 July 2024 notice says final keys were uploaded date-wise, subject-wise and medium-wise; the 19 July retest notice says provisional keys and question papers with recorded responses were made available to candidates for challenge. Keep retest and original exam dates separate, and do not treat the final-key PDF as the question paper.
 - NTA's source-specific copyright permission remains limited to accurate, attributed study reuse of NTA-owned material, not sale or representation as current NTA content. For each import, preserve exact attribution “Source: National Testing Agency, Government of India”, confirm NTA ownership, and exclude third-party material/emblems.
 - Outcome: official final-key files and notices were confirmed, but this spot check did not fetch a complete publicly downloadable NEET/JEE/CUET question booklet suitable for import. No NTA question records imported in this pass; answer-key rows are not question records.
+
+
+## Assam State School Education Board (ASSEB) Division-I — school papers and recruitment booklets, 28 December 2026
+
+### School board papers — former SEBA / HSLC
+- Official ASSEB Division-I downloads: https://site.sebaonline.org/downloads/
+- The official download list includes actual HSLC question papers for 2025 and 2024 in English (C1), General Mathematics (C2) and Social Science (C4). The same list separately includes sample questions and CBSE question banks; do not classify those as Assam annual papers.
+- Official current ASSEB portal explains that ASSEB was formed by merging SEBA (Division-I) and AHSEC (Division-II): https://asseb.in/
+- Status: six actual HSLC subject/year PDF entries confirmed in official downloads index; direct file-by-file rights review and paper metadata capture remain.
+
+### State Level Recruitment Commission (SLRC) / ASSEB Division-I recruitment
+- Official Grade-IV recruitment archive: https://portal.asseb.in/recruitment/slrcg4/
+- Official Grade-IV written examination held 27 October 2024. The page lists:
+  - Paper-I for HSLC-level posts, Sets A–F, with downloadable question booklets and final answer keys.
+  - Paper-II for Class-VIII-level posts, Sets A–F, with downloadable question booklets and final answer keys.
+- Official Special Assam TET 2026 archive: https://portal.asseb.in/recruitment/spltet2026/
+- Special Assam TET written examination held 28 June 2026. The page lists:
+  - Paper-I (Lower Primary Teacher / LPT), Sets A–F, question booklets and final answer keys.
+  - Paper-II (Upper Primary Teacher / UPT), Sets A–F, question booklets and final answer keys.
+- These are actual recruitment/TET examination booklets, not school-board model papers. Each paper, set, date, level and final key is a separate paper record.
+- Status: official public booklet and final-key pages confirmed for Grade-IV 2024 and Special Assam TET 2026. Capture direct PDF URL, exact set code, language and final-key revision for each.
+- Rights: official public download does not by itself grant bulk republication rights; preserve metadata/official links until reuse terms are clear.
+
+### Import control
+- Do not count the six HSLC paper index entries, 12 recruitment booklet categories, or final-key links as imported question records. No question text was imported by this source audit.
