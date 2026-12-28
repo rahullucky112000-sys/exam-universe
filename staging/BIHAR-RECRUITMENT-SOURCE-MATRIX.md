@@ -5,24 +5,27 @@ This matrix records source discovery, not imported-question totals. Official PDF
 ## 1. Bihar Public Service Commission (BPSC)
 - Official question-booklet hub: https://bpsc.bihar.gov.in/question-booklets/
 - Official sample booklet discovered: 2023 General Studies, booklet series A, 150 questions: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/NB-2023-09-30-01-1-1.pdf
-- The official hub is the primary source for CCE and recruitment booklets. Enumerate each exam/advertisement, paper, subject, class level, date and set.
+- The official hub is the primary source for CCE and recruitment booklets. A December 2026 source audit reports recent CCE Prelims/Mains papers including 71st cycle (2025–26) and older 64th–70th cycles, plus other recruitments such as Headmaster 2024. Use the BPSC portal and each booklet's own notice/file metadata as final authority. Source discovery: https://biharexam.in/previous-year-papers/ (lines 67–73 of its page). Enumerate each exam/advertisement, paper, subject, class level, date and set.
 - Third-party discovery index reports a large BPSC archive (561 papers across 56 exams), including CCE, TRE 1.0/2.0/3.0 and other recruitments. This is an index claim only; do not count these as collected records. Verify every linked PDF on bpsc.bihar.gov.in: https://zidprep.com/previous-year-papers/
 - TRE 3.0 2024 discovery sample lists separate subject booklets across Classes 1–5, 6–8, 9–10 and 11–12. The third-party notice is a discovery aid, not a source of truth: https://linkingsky.com/Docs/BIHAR-PUBLIC-SERVICE-COMMISSION-%28BPSC%29-Update-71.pdf
 - Existing project dataset had 38 BPSC 70th CCE Re-exam 2025 Series I records. Keep them staged; re-audit each against the re-exam's own final answer key and source, not the original 13-Dec-2024 70th CCE key.
 
 ## 2. Bihar Staff Selection Commission (BSSC)
 - Official portal: https://bssc.bihar.gov.in/
+- A December 2026 source audit reports 19 official BSSC files from 2016–2026, including Office Attendant (2024–26), Welfare Organiser/LDC and Field Assistant (2025), Graduate Assistant Teacher and Junior Engineer (2016). Some 2026 files are one-page answer keys, not question booklets. Inter Level and Graduate Level combined-exam papers were not found as official releases in this audit. Source discovery/index: https://previousyearquestions.app/bssc/ ; overview: https://biharexam.in/previous-year-papers/ . Verify each PDF directly on bssc.bihar.gov.in.
 - Search official notices, question paper and answer-key sections by advertisement and exam cycle.
 - Do not label coaching-site recall sets as official papers. Capture only original official files or record memory-based status explicitly.
 
 ## 3. Central Selection Board of Constable (CSBC)
 - Official portal: https://csbc.bihar.gov.in/
-- No single permanent central archive confirmed in this discovery pass. Search each recruitment notice/cycle for question booklet and answer-key releases.
+- No permanent central archive; inspect each recruitment notice page. A December 2026 audit reports official Constable 2025 question papers for six exam dates: 16, 20, 23, 27, 30 July and 3 August 2025. Older 2012, 2014, 2017, 2021 and 1 October 2023 papers circulating on coaching sites are memory-based, not official. Source discovery: https://biharexam.in/previous-year-papers/ . Verify each notice/PDF at csbc.bihar.gov.in.
+- Search each recruitment notice/cycle for question booklet and answer-key releases.
 - For each paper, record exam date/shift, booklet/set and whether the PDF is official. Do not merge memory-based compilations with official papers.
 
 ## 4. Bihar Police Subordinate Services Commission (BPSSC)
 - Official portal: https://bpssc.bihar.gov.in/
-- Dedicated permanent previous-paper archive not confirmed in this discovery pass. Search notices and recruitment-cycle pages for publicly released booklets/keys.
+- No official previous-paper archive was found in the December 2026 source audit. Available SI papers circulate through coaching sites and may be memory-based; do not label them official PYQs. Source discovery: https://biharexam.in/previous-year-papers/ . Keep any such records in a separate memory-based dataset and identify the compiler/source.
+- Search notices and recruitment-cycle pages for publicly released booklets/keys.
 - Where no official paper is publicly released, keep third-party recalled questions separate and clearly marked.
 
 ## 5. Ingestion and review rules
@@ -33,8 +36,8 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - All processing must use ₹0 tools and services; no paid OCR, paid datasets, subscriptions or paid APIs.
 
 ## Status
-- BPSC: official hub identified; sample official 2023 booklet found; full archive enumeration pending.
-- BSSC: official portal identified; per-cycle paper discovery pending.
-- CSBC: official portal identified; per-cycle paper discovery pending.
-- BPSSC: official portal identified; per-cycle paper discovery pending.
+- BPSC: official hub and sample 2023 booklet verified; recent CCE 64th–71st cycles and multiple recruitment papers identified for enumeration; TRE 1.0/2.0/3.0 index reports 150 booklets (third-party index, official-hosted PDF links); full per-PDF inventory pending.
+- BSSC: official portal identified; 19 official files reported by source audit (2016–2026), per-PDF validation pending; combined Inter/Graduate Level papers not found officially.
+- CSBC: official portal identified; 2025 Constable papers for six dates reported as official; no permanent central archive.
+- BPSSC: official portal identified; no official PYQ archive found; circulated papers must be treated as memory-based unless an official source is located.
 - No new Bihar recruitment question records are imported by this matrix.
