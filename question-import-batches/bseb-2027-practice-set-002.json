@@ -8,7 +8,8 @@
     "basis": "Original syllabus-oriented practice aligned broadly to BSEB 2027 model-paper objective format; not copied from historical papers.",
     "source": "https://biharboardonline.com/",
     "license": "Original content by Exam Universe",
-    "historicalPYQClaims": false
+    "historicalPYQClaims": false,
+    "note": "These questions were drafted with ChatGPT assistance as original practice content; Exam Universe itself must not call an AI model or API at runtime. Review every answer and syllabus alignment before release."
   },
   "records": [
     {
@@ -971,5 +972,8 @@
       "verificationStatus": "editorial_review_required",
       "historicalPYQClaim": false
     }
-  ]
+  ],
+  "authoringMethod": "ChatGPT-assisted original draft; requires human subject-expert review",
+  "runtimeAIDependency": false,
+  "platformAIRequired": false
 }
