@@ -142,3 +142,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ## Original-practice authoring transparency
 - The 60 original BSEB practice drafts in batches 001 and 002 were drafted with ChatGPT assistance and remain subject to human subject-expert review. Their files now record `authoringMethod` and `runtimeAIDependency:false` separately.
 - This distinction preserves the project rule: the Exam Universe website/app must not call AI models, AI APIs or AI services at runtime. AI-assisted drafting does not mean an AI feature is installed in the platform. Do not label these drafts as verified until reviewed.
+
+## State school board source coverage
+- Detailed source audit: `staging/SCHOOL-BOARD-SOURCE-MATRIX.md`.
+- Structured 12-board inventory: `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`.
+- Confirmed official actual-paper archives include MBOSE (Meghalaya), MBSE (Mizoram), ASSEB Div-I (Assam), RBSE (Rajasthan), MSBSHSE (Maharashtra) and DGE Tamil Nadu (visible 2016 question bank). Official model-only or sample sources include JAC, UPMSP, MPBSE, PSEB and UBSE. GSEB's Class 9–12 question bank is school-login restricted; no bypass or automated collection.
+- No question text was imported by this audit. Model papers, actual past papers, question-bank access and entrance-exam papers remain separate categories.
