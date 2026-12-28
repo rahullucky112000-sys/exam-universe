@@ -75,18 +75,52 @@
         "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
         "Requires subject-expert editorial review before being marked fully verified."
       ]
+    },
+    {
+      "batchId": "bihar-board-physics-pyq-candidates",
+      "file": "pyq-data.js",
+      "recordsStaged": 9,
+      "sourceDataset": "BSEB Class 12 Physics 2011/2012 candidate transcription",
+      "sourceDatasetUrl": "https://biharboardquestionpaper.com/",
+      "sourceLicense": "No verified republication permission; staging/review only",
+      "attribution": "Third-party scanned paper source; original BSEB provenance not established",
+      "verificationStatus": "needs_review",
+      "learnerFacing": false,
+      "notes": [
+        "9 candidate question records exist in the PYQ data file.",
+        "Question-year and paper provenance need primary-source confirmation; answer key is not official-key verified.",
+        "Do not count as verified PYQs or publish until source rights and exact paper provenance are resolved."
+      ]
+    },
+    {
+      "batchId": "competitive-pyq-existing-bank",
+      "file": "competitive-pyq-data.js",
+      "recordsStaged": 57,
+      "sourceDataset": "CTET August 2023 Paper I Set A and BPSC 70th CCE Re-exam 2025 Series I",
+      "sourceDatasetUrl": "https://ctet.nic.in/archive/; https://bpsc.bihar.gov.in/question-booklets/",
+      "sourceLicense": "Source text is third-party transcription; primary question-text reuse permission not established",
+      "verificationStatus": "answer_key_matched_text_transcription",
+      "learnerFacing": true,
+      "notes": [
+        "19 CTET questions: third-party transcription matched to official CBSE final key.",
+        "38 BPSC 70th CCE re-exam questions: third-party transcription matched to official BPSC final key for the re-exam sitting; keep separate from the original 13-Dec-2024 sitting.",
+        "Answer-key match does not prove transcription fidelity or republication rights; source-text audit and rights review remain open."
+      ]
     }
   ],
   "totals": {
-    "recordsStaged": 120,
+    "recordsStaged": 186,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 120
+    "recordsPendingReview": 126,
+    "recordsWithOfficialAnswerKeyMatched": 57,
+    "recordsInExistingCompetitiveBank": 57,
+    "recordsInBiharPYQReviewQueue": 9
   },
   "nextSteps": [
-    "Continue expanding Class 10 and Class 12 Bihar Board 2027 subject coverage with original practice sets.",
-    "Extract historical 2011–2026 papers and record year only when the original paper confirms it.",
-    "Import large batches only from sources with clear reuse rights and provenance.",
-    "Run structural validation, duplicate checks and answer-index checks on each bulk batch; reserve full subject review for later."
+    "Continue official source inventory and record exact PDF, exam date, set and answer-key provenance.",
+    "Resolve lawful republication status and exact primary-paper provenance for all candidate PYQ transcriptions.",
+    "Keep candidate PYQ, official model paper, original practice and benchmark/legal Q&A separate.",
+    "Run schema, duplicate, answer-index and source-integrity checks across all 186 staged records before expanding imports."
   ]
 }
