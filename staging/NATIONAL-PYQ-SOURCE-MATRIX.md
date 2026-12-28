@@ -101,3 +101,35 @@ This pass rechecked the live official index pages. The following are source-inde
 - SSC candidate response-sheet access is not permission to distribute. Keep those papers out of the republished corpus unless a separate lawful reuse basis is documented.
 - Source links and metadata may be catalogued independently from question text. Every imported text record must carry a source-specific rights status.
 - No NTA or SSC question text was imported in this audit; no question-record count was increased.
+
+
+## Railway and banking exam source audit — 28 December 2026
+
+### Railway Recruitment Boards (RRB)
+- Regional official portal example: https://www.rrbcdg.gov.in/
+- Official RRB notices demonstrate post-exam candidate-only viewing windows for question papers, responses and answer keys, followed by an objection process. Examples:
+  - CEN 08/2024 Level-1: CBT held 27 Nov 2025–10 Feb 2026; question/response/key viewing window announced for 17–23 Feb 2026.
+  - CEN 02/2025 Technician Grade-I: CBT on 13 Mar 2026; question paper, responses and keys viewing window announced from 28 Mar 2026.
+  - CEN 05/2025 JE/DMS/CMA: CBT-I on 19, 20 and 25 Feb 2026; viewing window announced 5–11 Mar 2026.
+- These are candidate response/objection windows, not an open public permanent paper archive. The links may expire and may require candidate credentials.
+- Import rule: do not scrape, redistribute or publish candidate-login response sheets. Use public notices and exam pattern details for metadata; only add question text where a separate permission/licence clearly authorizes redistribution.
+- Historical parliamentary answer (2012) states RRBs then withheld answer keys to protect question-bank confidentiality. Do not treat that old policy statement as a definitive description of every current CEN; rely on each current CEN notice for its own process.
+
+### Institute of Banking Personnel Selection (IBPS)
+- Official FAQ: https://www.ibps.in/index.php/faq/
+- IBPS explicitly answers that it does not provide candidates with answer-sheet copies, question papers or right-answer/model-answer keys under its policy.
+- Official notifications and Information Handouts can provide exam pattern, sample question types and instructions. These are not actual previous-year examination papers.
+- An official 2026 RRB Officer Scale-I Information Handout is available from IBPS and includes sample/illustrative guidance; classify such content as official information-handout/sample material, not PYQ.
+- Import rule: no third-party "IBPS PYQ" should be labelled official. Candidate-recalled sets may only be considered as memory-based material if provenance and lawful reuse are independently established; otherwise author original practice questions separately.
+
+### State Bank of India (SBI)
+- Official PO careers page: https://sbi.bank.in/web/careers/probationary-officers
+- Official Junior Associate careers page: https://sbi.bank.in/web/careers/junior-associate
+- SBI's official FAQ states it does not provide answer-sheet copies, question papers or right-answer/model-answer keys under its policy.
+- Official Information Handouts / "Acquaint Yourself" booklets contain illustrative sample questions and exam instructions. Keep them in an official sample/handout collection, not the PYQ collection.
+- Import rule: no online memory-based SBI paper is to be called an official SBI PYQ. Check each handout's own terms before reproducing its sample questions.
+
+### Banking/Railway status and count discipline
+- IBPS official question-paper/answer-key policy found; SBI official non-release policy found; RRB official time-limited question/response/key notices found.
+- No actual RRB, IBPS or SBI question records imported by this audit.
+- Public notice count, handout count, response-window count and question-record count are separate measures. None of the above source discoveries increases the imported-question total.
