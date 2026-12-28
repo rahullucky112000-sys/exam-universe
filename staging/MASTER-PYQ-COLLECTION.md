@@ -1,0 +1,98 @@
+# Exam Universe — Master PYQ Collection (STAGING ONLY)
+
+**Branch:** pyq-master-collection  
+**Purpose:** Build and audit the complete legally reusable PYQ collection before any learner-facing website upload. This branch is NOT the GitHub Pages publishing branch.
+
+## Non-negotiable collection rules
+- Keep actual PYQs, official model-paper questions, and original practice questions in separate datasets.
+- A question is not a verified PYQ unless exam, year, paper/set/shift and source evidence are recorded.
+- Keep answer-key status separate from text provenance. Official final-key match is preferred.
+- Record exact source URL, source owner, paper date/year, language, set/shift, question number, subject/topic, answer source, rights/reuse basis, extraction status, duplicate fingerprint and review status.
+- Publicly viewable does not automatically mean freely republishable. Where reuse rights are unclear, preserve only bibliographic/source links and do not republish question text until permission/licence is established.
+- Do not bypass login, DRM, expiring candidate portals, rate limits, or access restrictions.
+- Do not count source pages, PDFs, question estimates or candidate dataset claims as imported question records.
+- Keep all costs at ₹0; no paid APIs, paid datasets, paid OCR or subscriptions.
+
+## Master collection lanes
+
+### A. School boards
+1. Bihar School Examination Board (BSEB) — Matric and Intermediate, all subjects, all available years and sets.
+   - Official portal: https://biharboardonline.bihar.gov.in/
+   - Matric model paper portal: https://biharboardonline.com/modelpapermatric.html
+   - Inter model paper portal: https://biharboardonline.com/modelpaperinter.html
+   - Free third-party year/subject indexes (discovery only; verify against paper): https://schools.aglasem.com/bihar-board-class-10-previous-year-question-papers/ and https://schools.aglasem.com/bihar-board-class-12-previous-year-question-papers/
+2. CBSE Class 10 and 12 — all subjects/sets/years available.
+   - https://www.cbse.gov.in/
+   - https://cbseacademic.nic.in/
+3. ICSE / ISC — source discovery and rights review required.
+   - https://cisce.org/
+4. NIOS — secondary and senior secondary.
+   - https://www.nios.ac.in/
+5. Other state boards — source discovery required board-by-board; include only sources with lawful reuse basis.
+
+### B. Bihar recruitment and state examinations
+1. BPSC — question booklets and answer keys: https://bpsc.bihar.gov.in/question-booklets/
+2. BPSSC (Bihar Police SI and related): https://bpssc.bihar.gov.in/
+3. CSBC (Bihar Police Constable and related): https://csbc.bihar.gov.in/
+4. BSSC and Bihar state recruitment examinations: https://bssc.bihar.gov.in/
+5. Bihar teacher recruitment / STET / TRE — official BPSC/BSEB notices, booklets and keys; source discovery by recruitment cycle required.
+
+### C. National competitive examinations
+1. UPSC current question papers: https://upsc.gov.in/exam-documents/question-papers/
+2. UPSC previous-paper archive: https://upsc.gov.in/archived-exam-documents/question-papers/
+3. CTET question-paper archive: https://ctet.nic.in/archive/
+4. CTET final answer keys: https://ctet.nic.in/previous-year-final-answer-key/
+5. SSC answer key and response-sheet notices: https://ssc.gov.in/home/answer-key
+6. NTA previous-year exam papers: https://nta.ac.in/Downloads
+7. UGC-NET answer keys/archive: https://ugcnet.nta.ac.in/AnswerKey.html and https://ugcnet.nta.ac.in/archive.html
+8. JEE Advanced: https://jeeadv.ac.in/
+9. Railway RRB — regional official portals and notice/response-sheet windows; access and retention conditions must be checked per exam.
+10. Defence examinations (NDA, CDS, AFCAT, Agniveer, etc.) — official recruiting body papers/keys where publicly released.
+11. Banking (IBPS, SBI, RBI, NABARD) — many circulating PYQs are memory-based; label as recalled/memory-based, never official PYQ unless an official booklet exists. Do not copy restricted exam content.
+12. Other national/state exams — add only after official source and lawful reuse review.
+
+## Additional Bihar recruitment source matrix
+- Detailed staged matrix: `staging/BIHAR-RECRUITMENT-SOURCE-MATRIX.md`.
+- BPSC official booklet hub includes CCE and recruitment examinations; a 2023 official GS booklet sample was located. A third-party index claims 561 BPSC papers across 56 exams, but this is discovery metadata only and every PDF must be verified at the BPSC domain before collection/counting.
+- BSSC, CSBC and BPSSC official portals have been added to a cycle-by-cycle discovery queue; no permanent comprehensive archive was confirmed for CSBC/BPSSC in this pass.
+
+## Verified source hubs confirmed in initial discovery
+- CTET archive lists papers for Feb 2026, Dec 2024, Jul 2024, Jan 2024, Aug 2023, Dec 2022, Dec 2021, Jan 2021, Dec 2019, Jul 2019 and Dec 2018. This is a source index, not a count of imported questions.
+- UPSC archive page reports 113 archive entries; current question paper page lists current/recent exams. Each exam and paper link still needs enumeration and reuse review.
+- NTA Downloads has a “Previous years Exam Papers” search by year, exam type and paper.
+- SSC publishes question paper cum response sheets and answer-key windows for selected exams; some links are time-limited or candidate-login restricted and are not assumed reusable.
+- BSEB class 10 and 12 third-party indexes list broad subject/year coverage; each PDF must be independently checked against provenance and rights.
+
+## Existing project records (pre-staging snapshot; not a new import)
+- Bihar PYQ JS dataset: 9 records; all currently require review (including 2011 Physics records).
+- Competitive PYQ JS dataset: 57 records previously staged (CTET 19, BPSC 38); provenance/rights and per-record answer status must be audited before publication.
+- These counts are project records only, not proof that the full paper archives have been collected.
+
+## Status ledger
+| Collection lane | Discovery status | Download/ingest | Answer verification | Rights review | Publish |
+|---|---|---|---|---|---|
+| BSEB Matric all subjects/years | In progress | Pending | Pending | Pending | Hold |
+| BSEB Intermediate all subjects/years | In progress | Partial source links; records need review | Pending | Pending | Hold |
+| CBSE 10/12 | Source hub identified | Pending | Pending | Pending | Hold |
+| ICSE/ISC | Pending | Pending | Pending | Pending | Hold |
+| NIOS | Pending | Pending | Pending | Pending | Hold |
+| BPSC | Official booklet hub identified | Partial existing records | Per-record audit | Pending | Hold |
+| BPSSC/CSBC/BSSC | Official hubs identified | Pending | Pending | Pending | Hold |
+| UPSC | Official current + archive hubs identified | Pending | Pending | Pending | Hold |
+| CTET | Official archive + key hubs identified | Partial existing records | Per-record audit | Pending | Hold |
+| SSC | Official answer-key hub identified | Access windows vary | Pending | Pending | Hold |
+| NTA/JEE/NEET/CUET/UGC-NET | Official downloads/key hubs identified | Pending | Pending | Pending | Hold |
+| Railway RRB | Official regional hubs to enumerate | Pending | Pending | Pending | Hold |
+| Banking/insurance | Official disclosure varies; memory-based material separated | Pending | Pending | Pending | Hold |
+| Other state/central exams | To enumerate | Pending | Pending | Pending | Hold |
+
+## Next collection sequence
+1. Enumerate BSEB all subjects, classes and years; capture source PDF links and metadata only first.
+2. Enumerate Bihar recruitment bodies and exam cycles.
+3. Enumerate UPSC, CTET, SSC and NTA official paper/answer-key listings.
+4. Enumerate RRB and other national/state bodies.
+5. Download only freely accessible sources; check rights before text republication.
+6. Extract, normalize, deduplicate and verify questions into staging datasets.
+7. Run a full audit; only then merge approved records to the website branch in one planned publication.
+
+**Current state: source inventory initialized; no new question records imported by this staging document.**
