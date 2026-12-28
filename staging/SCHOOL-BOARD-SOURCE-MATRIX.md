@@ -146,3 +146,37 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - These files are labelled SSLC Model Question Paper / Summative Assessment III, not historical public board examination papers. Class tests, summative assessments, model papers and actual SSLC public examination PYQs must remain separate.
 - Status: free public question bank and model/assessment papers confirmed; actual historical SSLC public exam papers not confirmed in this pass.
 - Rights: inspect item-level licence/attribution; public viewing does not automatically permit bulk republication.
+
+
+## 19. West Bengal Council of Higher Secondary Education (WBCHSE)
+- Official Download Centre: https://wbchse.wb.gov.in/download-centre/
+- The download centre has filters for Academics, Examination, Forms, General and Question Pattern. Current indexed items include Semester III question patterns, statistics model question papers and question-bank entries; these are not automatically annual H.S. examination PYQs.
+- Official subject-wise model-question-paper books page: https://wbchse.wb.gov.in/council-publications/subject-wise-model-question-paper-books/
+- Status: official question-pattern, question-bank and model-paper resources confirmed; public historical annual question-paper archive not confirmed in this audit.
+- Rights: some printed model-paper books are sold; no bulk republication rights assumed.
+
+## 20. Board of Secondary Education, Odisha (BSE Odisha)
+- Official board: https://www.bseodisha.ac.in/
+- Official 2019 Annual HSC scoring key PDF: https://www.bseodisha.ac.in/images12/FINAL_ANNUL_HSC_SCORINGKEY2019.pdf
+- The scoring key confirms subject-code and Set A/B/C/D answer mapping for the 2019 Annual High School Certificate Examination. It is an answer key only; it is not the question paper and must not be used to reconstruct missing question text.
+- Official assessment pattern notification: https://bseodisha.ac.in/images12/Assessment-Pattern-for-2023-24-and-onwards.pdf
+- Status: official answer-key and assessment-pattern files confirmed; public question-paper archive still needs separate verification.
+
+## 21. Council of Higher Secondary Education, Odisha (CHSE Odisha)
+- Official board: https://chseodisha.nic.in/
+- Public search surfaced question-bank route/query and examination notices, but no stable, publicly downloadable archive of annual AHSE question-paper PDFs was confirmed.
+- Official notices state that some internal assessment/project question papers are set by individual subject teachers/schools. Those school-level papers are not official CHSE annual exam PYQs.
+- Status: official portal and question-bank lead identified; public historical annual paper inventory pending.
+
+## 22. Board of Intermediate Education, Andhra Pradesh (BIEAP)
+- Official portal: https://bie.ap.gov.in/
+- Official Question Papers route: https://bie.ap.gov.in/papers
+- The official portal navigation exposes a Question Papers service, but the dynamic route could not be enumerated in this pass.
+- Status: official paper route identified; year/subject PDF inventory and public access status pending.
+
+## 23. Directorate of Government Examinations, Telangana
+- Official portal: https://bse.telangana.gov.in/
+- Official SSC links/services page: https://bse.telangana.gov.in/SSC_links.aspx
+- Current public page snapshot primarily exposes examination notices, results, hall tickets, and administrative services; no stable public previous-paper archive was confirmed.
+- Status: official portal confirmed; no public question-paper archive confirmed in this pass.
+
