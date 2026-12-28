@@ -161,3 +161,6 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 ## National exam authority inventory
 - Structured 25-authority inventory: `staging/NATIONAL-EXAM-SOURCE-INVENTORY.csv`. It records central recruitment/entrance bodies, school boards and selected State PSCs, classifies actual papers vs sample/model vs answer-key-only/candidate-only sources, and flags reuse restrictions. It is a discovery inventory, not an import count.
+
+
+- Latest school-board audit expansion (28 December 2026): Delhi DoE CBSE Main/Compartment paper mirror (2017–2020), HPBOSE official model-paper page (Classes 3–12), TBSE Class XII official model-paper PDF (2020–21), and JKBOSE official portal/model-question-bank leads. Delhi's mirrored CBSE papers must be deduplicated against CBSE; DoE practice papers, HPBOSE/TBSE models and JKBOSE question banks are not automatically actual PYQs. Detailed evidence is in `staging/SCHOOL-BOARD-SOURCE-MATRIX.md` and `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`. No question text was imported by this discovery update.
