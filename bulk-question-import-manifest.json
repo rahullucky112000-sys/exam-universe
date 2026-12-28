@@ -1,0 +1,109 @@
+{
+  "project": "Exam Universe",
+  "phase": "bulk-question-import",
+  "targetQuestions": 1000000,
+  "longTermTargetQuestions": 30000000,
+  "aiFree": true,
+  "upfrontCostINR": 0,
+  "focus": "large licensed datasets; Bihar Board 2027 work paused",
+  "createdAt": "2026-12-28",
+  "policy": [
+    "Do not count a dataset's claimed total as imported records.",
+    "Only count records after actual file ingestion and structural validation.",
+    "Preserve source URL, dataset license, attribution, source ID and original language.",
+    "Do not label benchmark/training data as verified exam PYQs.",
+    "Do not publish medical/legal/specialist advice as exam answers without domain review.",
+    "Use free public downloads only; no paid APIs, subscriptions or gated datasets without approval."
+  ],
+  "candidates": [
+    {
+      "id": "stackmathqa",
+      "name": "StackMathQA",
+      "url": "https://huggingface.co/datasets/math-ai/StackMathQA",
+      "sourceRepo": "https://github.com/yifanzhang-pro/StackMathQA",
+      "license": "CC-BY-4.0",
+      "claimedRecords": "1.6M curated default; 1.9M+ full 1-question/1-answer",
+      "format": "Hugging Face dataset; Q/A/meta",
+      "language": "English",
+      "subjects": [
+        "Mathematics",
+        "Statistics",
+        "Physics"
+      ],
+      "status": "candidate_needs_schema_and_license_review",
+      "notes": "Large but not exam-specific MCQ; Stack Exchange answers may vary in quality. Dataset repository lists CC-BY-4.0; preserve attribution and verify upstream item-level terms."
+    },
+    {
+      "id": "multi-subject-mcq-training-pool",
+      "name": "Multi-subject MCQ Training Pool",
+      "url": "https://huggingface.co/datasets/Emulated-Inc/multi-subject-mcq-training-pool",
+      "license": "CC-BY-SA-4.0",
+      "claimedRecords": "349k train rows",
+      "format": "Parquet; question, choices, answerKey",
+      "language": "English plus listed language metadata",
+      "subjects": [
+        "Science",
+        "History",
+        "Philosophy",
+        "Business",
+        "Economics",
+        "Law",
+        "Quantitative reasoning"
+      ],
+      "status": "candidate_needs_provenance_review",
+      "notes": "Dataset card says aggregated from eight public datasets and laid out twice; investigate duplicates and underlying source licenses before import."
+    },
+    {
+      "id": "bhashabench-multi",
+      "name": "BhashaBench-Multi",
+      "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+      "license": "CC-BY-4.0",
+      "claimedRecords": "1M–10M size band; exact usable unique count not confirmed",
+      "format": "Parquet MCQ and translated fields",
+      "language": "22 Indian languages plus English",
+      "subjects": [
+        "16 subject domains; includes specialist Ayurveda/health-related content"
+      ],
+      "status": "candidate_needs_scope_and_quality_review",
+      "notes": "Large multilingual Indian dataset; sample includes specialist Ayurveda material and translations. Filter by subject and language; do not assume all rows are school-exam suitable."
+    },
+    {
+      "id": "milu",
+      "name": "MILU",
+      "url": "https://huggingface.co/datasets/ai4bharat/MILU",
+      "license": "CC-BY-4.0",
+      "claimedRecords": "79,617 MCQs",
+      "format": "Parquet",
+      "language": "11 Indic languages including Hindi",
+      "subjects": [
+        "41 subjects across STEM, humanities, social sciences and governance"
+      ],
+      "status": "gated_access_request_required",
+      "notes": "Public page but file access requires agreeing to dataset conditions and access approval. Not counted until access is granted."
+    },
+    {
+      "id": "exams-qa",
+      "name": "EXAMS multilingual school exam dataset",
+      "url": "https://github.com/mhardalov/exams-qa",
+      "license": "CC-BY-SA-4.0",
+      "claimedRecords": "24k+ high-school exam questions; configurations may overlap",
+      "format": "Multilingual exam QA",
+      "language": "16 languages",
+      "subjects": [
+        "Mathematics",
+        "Biology",
+        "History",
+        "Geography",
+        "other school subjects"
+      ],
+      "status": "candidate_needs_format_and_language_review",
+      "notes": "School-exam oriented, but not India-specific; content includes Wikipedia passages. Deduplicate overlapping configurations."
+    }
+  ],
+  "counts": {
+    "target": 1000000,
+    "actuallyImportedFromNewBulkDatasets": 0,
+    "verified": 0,
+    "publishedFromNewBulkDatasets": 0
+  }
+}
