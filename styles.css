@@ -140,3 +140,19 @@ body.dark .group-post{background:#302a43}body.dark .social-ideas span{background
 /* Offline connection notice */
 .connection-status{position:sticky;top:72px;z-index:4;padding:9px 16px;text-align:center;background:#fff1d6;color:#754600;border-bottom:1px solid #f1d49c;font-size:13px;font-weight:700}.connection-status[hidden]{display:none}body.dark .connection-status{background:#493716;color:#ffe0a0;border-color:#765821}
 @media(max-width:700px){.connection-status{top:64px;font-size:12px}}
+
+/* Separate page layouts */
+body[data-page="home"] main>section:not(.hero):not(#features),
+body[data-page="exams"] main>section:not(#exams),
+body[data-page="practice"] main>section:not(#practice),
+body[data-page="mock"] main>section:not(#mock-test),
+body[data-page="grammar"] main>section:not(#learning),
+body[data-page="library"] main>section:not(#library),
+body[data-page="features"] main>section:not(#features),
+body[data-page="profile"] main>section:not(#profile),
+body[data-page="community"] main>section:not(#community),
+body[data-page="reviews"] main>section:not(#reviews){display:none!important}
+body[data-page] .bottom-nav a.active{background:linear-gradient(145deg,#eee8ff,#ffeaf4);color:#674bc5}
+body.dark[data-page] .bottom-nav a.active{background:#40335f;color:#fff}
+@media(min-width:721px){header nav{gap:10px;font-size:11px}header nav a{padding:6px 2px}}
+@media(max-width:720px){header nav{max-height:75vh;overflow:auto}}
