@@ -1,4 +1,4 @@
-const CACHE="exam-universe-v13";
+const CACHE="exam-universe-v14";
 const FILES=["./index.html","./exams.html","./practice.html","./mock-test.html","./grammar.html","./library.html","./features.html","./profile.html","./community.html","./reviews.html","./books.html","./question-bank.html","./guess-papers.html","./model-papers.html","./previous-papers.html","./gk-gs.html","./current-affairs.html","./exam-preparation.html","./premium.html","./game.html","./styles.css","./app.js","./manifest.webmanifest","./assets/exam-universe-icon.svg","./learning.js","./profile.js","./social.js","./assets/learning-starter-hi-en.txt"];
 
 self.addEventListener("install",event=>{
