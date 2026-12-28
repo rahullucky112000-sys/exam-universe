@@ -446,3 +446,46 @@ This pass rechecked the live official index pages. The following are source-inde
 - Mizoram: official old-question indexes expose extensive recent General, Non-Gazetted and departmental paper categories.
 - Arunachal: official historical index identified; recent candidate QAB access is time-limited and credential-restricted.
 - No new question text was imported. Source-page rows, exam-year links, answer-key entries and candidate-only booklets are not question records. All reuse remains subject to source-specific rights review.
+
+
+## Tripura, Jammu & Kashmir and Union Territory paper archives — 28 December 2026
+
+### Tripura Public Service Commission (TPSC)
+- Official portal: https://tpsc.tripura.gov.in/
+- Official-domain question booklet example: https://tpsc.tripura.gov.in/sites/default/files/sip-p-ii.pdf
+- The official booklet is marked “OLD QUS PAPER” and “NOT FOR SALE”; it is a Tripura Police Service/Sub-Inspector Paper-II booklet with a printed 2019 code. Capture the exact post, paper, date and series from the full PDF before treating it as a specific recruitment PYQ.
+- Official-domain final answer-key examples include TCS & TPS Grade-II 2016–17 Prelims (exam held 10 Sep 2017, Booklet Series C) and TFS Grade-II 2020–21 Prelims (exam held 10 Jan 2021, series-specific keys A–D). These are keys, not the corresponding question booklets; do not reconstruct missing paper text from them.
+- NDLI institutional catalogue lists a TPSC-provided TCS/TPS Grade-II Preliminary 2019 General Studies paper with access restriction marked Open. This is useful discovery evidence; retain TPSC as content provider and check item-level reuse terms.
+- A third-party summary reports that TPSC's Old Question Paper page mainly holds in-service departmental exams, while recruitment exams may have final answer keys only. Treat that distinction as a lead to verify directly on TPSC; do not generalize from a secondary index.
+- Import rule: separate recruitment question booklets, in-service departmental papers and final answer keys. No Tripura question records imported by this audit.
+
+### Jammu and Kashmir Public Service Commission (JKPSC)
+- Official previous-question-paper archive: https://jkpsc.nic.in/static/forms/Old_questionPapers.html
+- Official archive exposes Combined Competitive (Preliminary) Examination GS-I and GS-II papers for 2025, 2024, 2023, 2022 and 2021, plus a 2018 combined competitive prelims entry.
+- Other listed competitive papers include Prosecuting Officer Prelims 2022 Papers I/II, Prosecuting Officer 2021 Papers I/II and Mains, J&K Civil Services Judicial, Assistant Director (Statistics), Range Officer Soil Conservation 2020 and Assistant Conservator of Forest 2018.
+- Separate categories include screening tests and departmental examinations (SATC, SAC/FC, accounts, probationers, revenue, labour and other courses). Do not mix departmental tests with public recruitment PYQs.
+- Official home page exposes Previous Question Papers and Answer Keys navigation. Match each paper to its own key and set; preserve deleted questions and key revisions.
+- Status: official paper archive and multiple year/stage records confirmed. No JKPSC question records imported; reuse rights still require review.
+
+### Government of Puducherry — Department of Personnel and Administrative Reforms (DP&AR)
+- Official Question Paper Archive: https://dpar.py.gov.in/Archives/Question_Paper/Question.htm
+- Archive lists 24 categories of competitive/direct-recruitment and departmental examinations. Visible examples include LDC/UDC direct recruitment (2012, 2015, 2023), Assistant LDCE (1991, 1997, 2023–2026), UDC LDCE (2014, 2023, 2025), Police Constable Paper I/II in English-Tamil, English-Malayalam and English-Telugu, Accounts Tests, Judicial Test, Labour Test, Health Department test, Engineering/Electricity test, Agriculture test, Home Guard 2024, Enforcement Assistant 2023 and Jail Test.
+- Official-domain PDF example: https://dpar.py.gov.in/Archives/Question_Paper/CE/LDCE_Asst_2025.pdf — Assistant LDCE 2025 Paper I (Noting, Drafting and Precis Writing), exam held 27 July 2025, 2 hours, 100 marks.
+- Official-domain PDF example: https://dpar.py.gov.in/Archives/Question_Paper/CE/LDCE_UDC_27.07.2025.pdf — UDC LDCE 2025 Paper II, exam held 27 July 2025.
+- Official-domain 2024 Assistant LDCE Paper II also surfaced; record its held date from the booklet itself, not the upload date.
+- The Government portal separately hosts a Deputy Tahsildar 2005 recruitment paper notice and a D.E.O. recruitment page with 2000 and 2005 question booklets.
+- Import rule: keep direct recruitment, departmental promotion tests and departmental proficiency tests in separate collections. The archive's category count is not a question count. Review Government of Puducherry reuse terms before copying text. No question records imported by this audit.
+
+### Ladakh Subordinate Services Staff Selection Board (LSSSSB)
+- Official previous-years papers page: https://lssssb.ladakh.gov.in/previous-years-papers
+- The official page currently displays an empty question-paper table and “Updates coming soon”.
+- The Board homepage describes a previous-years-paper download section, but the actual archive currently has no listed paper entries in the indexed page.
+- An official Ladakh Police Subordinate Service Recruitment Board answer-key PDF for Constable recruitment (December 2023) surfaced, with series A–D answers. This is an answer key only; it does not prove that the question booklet is publicly downloadable or reusable.
+- Status: official LSSSSB archive route identified but currently empty; separate police recruitment key found. No Ladakh question records imported.
+
+### Audit outcome and count controls
+- JKPSC: substantial official competitive, screening and departmental archive confirmed.
+- Puducherry DP&AR: broad official archive with direct paper PDFs and dated examples confirmed.
+- TPSC: official-domain old booklet and official final keys confirmed; recruitment-paper availability must be assessed paper by paper.
+- Ladakh: official previous-paper page is currently empty; an answer-key-only discovery is not a paper.
+- No new question text was imported. Archive categories, paper links, keys and PDF examples are source inventory, not imported question records. Rights review remains mandatory.
