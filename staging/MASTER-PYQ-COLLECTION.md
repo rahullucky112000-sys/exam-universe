@@ -56,6 +56,13 @@
 - BPSC official booklet hub includes CCE and recruitment examinations; a 2023 official GS booklet sample was located. A third-party index claims 561 BPSC papers across 56 exams, but this is discovery metadata only and every PDF must be verified at the BPSC domain before collection/counting.
 - BSSC, CSBC and BPSSC official portals have been added to a cycle-by-cycle discovery queue; no permanent comprehensive archive was confirmed for CSBC/BPSSC in this pass.
 
+
+## Expanded national source matrix
+- Detailed staging file: `staging/NATIONAL-PYQ-SOURCE-MATRIX.md`.
+- CBSE official actual-paper hub exposes subject-wise 2024–2026 papers; separate CBSE SQP archive covers sessions 2014–15 through 2025–26. SQPs are model/sample papers, not actual PYQs.
+- UPSC official current-paper hub, archived-paper hub and previous-exam-details hub report 49, 113 and 245 grouped/index records respectively. These are index entries, not question counts.
+- CTET official archive lists papers from Dec 2018 through Feb 2026 sessions, and a separate final-answer-key index; map each paper to its exact session/date/set key.
+
 ## Verified source hubs confirmed in initial discovery
 - CTET archive lists papers for Feb 2026, Dec 2024, Jul 2024, Jan 2024, Aug 2023, Dec 2022, Dec 2021, Jan 2021, Dec 2019, Jul 2019 and Dec 2018. This is a source index, not a count of imported questions.
 - UPSC archive page reports 113 archive entries; current question paper page lists current/recent exams. Each exam and paper link still needs enumeration and reuse review.
