@@ -243,3 +243,12 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Official 2025 specimen papers and answer keys are a separate resource class, not actual exam PYQs. CISCE explains that specimen papers are practice tools and individual board questions may vary.
 - Status: actual ICSE/ISC 2025 Main and Improvement paper availability and ISC 2023 previous-paper navigation confirmed by CISCE circulars. Individual subject PDFs, older years, and ICSE 2023 paper links need enumeration.
 - Rights: official availability is not a blanket republication licence; keep links and metadata until CISCE reuse terms are established.
+
+
+## 32. Madhya Pradesh Board of Secondary Education (MPBSE) — actual old-paper archive located
+- Official old question-paper index: https://mpbse.nic.in/qpapers.htm
+- The official index is titled “Question Papers” and identifies an image collection for Higher Secondary School Certificate (HSSC/Class XII) and High School Certificate (HSC/Class X), with year links for 2007 and 2006.
+- Current model-paper page is separate: https://www.mpbse.nic.in/ModelPaper.html; it lists 2026–27 subject-wise model papers and explicitly identifies them as sample/practice material.
+- Classification: 2006–2007 HSC/HSSC archive = actual historical examination paper source; 2026–27 page = model/sample papers.
+- Status: archive landing page confirmed through official MPBSE search indexing; direct page retrieval was unavailable in this audit, so individual image links, subjects, sets and paper counts remain unenumerated. Do not count the two year labels as question records.
+- Rights: official hosting does not establish republication permission. Preserve official links and metadata; review image reuse terms before reproducing text.
