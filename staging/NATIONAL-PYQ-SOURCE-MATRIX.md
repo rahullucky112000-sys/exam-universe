@@ -398,3 +398,51 @@ This pass rechecked the live official index pages. The following are source-inde
 - Sikkim SPSC: official Question Bank route and official PDF confirmed; NDLI catalogues multiple historical papers.
 - UKPSC: official portal and Candidate Corner archive-navigation lead identified; direct paper-level official inventory still needs capture.
 - No new question text was imported in this audit. Third-party year counts and NDLI catalogue entries are not Exam Universe question imports. Rights review remains mandatory before republication.
+
+
+## North-East State PSC archives — Meghalaya, Manipur, Nagaland, Mizoram and Arunachal Pradesh, 28 December 2026
+
+### Meghalaya Public Service Commission (MPSC Meghalaya)
+- Official Previous Year Questions page: https://www.mpsc.meghalaya.gov.in/pyq.html
+- Official answer-key page: https://www.mpsc.meghalaya.gov.in/anskey.html
+- The PYQ page lists many recruitment papers across posts and departments, including Meghalaya Civil Service Paper I and II (October 2025), Junior Divisional Accountant Mains (September 2024), engineering, teaching, police/supply, health, library, agriculture, technical and other departmental examinations. Entries include examination month/year and post.
+- The official answer-key page provides columns for Question Paper, Answer Key, Final Answer Key, claims and notice. This is unusually useful for exact paper-to-key mapping; preserve Series I and any other booklet series separately.
+- Import rule: use the official PDF linked for each post and exam date; distinguish preliminary answer keys from final keys. Check reuse terms before republishing. No Meghalaya question records imported by this source audit.
+
+### Manipur Public Service Commission (MPSC Manipur)
+- Official Previous Year Question Papers page: https://www.mpscmanipur.gov.in/question.html
+- Alternate official hostname: https://mpscmanipur.gov.in/question.html
+- The page explicitly asks users to select an examination group and exam year to view downloadable PDF question papers. A Record Retention PDF is also linked.
+- The live page is a dynamic selector; this search pass did not enumerate the exam groups/years or fetch the individual PDFs. Do not infer archive coverage from the selector alone.
+- Import rule: enumerate each group/year selection, capture the actual official PDF and record-retention terms, then map any official answer key. No Manipur question records imported.
+
+### Nagaland Public Service Commission (NPSC Nagaland)
+- Official Question Bank: https://npsc.nagaland.gov.in/question-bank
+- The official bank currently lists four broad categories: Combined Technical Services Examination (CTSE) 2025, CTSE, Common Educational Services Examination (CESE), and Nagaland Civil Services (NCS).
+- NCS category page: https://npsc.nagaland.gov.in/question-bank/162814923360679
+- Official NCS page exposes separate Prelims and Mains links for 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 2013 and 2012. The 2020 cycle is not visible in this indexed list; do not assume it exists or fill the gap with unofficial copies.
+- Official CESE category page: https://npsc.nagaland.gov.in/question-bank/162815085444141; visible year links include 2026, 2024, 2023, 2022, 2019, 2018, 2016 and 2015.
+- NDLI institutional catalogue identifies Nagaland PSC as content provider and lists NCS Prelims and Mains subject papers across several years, with access restriction marked Open. Open viewing does not by itself authorize republication; retain NPSC as source and check item-level rights.
+- Import rule: treat each NCS stage/year and each Mains subject as a separate paper. Capture the official download file, language, set and key status. No Nagaland question records imported by this audit.
+
+### Mizoram Public Service Commission (MPSC Mizoram)
+- Official Old Question pages: https://mpsc.mizoram.gov.in/page/old-question-g-2025-2027 and https://mpsc.mizoram.gov.in/page/old-question-ng
+- Official sitemap: https://mpsc.mizoram.gov.in/sitemap
+- The indexed official pages expose extensive exam/post and subject listings for 2024–2027, including Group B Gazetted General Services Combined Examination 2026 (General English series A/B, Essay, GS-I/II/III series A/B), Junior Engineer Civil 2026, Subordinate Agriculture Services 2026, Staff Nurse 2026 and many other technical/departmental papers.
+- The Non-Gazetted old-question page lists 2026 papers for Research Investigator, Assistant LESO, Radiotherapy, Sub-Inspector Police, Assistant Controller of Mines, JE (PHE), LDC, Statistics, Surveyor and Group B Non-Gazetted Technical Combined, plus multiple 2024 entries.
+- Sitemap also exposes older Old Question 2022–2023, departmental question collections for 2021–2025, LDE Old Questions 2020–2026 and older departmental/LDE archives.
+- Import rule: capture every listed paper as a separate post/date/subject/series record; do not treat the page's grouped row as one paper. Match official answer-key entries where available. Review copyright/reuse terms before republication. No Mizoram question records imported in this audit.
+
+### Arunachal Pradesh Public Service Commission (APPSC Arunachal)
+- Official previous-year question-paper page: https://www.appsc.gov.in/Index/previous_year_ques_paper
+- The page lists APPSCCE Prelims 2013 and APPSCCE Mains 2015, 2016 and 2017 as previous-year paper categories.
+- A 30 April 2026 official notice for APPSCCE-2024 Mains says the General English Question-cum-Answer Booklet was made available to individual candidates through OTR credentials for one month (2 May–1 June 2026), with other subjects to be uploaded in phases. This is candidate-specific, time-limited access, not an open permanent archive.
+- Import rule: do not scrape or redistribute candidate-only QABs. Publicly downloadable historic papers may be inventoried only after capturing the official file and applicable reuse terms. No Arunachal question records imported.
+
+### North-East audit outcome and count controls
+- Meghalaya: official PYQ index and paired question-paper/answer-key/final-key interface confirmed.
+- Manipur: official year/group selector confirmed; individual paper inventory remains to be enumerated.
+- Nagaland: official Question Bank categories and NCS year/stage links confirmed; NDLI provides additional discovery metadata.
+- Mizoram: official old-question indexes expose extensive recent General, Non-Gazetted and departmental paper categories.
+- Arunachal: official historical index identified; recent candidate QAB access is time-limited and credential-restricted.
+- No new question text was imported. Source-page rows, exam-year links, answer-key entries and candidate-only booklets are not question records. All reuse remains subject to source-specific rights review.
