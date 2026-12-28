@@ -1,19 +1,21 @@
 {
   "project": "Exam Universe",
   "phase": "bulk-question-import",
-  "targetQuestions": 5000000,
+  "targetQuestions": 30000000,
   "longTermTargetQuestions": 30000000,
   "aiFree": true,
   "upfrontCostINR": 0,
-  "focus": "large licensed datasets; Bihar Board 2027 work paused",
+  "focus": "3 crore mission; licensed bulk datasets; Bihar Board 2027 new sets paused",
   "createdAt": "2026-12-28",
+  "targetUpdatedAt": "2026-12-28",
   "policy": [
     "Do not count a dataset's claimed total as imported records.",
     "Only count records after actual file ingestion and structural validation.",
     "Preserve source URL, dataset license, attribution, source ID and original language.",
     "Do not label benchmark/training data as verified exam PYQs.",
     "Do not publish medical/legal/specialist advice as exam answers without domain review.",
-    "Use free public downloads only; no paid APIs, subscriptions or gated datasets without approval."
+    "Use free public downloads only; no paid APIs, subscriptions or gated datasets without approval.",
+    "Do not scrape copyrighted books, apps or protected exam portals without permission."
   ],
   "candidates": [
     {
@@ -31,7 +33,7 @@
         "Physics"
       ],
       "status": "candidate_needs_schema_and_license_review",
-      "notes": "Large but not exam-specific MCQ; Stack Exchange answers may vary in quality. Dataset repository lists CC-BY-4.0; preserve attribution and verify upstream item-level terms."
+      "notes": "Large but not exam-specific MCQ; Stack Exchange answers may vary in quality. Verify upstream item-level terms and attribution."
     },
     {
       "id": "multi-subject-mcq-training-pool",
@@ -51,7 +53,7 @@
         "Quantitative reasoning"
       ],
       "status": "candidate_needs_provenance_review",
-      "notes": "Dataset card says aggregated from eight public datasets and laid out twice; investigate duplicates and underlying source licenses before import."
+      "notes": "Aggregated from eight public datasets; inspect underlying licenses, duplication and source attribution before import."
     },
     {
       "id": "bhashabench-multi",
@@ -62,10 +64,10 @@
       "format": "Parquet MCQ and translated fields",
       "language": "22 Indian languages plus English",
       "subjects": [
-        "16 subject domains; includes specialist Ayurveda/health-related content"
+        "Multiple subject domains; specialist content requires filtering"
       ],
       "status": "candidate_needs_scope_and_quality_review",
-      "notes": "Large multilingual Indian dataset; sample includes specialist Ayurveda material and translations. Filter by subject and language; do not assume all rows are school-exam suitable."
+      "notes": "Filter for exam relevance and language quality; do not assume every row is suitable."
     },
     {
       "id": "milu",
@@ -79,7 +81,7 @@
         "41 subjects across STEM, humanities, social sciences and governance"
       ],
       "status": "gated_access_request_required",
-      "notes": "Public page but file access requires agreeing to dataset conditions and access approval. Not counted until access is granted."
+      "notes": "Do not access/import until the user completes any required terms acceptance and access approval."
     },
     {
       "id": "exams-qa",
@@ -97,14 +99,14 @@
         "other school subjects"
       ],
       "status": "candidate_needs_format_and_language_review",
-      "notes": "School-exam oriented, but not India-specific; content includes Wikipedia passages. Deduplicate overlapping configurations."
+      "notes": "School-exam oriented but not India-specific; deduplicate overlapping configurations and retain passage attribution."
     }
   ],
   "counts": {
-    "target": 5000000,
+    "target": 30000000,
     "actuallyImportedFromNewBulkDatasets": 0,
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
   },
-  "targetUpdatedAt": "2026-12-28"
+  "note": "Mission target updated to 30,000,000. Candidate dataset claims are not imported records."
 }
