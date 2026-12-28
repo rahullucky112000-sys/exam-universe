@@ -158,3 +158,34 @@ This pass rechecked the live official index pages. The following are source-inde
 - UPSC NDA/NA and CDS paper listings above are official UPSC discovery records. Their grouped exam pages must be expanded into individual subject papers before any paper count is reported.
 - The State PSC leads above do not establish comprehensive availability or reuse rights. Keep them as leads until the exact official commission page and paper are captured.
 - No source discovery in this section increases the imported-question count.
+
+
+## State PSC official archives — expanded evidence, 28 December 2026
+
+### Uttar Pradesh Public Service Commission (UPPSC)
+- Official previous question-paper index: https://uppsc.up.nic.in/OuterPages/PreQuesPapers.aspx?ID=PrevQues
+- The index exposes year filters 2025, 2024, 2023, 2021, 2020, 2018 and 2017, with paper title, paper/series, published date, visibility expiry and download attachment.
+- Current visible entries include Assistant Prosecution Officer Mains 2025 papers (General Knowledge, Criminal Law and Procedure, Shakshya Adhiniyam and Anya Adhiniyam), published 10 Sep 2026.
+- UPPSC notice for PCS Prelims 2024 says scanned GS Paper I and GS Paper II question papers and answers were available on the Commission website only up to 30 Dec 2024. This is time-limited access; do not assume the attachments remain available.
+- Import rule: capture the actual PDF and its publication/expiry metadata when available. A notice describing temporary availability is not itself the paper.
+
+### Tamil Nadu Public Service Commission (TNPSC)
+- Official previous-question-paper archive: https://www.tnpsc.gov.in/english/previous-questions.html
+- Archive index visibly includes 2011 Group I Prelims (General Knowledge), Group I Mains GS Papers 1 and 2, Combined Subordinate Services papers in General Tamil/English, Group IV, and 2012 Assistant Public Prosecutor Law Papers I–IV.
+- Official answer-key index: https://www.tnpsc.gov.in/English/answerkeys.aspx
+- The answer-key index separates tentative and final keys and records notification date, post/service, examination date and key publication. Recent examples include 2025 Group I, Group II/IIA, Group IV and Combined Technical Services exams, with final-key dates in 2025–2026.
+- TNPSC home navigation also separates descriptive-type papers, objective papers without tentative keys, and objective papers with answer keys. Keep those source categories separate.
+- Import rule: link each paper to the exact exam/post, date, subject and key status. Do not assume that every paper in the old archive has a corresponding final answer key.
+
+### Kerala Public Service Commission (Kerala PSC)
+- Official previous-question-paper section is indexed in the Commission sitemap: https://www.keralapsc.gov.in/sitemap
+- Sitemap counts by year include 2026 (23), 2025 (35), 2024 (11), 2023 (63), 2022 (11), 2021 (38), 2020 (14), 2016 (176), 2015 (237), and 2014 (251). These are page/index counts, not question counts or guaranteed unique paper PDFs.
+- Official answer-key PDFs show both provisional and final keys; some include question text and options directly (examples: Office Manual paper 026, 2025; Secretariat Manual paper 028, 2025). Verify each paper's reuse terms and classification before copying.
+- Import rule: distinguish provisional from final keys and record paper code/date. The sitemap year totals must not be added to imported-question totals.
+
+### State PSC audit status
+- UPPSC: official previous-paper index found; year filters and paper-level metadata visible; temporary availability warnings captured.
+- TNPSC: official previous-paper index and separate tentative/final answer-key index found.
+- Kerala PSC: official sitemap exposes year-wise previous-paper entries; official provisional/final key examples located.
+- MPPSC and other State PSC official archives still require individual source verification. Third-party solved compilations remain discovery leads only.
+- No question records were imported by this state-archive audit. No index-page count is represented as an imported question count.
