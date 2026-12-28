@@ -3,13 +3,13 @@
   "createdAt": "2026-12-28",
   "contentType": "original_practice",
   "target": "BSEB Annual Examination 2027",
-  "aiFree": true,
   "upfrontCostINR": 0,
   "provenance": {
     "basis": "BSEB official 2027 model-paper pattern and syllabus-oriented original practice",
     "historicalPYQClaims": false,
     "officialModelPaperUrl": "https://biharboardonline.com/modelpapermatric.html",
-    "notes": "These are original Exam Universe practice questions, not copied PYQs and not predictions guaranteed to appear. Match chapters against the current official syllabus before final publication."
+    "notes": "These are original Exam Universe practice questions, not copied PYQs and not predictions guaranteed to appear. Match chapters against the current official syllabus before final publication.",
+    "note": "These questions were drafted with ChatGPT assistance as original practice content; Exam Universe itself must not call an AI model or API at runtime. Review every answer and syllabus alignment before release."
   },
   "records": [
     {
@@ -352,5 +352,8 @@
       "a": 1,
       "e": "Forward bias में depletion layer और barrier potential घटते हैं, जिससे धारा बढ़ती है।"
     }
-  ]
+  ],
+  "authoringMethod": "ChatGPT-assisted original draft; requires human subject-expert review",
+  "runtimeAIDependency": false,
+  "platformAIRequired": false
 }
