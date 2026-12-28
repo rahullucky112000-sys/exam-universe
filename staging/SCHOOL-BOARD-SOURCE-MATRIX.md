@@ -327,3 +327,15 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Following the board's subject links resolved 17 individual PDFs: Mathematics 311 (11 pp), Physics 312 (7), Chemistry 313 (11), Biology 314 (7), History 315 (11), Geography 316 (7), Political Science 317 (6), Economics 318 (6), Business Studies 319 (6), Psychology 328 (6), Home Science 321 (7), Computer Science 330 (12), Sociology 331 (5), Painting 332 (3), Environmental Science 333 (7), Mass Communication 335 (5), Data Entry Operations 336 (6).
 - Direct PDF URLs and metadata are in `staging/NIOS-OCT-2023-SENIOR-SECONDARY-PAPERS.csv`. All 17 are classified as source_catalogued only; no question text has been imported. Copyright/reuse terms need review.
 - NIOS RC Patna's older 2012–2015 table requires caution: its visible subject/year links resolved to CDN files whose PDF metadata/title indicates an October 2020 paper (e.g. subject 201 Hindi and 202 English). This mismatch is a source-quality warning. Do not assign the 2012/2013/2014/2015 year labels to those files until the PDF's internal cover and actual session are checked. Keep those links quarantined from verified PYQ ingestion.
+
+
+## 43. Andhra Pradesh Intermediate (BIEAP) — official individual paper URL leads
+- Official BIEAP question-paper landing page: https://bie.ap.gov.in/papers; official board homepage identifies a Question Papers service and separates it from Model Papers.
+- Search-indexed official PDF endpoints were located for May 2019 (Commerce I English Medium, Civics I Telugu Medium, English II, Telugu I Old), March 2019 (Commerce II English Medium, Botany I English Medium), March 2020 (Commerce II English Medium, Chemistry I English Medium), and September 2021 (Geography I Telugu Medium).
+- Exact links and metadata are recorded in `staging/AP-MAHARASHTRA-BOARD-PAPER-LEADS.csv`. They are source_url_located only; the board's dynamic JS viewer did not expose PDF content to the browser reader. Verify each PDF's cover/session and reuse terms before extraction. Keep language and old-syllabus variant distinct.
+
+## 44. Maharashtra MSBSHSE — official selector and dated HSC question-paper entries
+- Official HSC/SSC question-paper selector: https://www.mahahsscboard.in/en/questionPaper. It exposes HSC and SSC selectors, subject codes, subjects and language choices (English/Marathi/Hindi as applicable).
+- Official downloads index: https://mahahsscboard.in/en/download lists dated HSC question-paper entries for February 2024, July 2024, February 2025 and July 2025. The individual file paths were not captured from the dynamic index during this pass; these are official index entries, not yet individual subject-PDF records.
+- The dated entries and status are in `staging/AP-MAHARASHTRA-BOARD-PAPER-LEADS.csv`. Preserve HSC session (Feb/July) and subject/language as separate records; do not merge HSC with SSC or model papers.
+- Rights review required before text republication; public official access does not by itself prove bulk reuse permission.
