@@ -294,3 +294,10 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Important board-name correction: NDLI collection URL under `mbse_mizoram/mbse` identifies **Mizoram Board of School Education (MBSE)**, including Class XI/XII papers 2021–2025. It must not be attributed to Meghalaya. Meghalaya's MBOSE records use the separate `mbse/mbose` collection namespace.
 - BSEB NDLI Class XII record located during audit describes model question papers and syllabus, not actual past board examination papers. It is explicitly excluded from PYQ classification. This supports the existing rule that Bihar Board model papers stay in the model-paper category.
 - Lead counts are source records only, not imported question counts. The CSV currently has 12 data rows; collection rows are not paper/question records.
+
+
+## 39. Deeper NDLI enumeration — NBSE session pages and MBOSE individual papers
+- NBSE Class XI collection: https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_11__3_4. NDLI shows session navigation 2020–21 through 2023–24.
+- NBSE Class XII session pages: 2023–24 https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_12__26_2023_2024__5_29 and 2022–23 https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_12__26_2022_2023__9_30. The 2023–24 session page enumerates languages, sciences, humanities, commerce and vocational subject links. Class XII collection also exposes 2020–21 and 2021–22 session links.
+- MBOSE individual-paper leads now captured: Class XII Education 2018, 2019, 2020, 2021; Class X English (New) and English (Old) 2020, plus English 2017. Keep old/new versions as separate records. See staging/NDLI-INDIVIDUAL-PAPER-LEADS.csv.
+- The NBSE session pages and MBOSE individual records are source leads only. Verify each paper's cover/header, exam session and copyright/reuse conditions before text extraction or republication. Do not treat collection navigation entries as question records.
