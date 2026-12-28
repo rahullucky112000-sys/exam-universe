@@ -74,3 +74,30 @@ This pass rechecked the live official index pages. The following are source-inde
 - These official hubs establish where papers can be accessed; they do not by themselves establish permission to republish their question text in Exam Universe.
 - Until the applicable reuse terms are confirmed for each source, store bibliographic metadata and official source links only. No bulk question-text copying is authorized by this index audit.
 - No new question records were imported in this pass. No source-index row is counted toward the 3-crore question target.
+
+
+## NTA and SSC source + reuse audit — 28 December 2026
+
+### National Testing Agency (NTA)
+- Official previous-year paper/download index: https://nta.ac.in/Downloads
+- The index exposes searchable fields for year, exam type, paper and date of exam, shift, question paper (QP) and answer key (AK). Treat each returned row as a distinct paper/session/shift record.
+- Exam-family discovery should include JEE Main, NEET UG, CUET UG/PG, UGC-NET, CSIR-UGC NET, CMAT, and other NTA-administered examinations where the official index contains papers.
+- Official copyright policy: https://examination.nta.gov.in/policies/copyright/
+- NTA's policy says website material may be reused accurately with source acknowledgement; it specifically permits question papers and answer keys for study, but they must not be sold or presented as NTA's current material. Third-party material and emblem use are excluded.
+- Exam Universe handling rule: NTA question-paper text may only be considered for a clearly free study section with accurate attribution, after checking that the specific file is NTA-owned and not third-party. Never put NTA paper text behind a paid/subscription tier or imply official affiliation/current NTA status. If the future business model conflicts with these terms, keep only official links and metadata.
+- Attribution required by the policy: "Source: National Testing Agency, Government of India".
+- Official downloads page is an index, not a blanket grant for every linked exam portal or third-party attachment. Confirm the specific paper and applicable portal policy before import.
+
+### Staff Selection Commission (SSC)
+- Official answer-key hub: https://ssc.gov.in/home/answer-key
+- SSC publishes exam-specific notices and, in some cycles, candidate response sheets/question papers with tentative or final keys. Access can be time-limited and may require candidate login.
+- A 2025 CGL Tier-I notice explicitly says the saved question paper is for personal use and self-analysis only. It also warns that challenge-module question and option order can differ from the candidate's displayed order.
+- A 2025 MTS challenge-system notice likewise states the saved paper is for personal use and self-analysis only, and sharing/distribution or other use is prohibited by the undertaking.
+- Therefore do not scrape candidate-login response sheets, republish saved SSC papers, or treat temporary candidate-specific access as an open public archive. Use public official notices/answer-key landing pages for discovery; obtain independent written permission or use properly licensed sources before importing SSC question text.
+- When an SSC key is used for verification, record exam, tier/paper, date, shift, question ID and final-vs-tentative status. Never use a tentative key as final verified truth.
+
+### Revised legal classification
+- NTA study-reuse permission is a narrow source-specific exception and does not extend to SSC, CBSE, UPSC, BSEB, BPSC or other exam bodies.
+- SSC candidate response-sheet access is not permission to distribute. Keep those papers out of the republished corpus unless a separate lawful reuse basis is documented.
+- Source links and metadata may be catalogued independently from question text. Every imported text record must carry a source-specific rights status.
+- No NTA or SSC question text was imported in this audit; no question-record count was increased.
