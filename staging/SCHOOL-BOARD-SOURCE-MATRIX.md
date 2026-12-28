@@ -301,3 +301,13 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - NBSE Class XII session pages: 2023–24 https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_12__26_2023_2024__5_29 and 2022–23 https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_12__26_2022_2023__9_30. The 2023–24 session page enumerates languages, sciences, humanities, commerce and vocational subject links. Class XII collection also exposes 2020–21 and 2021–22 session links.
 - MBOSE individual-paper leads now captured: Class XII Education 2018, 2019, 2020, 2021; Class X English (New) and English (Old) 2020, plus English 2017. Keep old/new versions as separate records. See staging/NDLI-INDIVIDUAL-PAPER-LEADS.csv.
 - The NBSE session pages and MBOSE individual records are source leads only. Verify each paper's cover/header, exam session and copyright/reuse conditions before text extraction or republication. Do not treat collection navigation entries as question records.
+
+
+## 40. NBSE official Question Paper portal — primary source and paginated inventory
+- Official NBSE question-paper search: https://nbsenl.edu.in/qn-bank/qp?page=1
+- The board portal lists **321 records across seven pages** (50 per page on pages 1–6, final page partial) and states last updated 10-12-2026. Pages: `?page=1` through `?page=7`.
+- Visible categories include Class VIII examinations with Phase I and Phase II, Class IX final examinations with Phase I/II, HSLC/Class X, Class XI final and HSSLC/Class XII; sessions span 2020–21 through 2025–26. Vocational and language subjects appear alongside academic subjects.
+- Direct official examples: English VIII Examination 2025 Phase I Set 1 PDF (16 pages): https://nbsenl.edu.in/cms/document/324/qn_banks ; English X Question 2026 Set 1 PDF (105 pages): https://nbsenl.edu.in/cms/document/328/qn_banks . These confirm actual paper PDFs exist; enumerate each page's subject/session/class/set and avoid double-counting repeated phase or duplicate subject labels.
+- Classification: board question-paper archive, likely prior school examinations; preserve the portal's exact label. Keep Class VIII/IX annual school exams distinct from HSLC/HSSLC board examinations and do not infer a public examination status where the portal only says examination.
+- Rights: board-hosted PDFs do not by themselves grant bulk republication rights. Store source metadata and direct links; review NBSE disclaimer/reuse conditions before copying question text.
+- The portal's 321 is the count of listed paper entries, **not** 321 questions and not imported question records.
