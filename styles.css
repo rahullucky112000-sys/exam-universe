@@ -136,3 +136,7 @@ body.dark .social-card input,body.dark .social-card select,body.dark .group-chat
 body.dark .group-choice{background:#29263a;color:#fff;border-color:#49425e}body.dark .group-choice.active{background:#40335f}
 body.dark .group-post{background:#302a43}body.dark .social-ideas span{background:#29263a;color:#e8defd;border-color:#49425e}
 @media(max-width:720px){.social-grid,.group-board{grid-template-columns:1fr}.group-chat-head{align-items:flex-start;flex-direction:column}}
+
+/* Offline connection notice */
+.connection-status{position:sticky;top:72px;z-index:4;padding:9px 16px;text-align:center;background:#fff1d6;color:#754600;border-bottom:1px solid #f1d49c;font-size:13px;font-weight:700}.connection-status[hidden]{display:none}body.dark .connection-status{background:#493716;color:#ffe0a0;border-color:#765821}
+@media(max-width:700px){.connection-status{top:64px;font-size:12px}}
