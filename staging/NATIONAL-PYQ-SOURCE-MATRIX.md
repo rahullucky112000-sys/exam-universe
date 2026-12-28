@@ -40,3 +40,37 @@ This file records official source hubs and what their current public indexes exp
 - UPSC: current hub (49 grouped entries), archive (113 entries), and previous exam details (245 records) found; per-exam paper extraction pending.
 - CTET: official paper archive and final-key index found; sessions enumerated above; per-paper/set mapping pending.
 - No new question records are imported by this matrix.
+
+
+## Detailed index audit — 28 December 2026
+This pass rechecked the live official index pages. The following are source-index findings, not imported questions.
+
+### CBSE subject/year inventory expansion
+- Official index: https://www.cbse.gov.in/cbsenew/question-paper.html
+- The page exposes annual Class XII and Class X examination-paper sections for 2026, 2025 and 2024, plus Class X Second Board Examination 2026 and compartment examination 2025.
+- The surfaced subject rows include core and vocational/language subjects. Examples visible in the official index include Accountancy, Agriculture, Applied Mathematics, Biology, Chemistry, Business Studies, Hindi A/B, Mathematics Basic/Standard, Science, Social Science, Computer Application, Information Technology, Artificial Intelligence, Data Science and multiple regional/foreign languages.
+- Important inventory rule: subject availability differs by class and session. Build one row per actual downloadable paper/set and capture its official download URL; do not assume that every subject appears in every year.
+- The official page's visible 2026 and 2025 listings are broad, but the search index is truncated. No total subject or PDF count is asserted in this audit.
+- 2025 compartment papers, 2026 Second Board papers and regular annual papers must have distinct exam-session labels; never merge them under a generic year-only label.
+
+### CTET paper-to-key mapping expansion
+- Official archive: https://ctet.nic.in/archive/
+- Paper sessions visible: Feb 2026; Dec 2024; July 2024; Jan 2024; Aug 2023; Dec 2022; Dec 2021; Jan 2021; Dec 2019; July 2019; Dec 2018.
+- Official final-key index: https://ctet.nic.in/previous-year-final-answer-key/
+- The current key index explicitly separates Feb 2026 Paper I and Paper II by 7 Feb, 8 Feb and 1 March 2026 dates. It also exposes separate Paper I/Paper II entries for Dec 2024, July 2024 and Jan 2024.
+- Mapping key: session + exam date + paper number + set/code (where present). A session-level match alone is insufficient to mark an answer verified.
+- Existing Aug 2023 Paper I Set A project records remain a separate, third-party-transcribed subset; this index audit does not increase that record count.
+
+### UPSC exam-family discovery expansion
+- Current paper hub: https://cms.upsc.gov.in/exam-documents/question-papers/
+- Archive: https://www.upsc.gov.in/archived-exam-documents/question-papers/
+- Previous exam details: https://www.upsc.gov.in/previous-exam-details/
+- Current paper index visibly includes grouped entries for IFoS Main, CDS II, NDA/NA II, Civil Services Main, CMS, CAPF, IES/ISS, Geo-Scientist Main and Engineering Services Main 2026, along with combined SO/Stenographers LDCE groups.
+- The previous-exam-details index provides paper and answer-key links within exam records. A targeted Civil Services index query exposed 2024–2026 Prelims and Mains paper records; this is a discovery aid, not proof that every year/set is available in every format.
+- For Civil Services, keep Prelims GS Paper I, Prelims GS Paper II (CSAT), and each Mains GS/Essay/Optional language/paper as distinct paper records. Do not collapse the exam into one record.
+- The archive's 113 grouped entries and current hub's 49 grouped entries are navigation records, not PDFs or questions. Individual downloadable files still need enumeration.
+
+### Rights and import gate
+- These official hubs establish where papers can be accessed; they do not by themselves establish permission to republish their question text in Exam Universe.
+- Until the applicable reuse terms are confirmed for each source, store bibliographic metadata and official source links only. No bulk question-text copying is authorized by this index audit.
+- No new question records were imported in this pass. No source-index row is counted toward the 3-crore question target.
