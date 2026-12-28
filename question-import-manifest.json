@@ -1,0 +1,42 @@
+{
+  "project": "Exam Universe",
+  "targetQuestions": 30000000,
+  "aiFree": true,
+  "upfrontCostINR": 0,
+  "createdAt": "2026-12-28",
+  "batches": [
+    {
+      "batchId": "legal-qa-batch-001",
+      "file": "question-import-batches/legal-qa-batch-001.jsonl",
+      "recordsStaged": 30,
+      "sourceDataset": "IndianLegal-QA",
+      "sourceDatasetUrl": "https://github.com/Sakib-Dalal/IndianLegal-QA",
+      "sourceLicense": "Apache-2.0",
+      "attribution": "IndianLegal-QA by Sakib Dalal",
+      "sourceDatasetClaimedRecords": 120640,
+      "recordsFetchedAndStaged": 30,
+      "verificationStatus": "pending_review",
+      "learnerFacing": false,
+      "notes": [
+        "First 30 source rows only; not the full 120,640-record dataset.",
+        "Question-answer text is preserved as supplied by source.",
+        "Some sampled entries appear to contain article-number/content mismatches or outdated constitutional references.",
+        "Do not use as correct exam answers until verified against current primary legal sources.",
+        "No exam-year/PYQ claim is assigned."
+      ]
+    }
+  ],
+  "totals": {
+    "recordsStaged": 30,
+    "recordsVerified": 0,
+    "recordsPublished": 0,
+    "recordsPendingReview": 30
+  },
+  "nextSteps": [
+    "Obtain and review the complete dataset under its Apache-2.0 terms.",
+    "Check every item against current primary legal sources.",
+    "Deduplicate, normalize language and add exam/topic metadata.",
+    "Import additional properly licensed school and exam datasets in batches.",
+    "Run a complete QA pass before enabling learner-facing tests."
+  ]
+}
