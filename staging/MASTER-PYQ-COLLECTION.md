@@ -152,3 +152,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - School-board source audit expanded to 16 boards, including Haryana BSEH old papers (Class X 2024–2026), Goa GBSHSE actual 2024 HSSC papers, Nagaland NBSE sample papers and Manipur BSEM (public archive not confirmed). Updated files: `staging/SCHOOL-BOARD-SOURCE-MATRIX.md` and `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`.
 
 - School-board inventory now covers 18 boards/education portals. Added KSEAB Karnataka official SSLC/II PUC paper routes and Kerala KITE/Samagra free Classes 1–12 question-bank/model resources, with model/assessment content kept separate from actual PYQs.
+
+- School-board/education portal audit now covers 23 entries across 20+ state/UT boards and education departments. Added WBCHSE download centre, BSE Odisha official scoring-key evidence, CHSE Odisha question-bank lead, BIEAP question-paper route and Telangana DGE portal (no public archive confirmed).
