@@ -180,3 +180,27 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Current public page snapshot primarily exposes examination notices, results, hall tickets, and administrative services; no stable public previous-paper archive was confirmed.
 - Status: official portal confirmed; no public question-paper archive confirmed in this pass.
 
+
+
+## 24. National Institute of Open Schooling (NIOS)
+- Official previous examination papers — Patna Regional Centre: https://rcpatna.nios.ac.in/question-paper-of-previous-examination.html
+- This official index lists Secondary and Senior Secondary papers by subject code for April 2012, April 2013, October 2014, April 2015 and October 2015.
+- Official Senior Secondary October 2023 papers — Bhubaneswar Regional Centre: https://rcbhubaneswar.nios.ac.in/post/notices/previous-year-question-paper-for-senior-secondary-examination.html
+- The October 2023 index lists direct subject PDFs for Mathematics, Physics, Chemistry, Biology, History, Geography, Political Science, Economics, Business Studies, Psychology, Home Science, Computer Science, Sociology, Painting, Environmental Science, Mass Communication and Data Entry Operations.
+- NIOS 2026 examination-centre manual states public-exam question papers are downloaded by authorized exam-centre superintendents from a password-protected centre portal. Do not attempt to obtain or redistribute password-protected confidential current papers; only use already-public previous-paper PDFs.
+- Status: official public old-paper indexes for 2012–2015 and October 2023 confirmed. Capture exact exam session, subject code, medium and file URL.
+- Rights: NIOS copyright/reuse terms must be reviewed before republication; public download does not equal bulk republication permission.
+
+## 25. Chhattisgarh Board of Secondary Education (CGBSE)
+- Official board: https://cgbse.nic.in/
+- Official PARAKH model papers 2025–26 are available subject-wise, e.g. Class X Science: https://cgbse.nic.in/Documents/2025/parakh/10/Science.pdf and Class XII Mathematics: https://cgbse.nic.in/Documents/2025/parakh/12/204.pdf
+- Official Class XII sample-paper book: https://cgbse.nic.in/documents/sample_papers/sample%20paper%2012th.pdf
+- Status: official model/sample papers confirmed; no public annual previous-paper archive confirmed in this audit. Keep model/sample labels.
+
+## 26. Uttar Pradesh Madhyamik Shiksha Parishad (UPMSP) — Question Bank
+- Official board question-bank page: https://upmsp.edu.in/Board_QuestionBank.aspx
+- Official Board Office Question Bank page lists classes 9, 10, 11 and 12 with subject-wise downloads.
+- A session-specific question-bank page for 2023–24 also surfaced: https://prereg.upmsp.edu.in/QuestionBank.html
+- These are subject question banks, not necessarily past annual examination papers. Store as `official_question_bank`, not `verified_pyq`.
+- Status: official question bank confirmed; direct files and current session coverage need enumeration.
+
