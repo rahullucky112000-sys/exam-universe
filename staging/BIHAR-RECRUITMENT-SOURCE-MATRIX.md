@@ -67,3 +67,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - BSEB: model-paper sources confirmed; historical PYQ archive not established in this audit.
 - CSBC: official Advt. 01/2025 page and six paper-date leads recorded; individual PDFs still require per-file validation and rights review.
 - No new question records imported by this source audit. Answer-key entries, exam dates and source-page links are not question records.
+
+### BPSC 70th CCE Re-exam Set-I — existing 38-record coverage check
+- Official final-key PDF: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-17-03.pdf . It explicitly labels the 4 January 2025 re-examination and Set-I/II/III/IV (Sets I–L).
+- The 38 records in `competitive-pyq-data.js` map to Set-I question numbers 1–4, 6–8, 11–12 and 14–20, 22–43. A direct answer-letter comparison against the official Set-I final key found 0 answer mismatches across these 38 records.
+- Coverage gaps in the first 43 question numbers: Q9, Q10 and Q21 are not in the current data file. Q5 and Q13 are officially marked Deleted and are correctly not represented as normal answerable question records. This is a partial transcription batch, not a complete paper.
+- The answer-key comparison validates only the stored answer option against the official final key. It does not validate third-party question wording, option order, explanation quality or reuse rights. Do not upgrade the records to fully verified PYQ until the original booklet text and lawful reuse basis are resolved.
