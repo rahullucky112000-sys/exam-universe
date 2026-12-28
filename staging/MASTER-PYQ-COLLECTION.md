@@ -148,3 +148,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Structured 12-board inventory: `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`.
 - Confirmed official actual-paper archives include MBOSE (Meghalaya), MBSE (Mizoram), ASSEB Div-I (Assam), RBSE (Rajasthan), MSBSHSE (Maharashtra) and DGE Tamil Nadu (visible 2016 question bank). Official model-only or sample sources include JAC, UPMSP, MPBSE, PSEB and UBSE. GSEB's Class 9–12 question bank is school-login restricted; no bypass or automated collection.
 - No question text was imported by this audit. Model papers, actual past papers, question-bank access and entrance-exam papers remain separate categories.
+
+- School-board source audit expanded to 16 boards, including Haryana BSEH old papers (Class X 2024–2026), Goa GBSHSE actual 2024 HSSC papers, Nagaland NBSE sample papers and Manipur BSEM (public archive not confirmed). Updated files: `staging/SCHOOL-BOARD-SOURCE-MATRIX.md` and `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`.
