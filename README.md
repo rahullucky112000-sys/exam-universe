@@ -7,7 +7,7 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 - Hindi / English language toggle
 - Exam discovery cards: Bihar Board 10th/12th, BPSC, SSC, Railway, Banking, UPSC and CTET
 - Exam search
-- 20 sample practice questions with answer feedback and explanations
+- 40 sample practice questions with answer feedback and explanations
 - Timed 10-question mock test with navigation, countdown, +1/−0.25 scoring and result summary
 - Basic service-worker caching for the website shell after first successful load
 
