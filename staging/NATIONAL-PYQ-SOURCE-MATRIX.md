@@ -568,3 +568,10 @@ This pass rechecked the live official index pages. The following are source-inde
 
 ### Import control
 - Do not count the six HSLC paper index entries, 12 recruitment booklet categories, or final-key links as imported question records. No question text was imported by this source audit.
+
+
+## CBSE direct paper-link capture — 2026 and 2025
+- Official CBSE previous-year question-paper index: https://www.cbse.gov.in/CBSENew/question-paper.html currently exposes subject-wise lists for Class X/XII 2026 Main, Class X Second Board 2026, Class XII/X 2025 Main and Compartment/Second Board categories. Keep all exam sessions distinct.
+- Three official archive links resolved to direct ZIP endpoints: Class XII Physics 2026 Main `https://www.cbse.gov.in/CBSENew/question-paper/2026/XII/Physics.zip`; Class XII Mathematics 2026 Main `https://www.cbse.gov.in/CBSENew/question-paper/2026/XII/Mathematics.zip`; Class X Mathematics Standard 2026 Second Board `https://www.cbse.gov.in/CBSENew/question-paper/2026-COMPTT/Second_Board_X/Mathmatics_Std.zip` (preserve board's filename spelling).
+- One direct PDF located: Class XII Physical Education Theory 2025, Set 4, Q.P. Code 75, 15 printed pages: `https://www.cbse.gov.in/CBSENew/question-paper/2025/XII/75_Physical%20Education.pdf`.
+- Individual direct links are listed in `staging/CBSE-INDIVIDUAL-PAPER-LEADS.csv`. ZIP contents could not be inspected in the web reader; extract and enumerate set/code/subject inside each ZIP before any question import. Rights review required; no question text imported by this source-audit step.
