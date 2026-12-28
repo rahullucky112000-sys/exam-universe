@@ -41,3 +41,8 @@ These 66 records are existing candidate/review records, not 66 newly imported bu
 - Result: 38/38 stored answer letters match the official key; 0 mismatches.
 - The current 38-record subset covers Q1–4, Q6–8, Q11–12, Q14–20 and Q22–43. Q9, Q10 and Q21 are missing from this subset. Q5 and Q13 are officially deleted and are not included as normal questions.
 - This is answer-key matching only; question text, option order, explanations and reuse rights remain to be checked.
+
+## CTET August 2023 Paper I Set-A final-key cross-check
+- Official CBSE final answer key: https://www.cbse.gov.in/cbsenew/documents/P1AUGKEY.PDF . The PDF identifies CTET August 2023, exam date 20 August 2023, Paper I Set A.
+- Compared all 19 stored CTET records (Q1–Q19) to the official Set-A key. Result: 19/19 answer indexes match; 0 mismatches; no gaps within Q1–Q19.
+- The key comparison does not establish the accuracy of third-party question transcription, bilingual wording, explanations or reuse permission. Full-paper transcription audit and rights review remain open.
