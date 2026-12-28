@@ -15,7 +15,8 @@
     "Do not label benchmark/training data as verified exam PYQs.",
     "Do not publish medical/legal/specialist advice as exam answers without domain review.",
     "Use free public downloads only; no paid APIs, subscriptions or gated datasets without approval.",
-    "Do not scrape copyrighted books, apps or protected exam portals without permission."
+    "Do not scrape copyrighted books, apps or protected exam portals without permission.",
+    "Exclude datasets whose questions/answers are LLM-generated; keep the collection workflow AI-free."
   ],
   "candidates": [
     {
@@ -100,6 +101,34 @@
       ],
       "status": "candidate_needs_format_and_language_review",
       "notes": "School-exam oriented but not India-specific; deduplicate overlapping configurations and retain passage attribution."
+    },
+    {
+      "id": "bharatllm-k12-4.9m",
+      "name": "BharatLLM K-12 Indian Curriculum Dataset",
+      "url": "https://huggingface.co/datasets/FoundryAILabs/k12-indian-curriculum-4.9m",
+      "license": "Apache-2.0 (dataset card claim; upstream content rights still need review)",
+      "claimedRecords": "4,904,936 stated; viewer reports 4,537,043 rows and 3,250,085 estimated rows",
+      "format": "JSON / Parquet viewer; instruction, response, language, subject, class",
+      "language": "12 Indian languages including Hindi",
+      "subjects": [
+        "CBSE/NCERT K-12 curriculum; 15 subject labels"
+      ],
+      "status": "hold_large_file_and_upstream_rights_review",
+      "notes": "Dataset page reports 6.09 GB total size, exceeding a practical GitHub Pages import approach. Samples include school content and literary references; verify underlying source rights, duplicates, answer quality, and actual downloadable shards. Do not count until safely ingested and validated."
+    },
+    {
+      "id": "suvach-hindi",
+      "name": "Suvach Hindi QA",
+      "url": "https://huggingface.co/datasets/Vaishak11a/Suvach",
+      "license": "Apache-2.0 (dataset card claim; source text from Wikipedia)",
+      "claimedRecords": "110,707 rows; 151 MB",
+      "format": "Parquet; Hindi question, choices, correct_answer, context",
+      "language": "Hindi",
+      "subjects": [
+        "General knowledge and Wikipedia-derived topics"
+      ],
+      "status": "excluded_ai_generated_content",
+      "notes": "Dataset card explicitly says questions and answers are generated using an LLM from Wikipedia chunks. Excluded to preserve Exam Universe's AI-free content policy."
     }
   ],
   "counts": {
@@ -108,5 +137,5 @@
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
   },
-  "note": "Mission target updated to 30,000,000. Candidate dataset claims are not imported records."
+  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded."
 }
