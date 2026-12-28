@@ -164,3 +164,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 - Latest school-board audit expansion (28 December 2026): Delhi DoE CBSE Main/Compartment paper mirror (2017–2020), HPBOSE official model-paper page (Classes 3–12), TBSE Class XII official model-paper PDF (2020–21), and JKBOSE official portal/model-question-bank leads. Delhi's mirrored CBSE papers must be deduplicated against CBSE; DoE practice papers, HPBOSE/TBSE models and JKBOSE question banks are not automatically actual PYQs. Detailed evidence is in `staging/SCHOOL-BOARD-SOURCE-MATRIX.md` and `staging/SCHOOL-BOARD-SOURCE-INVENTORY.csv`. No question text was imported by this discovery update.
+
+- CISCE (ICSE/ISC) audit: official circulars confirm ICSE/ISC 2025 Main and Improvement question papers and ISC 2023 previous-paper navigation. 2026 specimen papers/answer keys are a separate model resource; individual paper PDF enumeration and rights review remain pending. See school-board source matrix and inventory.
