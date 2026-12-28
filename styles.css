@@ -62,3 +62,34 @@ body.dark .question-actions .retry{background:#43283b;color:#ffc2df}
 
 /* Timed mock test */
 .mock-section{padding-top:35px}.mock-intro{color:#77738a;font-size:13px}.mock-card{max-width:760px;border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--paper);box-shadow:0 12px 30px #35245b0b}.mock-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.mock-head b,.mock-head small{display:block}.mock-head small{font-size:11px;color:#817b91;margin-top:4px}.mock-timer{font-size:22px;font-weight:800;color:#7057e8;background:#f1edff;border-radius:12px;padding:7px 12px;font-variant-numeric:tabular-nums}.mock-progress{height:6px;background:#eeeaf7;border-radius:20px;margin:18px 0;overflow:hidden}.mock-progress span{display:block;height:100%;background:linear-gradient(90deg,#7057e8,#f06da8);width:0}.mock-body{min-height:145px}.mock-body h3{font-size:17px}.mock-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mock-option{padding:12px;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:12px}.mock-option.chosen{background:#e8f4ff;border:2px solid #78b7ed;padding:11px}.mock-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.mock-controls button,.mock-result button{border:0;border-radius:10px;padding:10px 13px;background:#7057e8;color:#fff;font:inherit;font-size:12px;font-weight:bold}.mock-controls button:disabled{opacity:.4;cursor:not-allowed}.mock-controls #mockSubmit{background:#d94d82}.mock-result{margin-top:14px;color:var(--ink)}.mock-result button{background:#7057e8}body.dark .mock-timer{background:#332b48;color:#d9c9ff}body.dark .mock-option{background:#201f30;color:#e5e0f2;border-color:#3b354f}body.dark .mock-option.chosen{background:#18364a;border-color:#62aee2}@media(max-width:720px){.mock-options{grid-template-columns:1fr}.mock-card{padding:16px}.mock-controls button{flex:1}}
+
+/* Exam Universe learning studio refresh */
+:root{--eu-purple:#7657e8;--eu-pink:#f078b0;--eu-cyan:#5ac6df;--eu-line:#ece8f6}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+nav{gap:15px}nav a{white-space:nowrap}
+.section-kicker{display:inline-flex;padding:7px 12px;border-radius:999px;background:#f1eaff;color:#7657e8;font-size:10px;font-weight:900;letter-spacing:1.2px}
+.section-lead{max-width:680px;color:#77748b;margin-top:-10px;margin-bottom:25px}
+.learning-section{position:relative}.learning-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(110deg,#f5efff,#fff1f7,#eefaff);padding:15px;border-radius:18px;margin:22px 0}
+.learning-toolbar label{font-size:12px;font-weight:800;color:#5b5574}.learning-toolbar select{border:1px solid #e5dff3;background:white;border-radius:11px;padding:10px;color:#39334f;font:inherit}
+.learning-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.learning-card{position:relative;overflow:hidden;border:1px solid #eee8f7;border-radius:20px;padding:20px;background:linear-gradient(145deg,#fff,#fcfaff);box-shadow:0 10px 28px #4d36740b;transition:transform .2s,box-shadow .2s}
+.learning-card:before{content:"";position:absolute;width:110px;height:110px;border-radius:50%;right:-45px;top:-45px;background:#f0eaff}
+.learning-card:nth-child(2):before{background:#ffe8f2}.learning-card:nth-child(3):before{background:#e4f8ff}.learning-card:nth-child(4):before{background:#fff2d9}
+.learning-card:hover,.library-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px #4d367418}
+.learning-icon{font-size:27px;display:inline-grid;place-items:center;width:50px;height:50px;background:#f3edff;border-radius:16px;position:relative}
+.learning-card h3{font-size:16px;margin:13px 0 6px}.learning-card p,.learning-card li{font-size:12px;color:#77748b}.learning-card ul{padding-left:18px;min-height:75px}.mini-tag{display:inline-block;padding:6px 10px;border-radius:99px;background:#f4efff;color:#7255d9;font-size:10px;font-weight:800}
+.lesson-box{margin-top:22px;padding:22px;border-radius:22px;background:linear-gradient(120deg,#282044,#6651bd 65%,#e77eb0);color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 16px 35px #5d48a52b}
+.lesson-box .section-kicker{background:#ffffff20;color:#fff}.lesson-box h3{font-size:20px;margin:10px 0}.lesson-box p{font-size:13px;color:#eee8ff;max-width:650px}.lesson-actions{display:flex;gap:9px;flex-wrap:wrap}.lesson-actions .primary{border:0;background:#fff;color:#5b45ae;white-space:nowrap}.lesson-actions .secondary{background:#ffffff18;color:#fff;border:1px solid #ffffff50;white-space:nowrap}
+.library-section{background:linear-gradient(135deg,#fff8fc,#f5f1ff 55%,#effaff);max-width:none;padding-left:max(calc((100% - 1080px)/2),20px);padding-right:max(calc((100% - 1080px)/2),20px)}
+.library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.library-card{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid #ebe5f5;border-radius:18px;background:#ffffffd9;transition:.2s}
+.library-card b{font-size:26px}.library-card strong{font-size:15px;color:#29243f}.library-card small{font-size:11px;color:#77748b}
+.library-note{margin-top:18px;padding:12px 15px;border-left:3px solid #e6a34b;background:#fff9ed;border-radius:8px;color:#76603b;font-size:11px}
+body.dark .learning-toolbar,body.dark .library-section{background:linear-gradient(120deg,#211c35,#302033 55%,#172b37)}
+body.dark .learning-card,body.dark .library-card{background:#211f31;border-color:#39344c}
+body.dark .learning-card h3,body.dark .library-card strong{color:#f4f1ff}
+body.dark .learning-card p,body.dark .learning-card li,body.dark .library-card small{color:#c0bbd2}
+body.dark .learning-toolbar label{color:#e7ddff}body.dark .learning-toolbar select{background:#252238;color:#fff;border-color:#49425e}
+body.dark .library-note{background:#332b24;color:#f0d9b7;border-color:#c58b43}
+@media(max-width:900px){.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){nav{gap:12px;align-items:stretch}nav a{padding:7px}.learning-toolbar{align-items:stretch}.learning-toolbar label{width:100%}.learning-toolbar select{width:100%}.learning-grid,.library-grid{grid-template-columns:1fr}.learning-card ul{min-height:0}.lesson-box{align-items:flex-start;flex-direction:column}.lesson-actions{width:100%}.lesson-actions>*{flex:1;text-align:center}}
