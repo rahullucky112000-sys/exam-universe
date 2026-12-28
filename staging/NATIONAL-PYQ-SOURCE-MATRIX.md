@@ -532,3 +532,14 @@ This pass rechecked the live official index pages. The following are source-inde
 - TPSC: official-domain old booklet and official final keys confirmed; recruitment-paper availability must be assessed paper by paper.
 - Ladakh: official previous-paper page is currently empty; an answer-key-only discovery is not a paper.
 - No new question text was imported. Archive categories, paper links, keys and PDF examples are source inventory, not imported question records. Rights review remains mandatory.
+
+
+## NTA paper-vs-key evidence spot check — NEET/JEE/CUET 2024–2025, 28 December 2026
+
+- NTA official Downloads index: https://nta.ac.in/Downloads exposes a previous-years Exam Papers search with year, exam type, paper and date/shift fields, and separate QP and AK links. Each returned row must be inventoried independently.
+- NEET (UG) 2024: an NTA-hosted 48-page PDF at https://nta.ac.in/Download/ExamPaper/Paper_20240604120410.pdf is explicitly titled FINAL ANSWER KEY, not a question booklet. It identifies the exam held 5 May 2024 and contains booklet-code-specific keys (e.g. Q1, R4, R6, P1). A separate NTA notice explains that scanned OMRs, recorded responses, question papers and answer keys were displayed in candidate login accounts during the challenge window; this is not a public permanent question-paper archive.
+- NEET (UG) 2024 re-conduct: NTA's Notice Board Archive lists a separate exam held 23 June 2024 and a separate final answer-key entry. Keep the re-conduct distinct from the 5 May examination.
+- JEE (Main) 2025 Session 2: NTA's 11 April 2025 public notice says provisional answer keys and question papers with recorded responses were uploaded to the JEE Main website for candidates to challenge during a limited window. Candidate-response access is time-limited and must not be scraped or republished without a lawful basis.
+- CUET (UG) 2024: NTA's 25 July 2024 notice says final keys were uploaded date-wise, subject-wise and medium-wise; the 19 July retest notice says provisional keys and question papers with recorded responses were made available to candidates for challenge. Keep retest and original exam dates separate, and do not treat the final-key PDF as the question paper.
+- NTA's source-specific copyright permission remains limited to accurate, attributed study reuse of NTA-owned material, not sale or representation as current NTA content. For each import, preserve exact attribution “Source: National Testing Agency, Government of India”, confirm NTA ownership, and exclude third-party material/emblems.
+- Outcome: official final-key files and notices were confirmed, but this spot check did not fetch a complete publicly downloadable NEET/JEE/CUET question booklet suitable for import. No NTA question records imported in this pass; answer-key rows are not question records.
