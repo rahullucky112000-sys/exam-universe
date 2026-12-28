@@ -311,3 +311,12 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Classification: board question-paper archive, likely prior school examinations; preserve the portal's exact label. Keep Class VIII/IX annual school exams distinct from HSLC/HSSLC board examinations and do not infer a public examination status where the portal only says examination.
 - Rights: board-hosted PDFs do not by themselves grant bulk republication rights. Store source metadata and direct links; review NBSE disclaimer/reuse conditions before copying question text.
 - The portal's 321 is the count of listed paper entries, **not** 321 questions and not imported question records.
+
+
+## 41. MBOSE official previous-paper year links — direct ZIP endpoints enumerated
+- Official board index: https://www.mbose.in/ (Previous Question Papers section, updated 15-12-2026).
+- Class X year list: 2017–2026; Class XI: 2018, 2019, 2020, 2022; Class XII: 2018–2026.
+- Verified direct ZIP endpoints obtained by following the board's own year links:
+  - Class X: 2017 `https://www.mbose.in/manage/downloads/class_x_2017.zip`; 2018 `https://www.mbose.in/manage/downloads/class_x_2018.zip`; 2022 `https://www.mbose.in/manage/downloads/sslc_2022.zip`; 2026 `https://www.mbose.in/public/question_paper/sslc26.zip`.
+  - Class XII: 2018 `https://www.mbose.in/manage/downloads/class_xii_2018.zip`; 2022 `https://www.mbose.in/manage/downloads/HSSLC_2022.zip`; 2026 `https://www.mbose.in/public/question_paper/hsslc26.zip`.
+- The web reader could resolve the link destinations but could not open the ZIP payloads. They are not yet extracted or counted as question records. Next ingestion step is download archive, inventory subject PDFs, record paper headers, and rights review. MBOSE sample question paper page remains separate.
