@@ -129,3 +129,20 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Official board portal: https://bsem.nic.in/
 - No stable public previous-year question-paper archive or direct official annual-paper download page was confirmed in this pass.
 - Status: portal identified; paper archive remains unverified. Do not import third-party scans as official until a direct BSEM source is found.
+
+
+## 17. Karnataka School Examination and Assessment Board (KSEAB)
+- Official SSLC annual/supplementary paper hub: https://kseab.karnataka.gov.in/new-page/SSLC%20QUESTION%20PAPERS/en
+- Official KSEAB site also exposes an II PUC Question Papers section: https://kseab.karnataka.gov.in/info-4/P+U+C/Question+Papers+-+II+PUC/kn
+- The official SSLC archive is reported to cover annual/supplementary papers across 2020–2026, including multiple Exam 1/2/3 sessions in some years. This multi-exam structure must be preserved; never merge a year into one generic paper.
+- Official II PUC model question papers and question banks are hosted on the DPUE/KSEAB portal. Keep question bank/model content separate from actual annual examination papers.
+- Status: official question-paper routes confirmed; enumerate every year, exam number, subject, language and paper file directly from KSEAB.
+- Rights: official download access is not a blanket republication licence.
+
+## 18. Kerala General Education Department / KITE / Samagra
+- Official Samagra resource portal: https://samagra.kite.kerala.gov.in/
+- KITE describes Samagra as an open resource portal for Classes 1–12 with digital textbooks, question banks and e-resources accessible without login.
+- Official-hosted 2025–26 SSLC model/assessment paper examples are available under Samagra's question_papers path, including Social Science Sets A/B/C and Biology Set C. Example: https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/question_papers/10/27/QUESTION_PAPER_1768845317537_586972629.pdf
+- These files are labelled SSLC Model Question Paper / Summative Assessment III, not historical public board examination papers. Class tests, summative assessments, model papers and actual SSLC public examination PYQs must remain separate.
+- Status: free public question bank and model/assessment papers confirmed; actual historical SSLC public exam papers not confirmed in this pass.
+- Rights: inspect item-level licence/attribution; public viewing does not automatically permit bulk republication.
