@@ -1,7 +1,7 @@
 {
   "project": "Exam Universe",
   "phase": "bulk-question-import",
-  "targetQuestions": 1000000,
+  "targetQuestions": 5000000,
   "longTermTargetQuestions": 30000000,
   "aiFree": true,
   "upfrontCostINR": 0,
@@ -101,9 +101,10 @@
     }
   ],
   "counts": {
-    "target": 1000000,
+    "target": 5000000,
     "actuallyImportedFromNewBulkDatasets": 0,
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
-  }
+  },
+  "targetUpdatedAt": "2026-12-28"
 }
