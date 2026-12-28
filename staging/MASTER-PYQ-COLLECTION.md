@@ -103,3 +103,15 @@
 7. Run a full audit; only then merge approved records to the website branch in one planned publication.
 
 **Current state: source inventory initialized; no new question records imported by this staging document.**
+
+
+## Expanded State PSC and Union Territory source coverage (28 December 2026)
+Detailed paper-level discovery notes are maintained in `staging/NATIONAL-PYQ-SOURCE-MATRIX.md`. Additional official archive routes confirmed in the latest audit:
+- UPPSC, TNPSC, Kerala PSC, MPPSC, RPSC, MPSC Maharashtra, CGPSC, JPSC, OPSC, APSC, WBPSC, HPSC, GPSC Gujarat.
+- APPSC Andhra Pradesh, TGPSC, KPSC Karnataka.
+- HPPSC, Goa GPSC, Sikkim SPSC, UKPSC (official portal/archive navigation; paper-level inventory pending).
+- Meghalaya MPSC, Manipur PSC, Nagaland PSC, Mizoram PSC, Arunachal Pradesh PSC.
+- Tripura PSC, JKPSC, Puducherry DP&AR and Ladakh LSSSSB (current LSSSSB previous-paper page is empty).
+- Important classifications: official question-paper archives, official answer-key-only pages, institutional discovery catalogues, candidate-only/expiring response sheets and departmental examination papers must remain distinct.
+- Several sources explicitly reserve copyright or provide only temporary/candidate-specific access. Do not bulk-republish those question texts without a documented reuse basis.
+- Source discovery does not mean PDFs downloaded or questions imported. No question-record count is added by this state/UT source audit.
