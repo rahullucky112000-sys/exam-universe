@@ -59,20 +59,34 @@
         "Aligned to 2027 model-paper objective format; not copied PYQs and not guaranteed exam predictions.",
         "Check current subject syllabus and have subject expert review before labeling fully verified."
       ]
+    },
+    {
+      "batchId": "bseb-2027-practice-set-002",
+      "file": "question-import-batches/bseb-2027-practice-set-002.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": true,
+      "notes": [
+        "40 original MCQs: 10 each for Class 10 Science, Class 10 Social Science, Class 12 Chemistry and Class 12 Biology.",
+        "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "Requires subject-expert editorial review before being marked fully verified."
+      ]
     }
   ],
   "totals": {
-    "recordsStaged": 80,
+    "recordsStaged": 120,
     "recordsVerified": 0,
-    "recordsPublished": 20,
-    "recordsPendingReview": 80
+    "recordsPublished": 60,
+    "recordsPendingReview": 120
   },
   "nextSteps": [
-    "Review the first BSEB 2027 original practice set against current syllabus and official textbook; expand subject coverage.",
-    "Continue staging batches from datasets with compatible licenses and clear provenance.",
-    "Check every item against current primary legal sources.",
-    "Deduplicate, normalize language and add exam/topic metadata.",
-    "Import additional properly licensed school and exam datasets in batches.",
-    "Run a complete QA pass before enabling learner-facing tests."
+    "Continue expanding Class 10 and Class 12 Bihar Board 2027 subject coverage with original practice sets.",
+    "Extract historical 2011–2026 papers and record year only when the original paper confirms it.",
+    "Import large batches only from sources with clear reuse rights and provenance.",
+    "Run structural validation, duplicate checks and answer-index checks on each bulk batch; reserve full subject review for later."
   ]
 }
