@@ -73,3 +73,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - The 38 records in `competitive-pyq-data.js` map to Set-I question numbers 1–4, 6–8, 11–12 and 14–20, 22–43. A direct answer-letter comparison against the official Set-I final key found 0 answer mismatches across these 38 records.
 - Coverage gaps in the first 43 question numbers: Q9, Q10 and Q21 are not in the current data file. Q5 and Q13 are officially marked Deleted and are correctly not represented as normal answerable question records. This is a partial transcription batch, not a complete paper.
 - The answer-key comparison validates only the stored answer option against the official final key. It does not validate third-party question wording, option order, explanation quality or reuse rights. Do not upgrade the records to fully verified PYQ until the original booklet text and lawful reuse basis are resolved.
+
+
+### BPSC official question-booklet archive — additional direct lead, 28 December 2026
+- BPSC's own FAQ explicitly states that previous-year question PDFs for examinations conducted by the Commission are available from the website's Examination menu: https://bpsc.bihar.gov.in/faqs/ . The Candidate Corner separately exposes a Question Papers section: https://bpsc.bihar.gov.in/candidate-corner/ .
+- One direct official booklet PDF was located: General Studies — Paper I, Series F, booklet code `06/EFC/M-2025-01(E)`, serial 2900238, 100 MCQs, 32 printed pages, English/Hindi: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-Paper-I-1.pdf
+- The inspected booklet text does not state the examination date or advertisement number. Keep it in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` as an identity-pending source lead; do not assign a specific exam/year from the code alone and do not merge it into the existing 70th/71st CCE data.
+- Rights review remains required before republishing question text. No question text imported by this source audit.
