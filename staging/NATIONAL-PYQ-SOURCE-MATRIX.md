@@ -298,3 +298,31 @@ This pass rechecked the live official index pages. The following are source-inde
 - HPSC: official portal found; archive not verified.
 - GPSC: official portal and advertisement-specific paper/key workflow identified; no complete official archive inventory verified.
 - No new question records imported. Third-party index counts and NDLI catalogue entries are not Exam Universe imported questions.
+
+
+## Andhra Pradesh and Telangana PSC — official paper archive audit, 28 December 2026
+
+### Andhra Pradesh Public Service Commission (APPSC)
+- Official question-paper archive: https://portal-psc.ap.gov.in/HomePages/QuestionPapersofVariousNotifications
+- Official keys-to-papers archive: https://portal-psc.ap.gov.in/HomePages/KeysToPapers
+- Official syllabus/old-paper index: https://portal-psc.ap.gov.in/HomePages/Syllabus
+- The official question-paper table is structured by notification number, post name, subject and PDF download. It includes historical recruitment exams and current entries; visible examples include Notification 12/2023 Group-I Mains papers: Telugu and English qualifying papers, General Essay, History/Culture/Geography, Polity/Governance/Law/Ethics, Economy/Development and Science/Technology/Environment. Other entries include lecturers, engineering, medical, technical and subordinate-service posts.
+- The official key archive distinguishes initial, revised and final keys, with publication dates and notification numbers. Recent visible examples include 2025 recruitment cycles and final keys posted in 2026; Group-I 2018 and Panchayat Secretary Group-III 2018 entries also expose historical key stages.
+- NDLI catalogue identifies APPSC as content provider and labels its collection open-access; use NDLI as an institutional discovery/retrieval route but retain APPSC as the original source and check item-level conditions.
+- Import rule: link paper to notification number + post + subject + language + exam date; attach the final/revised key only after confirming it belongs to that exact notification/paper. No APPSC question records imported in this audit.
+
+### Telangana Public Service Commission (TGPSC)
+- Official old-question-paper page: https://uat3.cgg.gov.in/website/oldquestionp.jsp
+- Official results/keys/OMR page: https://uat3.cgg.gov.in/website/resukeyomr.jsp
+- The old-paper page lists multiple recruitment categories and subject/paper links. Visible examples include Accounts & Audit, General Studies and General Abilities, Assistant Engineer (Civil/GS/Mechanical), Assistant Executive Engineer (Civil/GS/Mechanical), Assistant Finance & Accounts, Managers (CS&IT, Civil, ECE, Electrical), and additional post-specific papers.
+- The results/keys/OMR page is a separate candidate-service area; preserve key and OMR access conditions and do not treat a key/OMR as a public question-paper archive.
+- Portal branding and route are older CGG-hosted TGPSC pages. Before importing, verify the page is still officially linked from the current TGPSC domain and capture exact exam notification, date, post, paper and key status.
+- Import rule: use only original commission-hosted paper files with documented source and reuse basis. No TGPSC question records imported in this audit.
+
+### Karnataka and Maharashtra follow-up
+- Karnataka Public Service Commission and Maharashtra Public Service Commission official portals were not sufficiently enumerated in this pass. Do not substitute coaching PDFs or unofficial memory-based papers for official records. Keep their archive discovery status open.
+
+### Audit outcome
+- APPSC: official paper archive and staged answer-key archive confirmed, with paper-level notification/post/subject structure.
+- TGPSC: official old-question-paper and candidate key/OMR routes confirmed, with multiple recruitment-paper categories visible.
+- No new question records imported. Archive entries, notifications and key files remain source metadata, not question imports.
