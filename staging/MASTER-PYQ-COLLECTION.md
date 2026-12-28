@@ -115,3 +115,20 @@ Detailed paper-level discovery notes are maintained in `staging/NATIONAL-PYQ-SOU
 - Important classifications: official question-paper archives, official answer-key-only pages, institutional discovery catalogues, candidate-only/expiring response sheets and departmental examination papers must remain distinct.
 - Several sources explicitly reserve copyright or provide only temporary/candidate-specific access. Do not bulk-republish those question texts without a documented reuse basis.
 - Source discovery does not mean PDFs downloaded or questions imported. No question-record count is added by this state/UT source audit.
+
+
+## Bihar source audit reconciliation — 28 December 2026
+- BPSC: official question-booklet hub; 70th CCE 13-Dec-2024 final key (sets E–H) and 71st CCE 13-Sep-2025 final key (sets E–H) directly confirmed. The 70th CCE 4-Jan-2025 re-exam is a separate sitting and must not be matched to the 13-Dec-2024 key. 71st final key includes deleted-question rows and reasons.
+- BSEB: official Matric/Inter model-paper pages are confirmed; a permanent official archive of historical board PYQs was not established in the current audit. Model paper, aggregator-hosted old-paper scan and original practice must remain three different categories.
+- CSBC: official Advt. 01/2025 recruitment page confirmed; six Constable 2025 exam-date paper leads (16, 20, 23, 27, 30 July and 3 August) remain individually to validate against official PDFs.
+- BPSSC: no official public PYQ archive confirmed in this audit; circulated SI papers remain memory-based unless a primary source is located.
+- Detailed evidence and exact source links: `staging/BIHAR-RECRUITMENT-SOURCE-MATRIX.md`.
+
+## Question-record inventory reconciliation
+The repository currently tracks 186 records across distinct stores, not 186 verified PYQs:
+- 60 legal QA source rows, pending legal primary-source review; not PYQs.
+- 60 original BSEB practice MCQs; not copied PYQs and still require editorial review.
+- 9 BSEB Physics candidate PYQ transcriptions; provenance/answer review pending.
+- 57 competitive question transcriptions: 19 CTET Aug 2023 Paper I Set A and 38 BPSC 70th CCE 4-Jan-2025 re-exam Series I; answers were matched against official keys, but transcription fidelity and republication rights are still unresolved.
+- Strict fully verified record count remains 0. A matched answer key does not by itself establish question-text fidelity or permission to republish.
+- Bulk dataset imports remain 0; dataset size claims and source archive counts are never included in imported-record totals.
