@@ -95,3 +95,37 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - No question text was imported by this matrix.
 - Do not count model-paper subject links, question-bank login categories, archive years or answer keys as imported question records.
 - Capture direct official PDF, exam date/session, class, subject, code, language, main/supplementary status, source type, key status, rights basis and checksum before any lawful import.
+
+
+## 13. Board of School Education Haryana (BSEH)
+- Official old-paper index: https://bseh.org.in/old-question-papersample-paper
+- Official Class X old papers:
+  - March 2026: https://bseh.org.in/secondary-old-question-paper-2026
+  - March 2025: https://bseh.org.in/secondary-old-question-paper-2025
+  - March 2024: https://bseh.org.in/secondary-question-paper-march2024
+- The Class X pages list subject-wise sets A–D for many subjects, plus vocational subjects and special candidate variants. Keep every set and candidate variant separate.
+- The official old-paper index also lists D.El.Ed, HTET, Secondary and Senior Secondary categories. However, the directly confirmed 2024 practice papers and model/marking-scheme files must not be relabelled actual annual examination papers without checking their cover page.
+- Official model papers and stepwise marking schemes (2026–27) are separate: https://bseh.org.in/model-paper-stepwise-marking-scheme-classwise-202627
+- Status: official Class X old-paper year pages confirmed for 2024–2026; individual PDFs and Class XII old-paper coverage require further enumeration.
+- Rights: public board access is not blanket republication permission.
+
+## 14. Goa Board of Secondary and Higher Secondary Education (GBSHSE)
+- Official board: https://www.gbshse.in/
+- Students Corner explicitly provides Study Material, Answer Book and Question Papers sections.
+- Official 2024 HSSC actual-paper examples:
+  - Sociology, subject code H-4554: https://www.gbshse.in/Admin_website_api/Files/study_material/467881-h-4554.pdf
+  - Geology, subject code H-4706: https://www.gbshse.in/Admin_website_api/Files/study_material/84834-h-4706.pdf
+- Both files are explicitly titled Question Paper – 2024 and include subject code, exam date notation, time, marks and question count. These are actual past examination papers, not sample papers.
+- Status: official actual 2024 HSSC papers confirmed; enumerate all other subjects and SSC papers from the official Students Corner.
+- Rights: keep source URLs and metadata; verify reuse permission before copying question text.
+
+## 15. Nagaland Board of School Education (NBSE)
+- Official Sample Paper page: https://nbse.in/samplerpapershow.php
+- The page lists a wide range of Class XII subject-wise sample papers (e.g. Physics, Mathematics, Chemistry, Biology, History, Geography, English, regional languages and vocational subjects).
+- This audit did not confirm a public official previous-year annual examination paper archive.
+- Status: official sample-paper page confirmed; classify as `official_model_paper`, not `verified_pyq`.
+
+## 16. Manipur Board of Secondary Education (BSEM)
+- Official board portal: https://bsem.nic.in/
+- No stable public previous-year question-paper archive or direct official annual-paper download page was confirmed in this pass.
+- Status: portal identified; paper archive remains unverified. Do not import third-party scans as official until a direct BSEM source is found.
