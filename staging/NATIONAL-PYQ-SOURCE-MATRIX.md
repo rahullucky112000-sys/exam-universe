@@ -133,3 +133,28 @@ This pass rechecked the live official index pages. The following are source-inde
 - IBPS official question-paper/answer-key policy found; SBI official non-release policy found; RRB official time-limited question/response/key notices found.
 - No actual RRB, IBPS or SBI question records imported by this audit.
 - Public notice count, handout count, response-window count and question-record count are separate measures. None of the above source discoveries increases the imported-question total.
+
+
+## Defence and State PSC discovery — 28 December 2026
+
+### UPSC Defence examinations (NDA/NA and CDS)
+- Official previous-exam-details search for NDA/NA exposes question-paper entries for NDA I and II 2026, both 2025 cycles, and earlier cycles including 2024, 2023 and 2022. NDA I 2026 entry also exposes an answer key.
+- Official previous-exam-details search for CDS exposes CDS I and II 2026 and 2025, plus CDS I 2024, 2023, 2022, 2021, 2020 and 2019 question-paper entries; older results are paginated.
+- Official search results:
+  - NDA/NA: https://www.upsc.gov.in/previous-exam-details/?q=National+Defence+Academy+and+Naval+Academy
+  - CDS: https://www.upsc.gov.in/previous-exam-details/?q=Combined+Defence+Services
+- Treat each NDA/NA Mathematics and General Ability Test paper separately. For CDS, separate English, General Knowledge and Elementary Mathematics; retain OTA-specific differences where present.
+- A located 2024 (II) NDA/NA General Ability Test English PDF is hosted by an official defence academy domain, but it is not a substitute for verifying the UPSC-origin file and exact set. Prefer the UPSC official paper link as canonical provenance.
+- No defence question records were imported by this discovery pass.
+
+### State Public Service Commissions (State PSC)
+- A broad search located a third-party TNPSC PYQ index claiming solved papers and answer-key matching, and an RPSC-hosted final answer-key PDF for Rajasthan State and Subordinate Services Combined Competitive (Pre) Exam 2024 (exam date 02-02-2025; final key published 24-02-2025).
+- These results demonstrate useful discovery leads, not a completed multi-state official source inventory.
+- RPSC answer-key PDF is an official key, not the question paper itself. It cannot be used alone to reconstruct the full question set or validate question wording/options without the corresponding official paper.
+- For every State PSC (e.g., BPSC, UPPSC, MPPSC, RPSC, TNPSC, Kerala PSC, etc.), maintain separate entries for prelims, mains, optional papers, language papers, official model papers and final answer keys. A key is not a paper; a third-party solved compilation is not an official source.
+- State-wise source audit remains open. No new State PSC question records were imported in this pass.
+
+### Source evidence and count controls
+- UPSC NDA/NA and CDS paper listings above are official UPSC discovery records. Their grouped exam pages must be expanded into individual subject papers before any paper count is reported.
+- The State PSC leads above do not establish comprehensive availability or reuse rights. Keep them as leads until the exact official commission page and paper are captured.
+- No source discovery in this section increases the imported-question count.
