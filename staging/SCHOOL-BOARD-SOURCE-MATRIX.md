@@ -234,3 +234,12 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Third-party archive leads report actual papers for some 2022–2026 sessions, but these are not primary official sources and remain unverified for source provenance and reuse. Do not ingest them as verified PYQs without original paper/source confirmation.
 - Status: public official model papers and question-bank materials are discoverable; an official public archive of actual past annual papers was not confirmed in this pass.
 - Rights: no third-party redistribution assumed; keep any leads in a separate research queue until verified.
+
+
+## 31. Council for the Indian School Certificate Examinations (CISCE) — ICSE / ISC
+- Official board: https://cisce.org/
+- CISCE's 24 July 2025 circular confirms that ICSE and ISC Year 2025 Main and Improvement examination question papers were made available on the CISCE website. The same circular distinguishes the 2026 specimen papers and their answer keys from actual 2025 examination papers: https://cisce.org/wp-content/uploads/2025/09/Circular-Release-of-Speimen-Question-papers-and-Question-Papers-of-the-Year-2025-Main-and-Improvement-Examinations.pdf
+- A CISCE 2024 circular states that ISC Year 2023 examination papers were available on the website under Examinations → ISC Examination → Previous Years' Question Papers: https://cisce.org/wp-content/uploads/2025/04/CIRCULAR-Specimen-Question-Papers-for-the-ISC-Year-2024-Examination.pdf
+- Official 2025 specimen papers and answer keys are a separate resource class, not actual exam PYQs. CISCE explains that specimen papers are practice tools and individual board questions may vary.
+- Status: actual ICSE/ISC 2025 Main and Improvement paper availability and ISC 2023 previous-paper navigation confirmed by CISCE circulars. Individual subject PDFs, older years, and ICSE 2023 paper links need enumeration.
+- Rights: official availability is not a blanket republication licence; keep links and metadata until CISCE reuse terms are established.
