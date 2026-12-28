@@ -136,3 +136,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 ## Structured source inventory
 - A 29-jurisdiction State PSC/Union Territory inventory is available at `staging/STATE-PSC-SOURCE-INVENTORY.csv` (verified file creation and 29 data rows). It records official archive URLs, paper availability status, answer-key routes, reuse-rights status and next validation notes. This is a source-discovery inventory, not a question import.
+
+- Structural QA snapshot: `staging/QUESTION-DATA-QA-2026-12-28.md` — 66 existing JavaScript records checked for unique IDs, question/answer-index fields, option-index bounds and duplicate normalized text. Structural pass only; no claim of full verification or reuse rights.
