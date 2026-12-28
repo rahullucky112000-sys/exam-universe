@@ -346,3 +346,15 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - CHSE Odisha 2025 question-pattern notification is a pattern/marks notification, not an actual question paper: https://chseodisha.nic.in/wp-content/uploads/2024/11/Notification-for-New-Question-Pattern-for-AHSE2025-1.pdf. The Study Materials page is largely distance-education study material, not an annual PYQ archive. No open annual actual-paper archive confirmed in this pass.
 - WBCHSE official 2026 PDF `Question-Paper-2026-Final.pdf` was checked at page level; its internal heading says **Model Question Paper, Class XII, Semester IV, Urdu**, so classify as model/practice, not actual PYQ: https://wbchse.wb.gov.in/wp-content/uploads/2026/01/Question-Paper-2026-Final.pdf.
 - WBCHSE official 2025 document found in search is centre-in-charge instructions describing exam security/confidential handling, not the question paper itself. 2025 model-paper books and semester model resources are practice material. A public annual actual-paper archive was not confirmed from the official pages inspected.
+
+
+## 46. Goa GBSHSE — three more individual actual paper PDFs located
+- Official board-hosted paper PDFs catalogued in `staging/GOA-BOARD-INDIVIDUAL-PAPERS.csv`:
+  - HSSC 2025 Mathematics & Statistics, code H-4606, 8 pages: https://www.gbshse.in/Admin_website_api/Files/study_material/380455-h-4606.pdf. Cover shows 2025 II 24.
+  - HSSC 2024 English Language-II, code H-4421, 15 pages: https://www.gbshse.in/Admin_website_api/Files/study_material/619267-h-4421.pdf. Cover shows 2024 III 13.
+  - SSC 2024 Mathematics, code S-2024: https://www.gbshse.in/Admin_website_api/Files/study_material/377833-s-2024.pdf.
+- These are actual paper PDFs based on their internal cover/question content; keep HSSC/SSC and subject code distinct. Exact exam-day/session should be taken from PDF cover, not inferred from URL. Rights review still required.
+
+## 47. Telangana DGE and UPMSP — negative/segregation checks
+- Telangana DGE official SSC hub https://bse.telangana.gov.in/SSC_links.aspx and official homepage currently expose results, hall tickets, verification services and SSC notices, but no public historical question-paper archive route was confirmed in this audit. Keep it as a source-discovery lead only; do not import from third-party repositories as official without primary-source confirmation.
+- UPMSP official Board Question Bank https://upmsp.edu.in/Board_QuestionBank.aspx and Board Model Paper https://upmsp.edu.in/Board_ModelPaper.aspx are chapter-wise question banks and model papers for Classes 9–12, not automatically actual previous-year board papers. Keep them in separate question-bank/model categories; do not label them PYQ absent paper-year provenance.
