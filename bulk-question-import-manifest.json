@@ -129,6 +129,60 @@
       ],
       "status": "excluded_ai_generated_content",
       "notes": "Dataset card explicitly says questions and answers are generated using an LLM from Wikipedia chunks. Excluded to preserve Exam Universe's AI-free content policy."
+    },
+    {
+      "id": "open-quiz-commons",
+      "name": "Open Quiz Commons",
+      "url": "https://github.com/prahladyeri/open-quiz-commons",
+      "license": "CC-BY-SA-4.0 (repository-level statement)",
+      "claimedRecords": "Not stated; index.json is a subject taxonomy, not a question export",
+      "format": "JSON datasets under /dataset",
+      "language": "English (observed taxonomy)",
+      "subjects": [
+        "Python",
+        "JavaScript and related technical topics"
+      ],
+      "status": "not_suitable_for_general_school_exam_bank; file_level_review_needed_for_technical_exam_content",
+      "notes": "Fetched README and index.json. Repository currently describes technical MCQs; index.json contains subject/subtopic/module catalogue rather than question records. Do not count taxonomy entries as questions."
+    },
+    {
+      "id": "opentriviaqa",
+      "name": "OpenTriviaQA",
+      "url": "https://github.com/uberspot/OpenTriviaQA",
+      "license": "CC-BY-SA-4.0 (repository README)",
+      "claimedRecords": "Not stated in reviewed README; exact records not counted",
+      "format": "Category text files with question, correct answer and options",
+      "language": "English",
+      "subjects": [
+        "General trivia",
+        "Science",
+        "Geography",
+        "History",
+        "Sports and other trivia"
+      ],
+      "status": "candidate_small_general_trivia; record_count_and_content_audit_required",
+      "notes": "Open-license trivia collection, but not a school/competitive exam corpus. Needs category-file audit, deduplication, answer checking and exact count before import."
+    },
+    {
+      "id": "learnclash-open-trivia",
+      "name": "LearnClash Open Trivia",
+      "url": "https://github.com/Pluxia-GmbH/learnclash-open-trivia",
+      "license": "CC-BY-4.0",
+      "claimedRecords": "100 curated questions across 8 categories",
+      "format": "JSON download",
+      "language": "English",
+      "subjects": [
+        "Science",
+        "Geography",
+        "History",
+        "General Knowledge",
+        "Sports",
+        "Food & Drink",
+        "Mythology",
+        "Pop Culture"
+      ],
+      "status": "candidate_tiny_general_trivia; attribution_and_import_review_required",
+      "notes": "Small trivia starter set, not exam-specific. Keep separate from PYQs and school exam records; no rows imported."
     }
   ],
   "counts": {
@@ -137,5 +191,5 @@
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
   },
-  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded."
+  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded. Open Quiz Commons, OpenTriviaQA and LearnClash are candidates only; no records imported from them."
 }
