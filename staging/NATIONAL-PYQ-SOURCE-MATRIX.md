@@ -222,3 +222,39 @@ This pass rechecked the live official index pages. The following are source-inde
 - RPSC has official paper and answer-key file examples; MPPSC official old-question-paper route is identified but not enumerated; MPSC official PYQ archive remains unverified.
 - Third-party catalogues and search-result PDFs are discovery leads only, not lawful import permission or verified official provenance.
 - No new question records were imported in this pass. This source audit adds no questions to the 3-crore target.
+
+
+## Chhattisgarh, Jharkhand and Odisha PSC — official archive audit, 28 December 2026
+
+### Chhattisgarh Public Service Commission (CGPSC)
+- Official previous-year question-paper route: https://psc.cg.gov.in/pyqp.html
+- Official Commission portal: https://psc.cg.gov.in/
+- Third-party discovery pages claim State Service Prelims Paper I and II and Mains papers for 2020–2024 are available from the official portal; the direct official archive could not be fully enumerated in this search pass, so retain these years as discovery leads until each official file URL is captured.
+- Official model-answer and amended-model-answer documents are discoverable for State Service Prelims 2020–2025. For example, the 2025 cycle was held 22 Feb 2026; model answer published 23 Feb 2026 and amended model answer 25 Mar 2026. The 2024 cycle was held 9 Feb 2025; model answer 12 Feb 2025 and amended key 11 Mar 2025.
+- The amended key is the verification reference; preserve set A/B/C/D columns and deleted-question marks. A key is not the complete question paper and should not be treated as one.
+- Import rule: only import question text from an official question-paper file if that file is directly available and its reuse terms are clear. Do not reconstruct full papers from answer keys. No CGPSC question records imported in this pass.
+
+### Jharkhand Public Service Commission (JPSC)
+- Official previous exam question-paper page: https://jps.jpsc.gov.in/sam_question_paper.php
+- Alternate official portal page: https://www.jpsc.gov.in/sam_question_paper.php
+- The official page is a dynamic "Select Exam" interface. It confirms a previous-question-paper facility but its paper/year options could not be extracted by this search pass.
+- Official answer-key evidence found:
+  - Combined Civil Services (PT) Examination 2025, Advt. 01/2026, Paper II (General Studies): final answer key PDF dated 26 May 2026; includes series A, B, C and D.
+  - Combined Civil Services (PT) Examination (Backlog), Advt. 27/2017, Paper I General Studies: model answer key dated 30 Jan 2024, Series A.
+  - Other corrected-key press releases exist for backlog/current cycles; retain exact advertisement number and paper number.
+- Import rule: keep question-paper series and corresponding final/corrected key aligned. The existence of an official key does not establish that the original question booklet is publicly downloadable or reusable. No JPSC question records imported in this pass.
+
+### Odisha Public Service Commission (OPSC)
+- Official previous-question-paper archive: https://opsc.gov.in/previous_question_papers/
+- The archive provides filters for Post, Advertisement & Year, Test, Paper, Subject and Set, then a Download Question Paper action. This is a structured paper-level discovery interface.
+- Official example: Odisha Civil Services Preliminary Examination 2025 Paper I PDF is hosted on OPSC's official domain. It identifies booklet Series A, code K-77, 100 questions, English/Odia text, with English prevailing in case of discrepancy.
+- Official answer-key notice example: Odisha Civil Services-2023 Preliminary Examination held 15 Dec 2024; provisional keys released 21 Dec 2024. Notice says Set A is the reference and candidates with Sets B/C/D must correlate questions to Set A.
+- Official OCS Preliminary Examination 2021 (held 16 Oct 2022) result/answer-key document contains series distribution and answers, including a question marked "Not Valued". This demonstrates why deleted/not-valued items and set mapping must be preserved.
+- Import rule: record Advertisement & Year, exam date, paper, subject, booklet set and language. Preserve provisional vs final key status and question mapping across sets. Official hosting is provenance, but check reuse terms before bulk republication.
+- No OPSC question records imported in this pass.
+
+### Evidence and count controls
+- OPSC: official filter-based paper archive and a direct official 2025 paper confirmed.
+- JPSC: official previous-paper interface confirmed; dynamic listing not enumerated; official key examples confirmed.
+- CGPSC: official archive route identified; amended keys confirmed through official press material, but per-paper question PDFs still need direct capture.
+- No source-page, key-PDF or archive-entry count is added to the imported-question total.
