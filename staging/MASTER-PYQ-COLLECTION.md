@@ -154,3 +154,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - School-board inventory now covers 18 boards/education portals. Added KSEAB Karnataka official SSLC/II PUC paper routes and Kerala KITE/Samagra free Classes 1–12 question-bank/model resources, with model/assessment content kept separate from actual PYQs.
 
 - School-board/education portal audit now covers 23 entries across 20+ state/UT boards and education departments. Added WBCHSE download centre, BSE Odisha official scoring-key evidence, CHSE Odisha question-bank lead, BIEAP question-paper route and Telangana DGE portal (no public archive confirmed).
+
+- School-board and open-school inventory expanded to 26 entries. Added NIOS public previous-paper indexes (2012–2015 and October 2023 subject PDFs), CGBSE PARAKH 2025–26 models, and UPMSP subject-wise question banks. NIOS current centre-only password-protected exam papers remain excluded.
