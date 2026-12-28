@@ -35,3 +35,9 @@ Competitive bank split by ID prefix:
 
 ## Count policy
 These 66 records are existing candidate/review records, not 66 newly imported bulk-dataset rows. The wider project manifest tracks 186 records across legal QA, original practice, candidate PYQ and competitive transcription categories. Strict fully verified count remains 0; bulk-dataset imports remain 0.
+
+## BPSC Set-I final-key cross-check
+- Compared all 38 BPSC records against the official BPSC final answer key for the 4 January 2025 70th CCE re-examination, Set-I.
+- Result: 38/38 stored answer letters match the official key; 0 mismatches.
+- The current 38-record subset covers Q1–4, Q6–8, Q11–12, Q14–20 and Q22–43. Q9, Q10 and Q21 are missing from this subset. Q5 and Q13 are officially deleted and are not included as normal questions.
+- This is answer-key matching only; question text, option order, explanations and reuse rights remain to be checked.
