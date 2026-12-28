@@ -57,8 +57,11 @@
       "notes": [
         "20 original practice MCQs: 10 Class 10 Mathematics and 10 Class 12 Physics.",
         "Aligned to 2027 model-paper objective format; not copied PYQs and not guaranteed exam predictions.",
-        "Check current subject syllabus and have subject expert review before labeling fully verified."
-      ]
+        "Check current subject syllabus and have subject expert review before labeling fully verified.",
+        "Content drafting was AI-assisted, but the Exam Universe platform must have no runtime AI model/API dependency. This does not count as a platform AI feature."
+      ],
+      "authoringMethod": "ChatGPT-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     },
     {
       "batchId": "bseb-2027-practice-set-002",
@@ -73,8 +76,11 @@
       "notes": [
         "40 original MCQs: 10 each for Class 10 Science, Class 10 Social Science, Class 12 Chemistry and Class 12 Biology.",
         "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
-        "Requires subject-expert editorial review before being marked fully verified."
-      ]
+        "Requires subject-expert editorial review before being marked fully verified.",
+        "Content drafting was AI-assisted, but the Exam Universe platform must have no runtime AI model/API dependency. This does not count as a platform AI feature."
+      ],
+      "authoringMethod": "ChatGPT-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     },
     {
       "batchId": "bihar-board-physics-pyq-candidates",
