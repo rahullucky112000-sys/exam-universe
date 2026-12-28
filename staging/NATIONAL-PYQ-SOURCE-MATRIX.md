@@ -189,3 +189,36 @@ This pass rechecked the live official index pages. The following are source-inde
 - Kerala PSC: official sitemap exposes year-wise previous-paper entries; official provisional/final key examples located.
 - MPPSC and other State PSC official archives still require individual source verification. Third-party solved compilations remain discovery leads only.
 - No question records were imported by this state-archive audit. No index-page count is represented as an imported question count.
+
+
+## MPPSC, RPSC and Maharashtra PSC — follow-up source audit, 28 December 2026
+
+### Madhya Pradesh Public Service Commission (MPPSC)
+- Official old-question-paper portal: https://mppsc.mp.gov.in/Oldquestionpaper
+- The official URL is independently referenced by recent exam-resource indexes. The live portal could not be fully parsed by this search pass, so no exact year/subject inventory is asserted from the official page here.
+- Third-party discovery indexes claim MPPSC State Service Prelims papers across 2018–2026 and older years; these are leads only. A 2023 Prelims Paper-I PDF surfaced on a third-party CDN and contains the paper's printed footer/code, but it is not an official-hosted copy.
+- A third-party catalogue claims it uses MPPSC final answer keys for 2018–2026. Do not import its transcribed questions as official records without matching the exact original MPPSC PDF and official final key.
+- Import gate: canonical source must be the MPPSC official paper URL/file; record Paper I/GS and Paper II/CSAT separately, exact exam date, set/code, deleted questions and final-key status. No MPPSC question records imported in this audit.
+
+### Rajasthan Public Service Commission (RPSC)
+- Official previous-question-paper index: https://rpsc.rajasthan.gov.in/PreviousQuestionPapers.aspx
+- Official static paper files are hosted under https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/
+- Official answer keys are hosted under https://rpsc.rajasthan.gov.in/Static/AnswerKeys/
+- Verified examples from official files:
+  - RAS/RTS Prelims 2023 final key: exam date 01-10-2023; final key issued for result on 20-10-2023; 150 question numbers listed, with deleted items marked by an asterisk.
+  - Rajasthan State and Subordinate Services Combined Competitive (Pre) Exam 2024 model key: exam date 02-02-2025; model key issued 02-02-2025. This is a model/provisional key, not final verification.
+  - RAS/RTS Main 2016 sample-question document is explicitly titled "Sample Question Paper (Not to be quoted)" and must be classified as sample only, not PYQ.
+  - An official previous-paper PDF surfaced for a 2016 RPSC examination, confirming the static previous-paper file path.
+- Important: an official final answer key says it is based on the question paper uploaded on the Commission website. Keep the exact paper/series association; never apply the key to a different set/order.
+- Import gate: RPSC-hosted question-paper files are strong provenance, but check source-specific reuse conditions before republishing their text. No RPSC question records imported in this audit.
+
+### Maharashtra Public Service Commission (MPSC)
+- Official portal: https://mpsc.gov.in/
+- Search surfaced official exam-syllabus, exam-scheme, download and current-status routes, but the JavaScript application returned errors / "page you requested does not exist" to the search index. No reliable official previous-question-paper archive inventory could be confirmed in this pass.
+- Do not substitute coaching-site PDFs or candidate uploads for an official MPSC paper. Continue discovery via the Commission's own current portal and official notices; preserve exact URL/date when a document is found.
+- Status: official portal located; PYQ archive not verified. No MPSC question records imported.
+
+### Evidence and record-count discipline
+- RPSC has official paper and answer-key file examples; MPPSC official old-question-paper route is identified but not enumerated; MPSC official PYQ archive remains unverified.
+- Third-party catalogues and search-result PDFs are discovery leads only, not lawful import permission or verified official provenance.
+- No new question records were imported in this pass. This source audit adds no questions to the 3-crore target.
