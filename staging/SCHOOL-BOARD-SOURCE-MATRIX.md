@@ -358,3 +358,10 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 ## 47. Telangana DGE and UPMSP — negative/segregation checks
 - Telangana DGE official SSC hub https://bse.telangana.gov.in/SSC_links.aspx and official homepage currently expose results, hall tickets, verification services and SSC notices, but no public historical question-paper archive route was confirmed in this audit. Keep it as a source-discovery lead only; do not import from third-party repositories as official without primary-source confirmation.
 - UPMSP official Board Question Bank https://upmsp.edu.in/Board_QuestionBank.aspx and Board Model Paper https://upmsp.edu.in/Board_ModelPaper.aspx are chapter-wise question banks and model papers for Classes 9–12, not automatically actual previous-year board papers. Keep them in separate question-bank/model categories; do not label them PYQ absent paper-year provenance.
+
+
+## Bihar School Examination Board (BSEB) — direct actual-paper lead
+- An official-domain PDF is indexed at https://biharboardonline.com/files/107-ARABIC%20%28SIL%29.pdf and its internal heading identifies **Secondary School Examination, 2025**, **Set-II**, **Arabic (SIL)**, Annual Class X, subject code 107.
+- This is an actual examination paper, not a model paper. Record it as Class X / 2025 / Arabic (SIL) / Set-II / code 107; preserve the official URL exactly.
+- The paper is currently a single verified direct-paper lead. This search did not establish a complete year/subject/set archive or any broader count. Further BSEB subject links need individual capture and internal-cover verification.
+- Rights: official hosting does not establish republication permission. Retain bibliographic metadata and official link only until BSEB reuse rights are confirmed. No question text imported.
