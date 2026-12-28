@@ -1,1 +1,1 @@
-{"name":"Exam Universe","short_name":"Exam Universe","start_url":"./","display":"standalone","background_color":"#f7f9fc","theme_color":"#102a56","icons":[]}
+{"name":"Exam Universe","short_name":"Exam Universe","start_url":"./","scope":"./","display":"standalone","background_color":"#171725","theme_color":"#7057e8","description":"Hindi and English exam preparation, practice and learning.","icons":[{"src":"assets/exam-universe-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
