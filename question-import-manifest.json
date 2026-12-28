@@ -24,16 +24,35 @@
         "Do not use as correct exam answers until verified against current primary legal sources.",
         "No exam-year/PYQ claim is assigned."
       ]
+    },
+    {
+      "batchId": "legal-qa-batch-002",
+      "file": "question-import-batches/legal-qa-batch-002.jsonl",
+      "recordsStaged": 30,
+      "sourceDataset": "IndianLegal-QA",
+      "sourceDatasetUrl": "https://github.com/Sakib-Dalal/IndianLegal-QA",
+      "sourceLicense": "Apache-2.0",
+      "attribution": "IndianLegal-QA by Sakib Dalal",
+      "sourceDatasetClaimedRecords": 120640,
+      "recordsFetchedAndStaged": 30,
+      "sourceRecordRange": "31-60",
+      "verificationStatus": "pending_review",
+      "learnerFacing": false,
+      "notes": [
+        "Next 30 source rows; exact text preserved from source JSONL.",
+        "Source dataset includes some potentially inaccurate or outdated constitutional references; every record requires current primary-source verification.",
+        "No PYQ year/exam claim assigned."
+      ]
     }
   ],
   "totals": {
-    "recordsStaged": 30,
+    "recordsStaged": 60,
     "recordsVerified": 0,
     "recordsPublished": 0,
-    "recordsPendingReview": 30
+    "recordsPendingReview": 60
   },
   "nextSteps": [
-    "Obtain and review the complete dataset under its Apache-2.0 terms.",
+    "Continue staging batches from datasets with compatible licenses and clear provenance.",
     "Check every item against current primary legal sources.",
     "Deduplicate, normalize language and add exam/topic metadata.",
     "Import additional properly licensed school and exam datasets in batches.",
