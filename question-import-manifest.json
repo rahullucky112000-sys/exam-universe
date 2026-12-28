@@ -43,15 +43,32 @@
         "Source dataset includes some potentially inaccurate or outdated constitutional references; every record requires current primary-source verification.",
         "No PYQ year/exam claim assigned."
       ]
+    },
+    {
+      "batchId": "bseb-2027-practice-set-001",
+      "file": "question-import-batches/bseb-2027-practice-set-001.json",
+      "recordsStaged": 20,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": true,
+      "notes": [
+        "20 original practice MCQs: 10 Class 10 Mathematics and 10 Class 12 Physics.",
+        "Aligned to 2027 model-paper objective format; not copied PYQs and not guaranteed exam predictions.",
+        "Check current subject syllabus and have subject expert review before labeling fully verified."
+      ]
     }
   ],
   "totals": {
-    "recordsStaged": 60,
+    "recordsStaged": 80,
     "recordsVerified": 0,
-    "recordsPublished": 0,
-    "recordsPendingReview": 60
+    "recordsPublished": 20,
+    "recordsPendingReview": 80
   },
   "nextSteps": [
+    "Review the first BSEB 2027 original practice set against current syllabus and official textbook; expand subject coverage.",
     "Continue staging batches from datasets with compatible licenses and clear provenance.",
     "Check every item against current primary legal sources.",
     "Deduplicate, normalize language and add exam/topic metadata.",
