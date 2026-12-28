@@ -271,3 +271,18 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - NDLI CISCE collection describes ICSE Class X and ISC Class XII previous papers for 2019–2024 across various subjects; collection page: https://ndl.iitkgp.ac.in/se_document/cisce/cisce/IN__C_f_t_I_S_C_E____1_C_12__3_P_Q_P__7_8
 - NDLI also exposes individual ICSE 2017 subject records, e.g. Biology Paper 3: https://ndl.iitkgp.ac.in/se_document/cisce/cisce/icse2017_class10_523_sci_3_2017_pdf
 - This extends the CISCE discovery window beyond the 2023/2025 official circular evidence, but each item still requires source file, year, subject and rights checks. Treat NDLI as a discovery/access repository and CISCE as the content provider.
+
+
+## 36. Nagaland Board of School Education (NBSE) — NDLI actual-paper collections
+- Class X collection: https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_10__18_19
+- Class XII collection: https://www.ndl.iitkgp.ac.in/se_document/nl_school_board/nbsenl/IN__N__1_C_12__26_27
+- NDLI metadata identifies NBSE as content provider and describes actual Class X and XII question papers for 2021, 2022, 2023 and 2024; access restriction is Open. Subject lists include academic and vocational papers.
+- Status: two level-specific collections confirmed. Enumerate individual subject/year assets, validate paper headers and preserve subject, medium, exam session and set. Official NBSE specimen/model papers remain separate.
+- Rights: NDLI Open access is not a blanket republication licence; item-level reuse terms and provenance review required.
+
+## 37. Goa Board of Secondary and Higher Secondary Education (GBSHSE) — NDLI archive extension
+- Class X collection: https://www.ndl.iitkgp.ac.in/se_document/gbshse/gbshse/IN__G__1_C_10__3_4
+- Class XII collection: https://www.ndl.iitkgp.ac.in/se_document/gbshse/gbshse/IN__G__1_C_12__7_8
+- NDLI metadata identifies GBSHSE as content provider and exposes question-paper collections for 2018–2024, including academic sessions 2018, 2019, 2021–22, 2022–23, 2023–24 and 2024–25. Separate subject/session links are listed inside each collection.
+- Status: both levels confirmed. Capture year/session and subject separately; do not merge SSC and HSSC or treat session labels as individual question records. Cross-check against the board's official Question Papers section.
+- Rights: open repository access does not itself authorize republication; retain source links pending item-level rights review.
