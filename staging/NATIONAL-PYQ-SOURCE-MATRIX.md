@@ -355,3 +355,46 @@ This pass rechecked the live official index pages. The following are source-inde
 - MPSC: official portal and archive workflow identified; third-party indexes provide candidate inventory leads but not independently validated file-by-file.
 - Specimen papers, model papers, actual PYQs, first keys, revised keys and final keys remain distinct records.
 - No question records imported by this audit; no third-party claimed archive total is counted toward Exam Universe's question target.
+
+
+## Uttarakhand, Himachal Pradesh, Goa and Sikkim PSC — expanded source audit, 28 December 2026
+
+### Uttarakhand Public Service Commission (UKPSC)
+- Official portal: https://psc.uk.gov.in/
+- Candidate Corner is reported to contain an Old Question Papers section, with answer keys and syllabus in the same navigation area. The exact stable archive URL and its current paper listing were not independently captured in this pass.
+- Third-party source indexes point to UKPSC-hosted files and describe Upper PCS papers for 2010, 2012, 2016, 2021, 2024 and 2025, with gaps by stage/year. Treat this as a discovery lead only until each PDF is fetched from the commission domain and matched to the official key.
+- Some 2024/2025 papers are transcribed or mirrored by third parties. Do not import those transcriptions as official until the exact official file is confirmed. UKPSC site copyright footer reserves rights; link to official files and do not re-host question text absent a reuse basis.
+- Status: official portal and claimed archive-navigation route identified; paper-level inventory and rights review pending. No UKPSC question records imported.
+
+### Himachal Pradesh Public Service Commission (HPPSC)
+- Official archive landing page: https://hppsc.hp.gov.in/CommonControls/ViewContinuousLinkPage (page title: “Syllabi & Previous Year Question Papers”).
+- Official homepage: https://hppsc.hp.gov.in/; its navigation explicitly lists Syllabi & Previous Year Question Papers, including Previous Question Papers, and a separate Results > Answer Keys area.
+- The official archive landing page exposes separate Syllabi and Previous Question Papers archive sections. A third-party index points to HPAS papers from 2017–2025, including prelims and mains/optional papers; those year/subject counts are leads and must be reconciled against the commission's own archive files.
+- Do not assume an answer key exists for every paper; the previous-paper archive and answer-key/result archive are distinct. Capture exam year, actual exam date, stage, subject, paper and key status separately.
+- Status: official previous-paper archive confirmed; detailed official file inventory and reuse rights pending. No HPPSC question records imported.
+
+### Goa Public Service Commission (GPSC)
+- Official question-paper page: https://gpsc.goa.gov.in/question-paper/
+- Official-domain PDF example: https://gpsc.goa.gov.in/wp-content/uploads/QuestionPaper/553.pdf
+- The official PDF is a Goa Civil Service Junior Scale Officers Examination 2022 Question-Answer Booklet, Part C: General Knowledge & Current Affairs; dated 30 March 2022, duration two hours, 75 marks. It contains objective and subjective questions.
+- This direct official PDF demonstrates that at least one actual Goa Civil Service paper is publicly hosted, even though a recent third-party summary reported “No archives to show” on the current Question Paper page. Do not generalize that page state to all historic documents.
+- Current Question Paper page was indexed as an official landing page, but its visible parsed text did not enumerate downloadable entries. Continue capturing individual PDF links and metadata from the official page.
+- Rights: official hosting is provenance, not permission for bulk republication. Keep official links and bibliographic metadata unless a clear reuse licence is found.
+- Status: official archive landing page plus one direct official 2022 paper confirmed. No Goa GPSC question records imported.
+
+### Sikkim Public Service Commission (SPSC)
+- Official question-bank route: https://spsc.sikkim.gov.in/Question_Bank.html
+- Official-domain PDF example: https://spsc.sikkim.gov.in/Question%20Bank/CO_Paper_1-Compulsory.pdf
+- Institutional discovery catalogue: https://ndl.iitkgp.ac.in/cd_document/spsc/spsc/root
+- NDLI catalogue identifies Sikkim PSC as the content provider and lists multiple paper families, including Sikkim Services (Combined) Preliminary 2022 GS-I; State Civil Service 2017 prelims GS-I/II and mains compulsory/optional subjects; Accounts Clerk/Junior Store Keeper 2023 prelims Papers I/II and 2018 mains; and Printing & Stationery Examination 2021.
+- NDLI item records show “Open” access restriction and PDF metadata, but open access for viewing is not itself a blanket republication licence. Retain SPSC as original content provider and check item-level rights before copying question text.
+- Official-hosted PDF example confirms question-paper content on the SPSC domain. Capture each paper as a separate exam/post/year/stage/subject record; do not count catalogue entries as question records.
+- The Commission's website footer reserves rights. Prefer linking to official PDFs and retaining source metadata unless explicit reuse permission is documented.
+- Status: official question-bank route and official PDF confirmed; NDLI gives historical discovery coverage. No SPSC question records imported.
+
+### Audit outcome and controls
+- HPPSC: official previous-question-paper archive and separate answer-key navigation confirmed.
+- Goa GPSC: official Question Paper page and a direct 2022 Goa Civil Service question-answer booklet confirmed.
+- Sikkim SPSC: official Question Bank route and official PDF confirmed; NDLI catalogues multiple historical papers.
+- UKPSC: official portal and Candidate Corner archive-navigation lead identified; direct paper-level official inventory still needs capture.
+- No new question text was imported in this audit. Third-party year counts and NDLI catalogue entries are not Exam Universe question imports. Rights review remains mandatory before republication.
