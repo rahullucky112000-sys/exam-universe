@@ -160,7 +160,7 @@ window.EU_PYQ_DATA = [
     chapter:"Magnetism and Matter",
     topic:"Magnetic property of nickel",
     question:"निकेल किस प्रकार का पदार्थ है?",
-    options:["प्रतिचुम्बकीय","अनुचुम्बकीय","लौहचुम्बकीय","इनमें से कोई नहीं"],
+    options:["प्रतिचुम्बकीय","अनुचुम्बकीय","बहुचुम्बकीय","इनमें से कोई नहीं"],
     answerIndex:2,
     explanation:"निकेल सामान्य ताप पर लौहचुम्बकीय (ferromagnetic) पदार्थ है।",
     sourceType:"Third-party scan of previous-year paper",
