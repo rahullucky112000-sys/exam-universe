@@ -183,6 +183,24 @@
       ],
       "status": "candidate_tiny_general_trivia; attribution_and_import_review_required",
       "notes": "Small trivia starter set, not exam-specific. Keep separate from PYQs and school exam records; no rows imported."
+    },
+    {
+      "id": "highschoolbench-mcq",
+      "name": "HighSchoolBench-MCQ",
+      "url": "https://huggingface.co/datasets/SciKnowOrg/HighSchoolBench-MCQ",
+      "license": "Not clearly stated on the reviewed dataset page",
+      "claimedRecords": "6,904 (dataset description claim); viewer preview showed 1.56k in one subset and 236 train rows in selected subset",
+      "format": "Parquet; multiple-choice with context, options and correct answers; some items image-dependent",
+      "language": "English",
+      "subjects": [
+        "Mathematics",
+        "Biology",
+        "History",
+        "Chemistry",
+        "Physics and other STEM"
+      ],
+      "status": "hold_license_and_exact_count_review",
+      "notes": "Real standardized high-school assessments/academic competitions are described, but no clear license was found in the reviewed page. Subsets/splits and image-dependent questions complicate exact usable count. Do not download/import or count until license and source rights are verified."
     }
   ],
   "counts": {
@@ -191,5 +209,5 @@
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
   },
-  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded. Open Quiz Commons, OpenTriviaQA and LearnClash are candidates only; no records imported from them."
+  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded. New sources audited: Open Quiz Commons, OpenTriviaQA, LearnClash Open Trivia and HighSchoolBench-MCQ; none imported."
 }
