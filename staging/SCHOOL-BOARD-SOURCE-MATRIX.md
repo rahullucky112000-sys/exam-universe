@@ -252,3 +252,22 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - Classification: 2006–2007 HSC/HSSC archive = actual historical examination paper source; 2026–27 page = model/sample papers.
 - Status: archive landing page confirmed through official MPBSE search indexing; direct page retrieval was unavailable in this audit, so individual image links, subjects, sets and paper counts remain unenumerated. Do not count the two year labels as question records.
 - Rights: official hosting does not establish republication permission. Preserve official links and metadata; review image reuse terms before reproducing text.
+
+
+## 33. Chhattisgarh State Open School (CGSOS) — NDLI repository records
+- NDLI collection, Class X papers 2021–2023: https://www.ndl.iitkgp.ac.in/se_document/cg_sos/cg_sos/IN__C__1_C_10__7_P_Q_P__13_21
+- NDLI collection, Class XII papers 2021–2023: https://www.ndl.iitkgp.ac.in/se_document/cg_sos/cg_sos/IN__C__1_C_12__3_P_Q_P__13_14
+- NDLI metadata identifies Chhattisgarh State Open School as content provider and describes previous examination papers across multiple subjects. The repository marks access restriction as Open.
+- Status: discovery/metadata record confirmed for both levels and 2021–2023. Individual subject assets and source-file provenance need extraction and validation against CGSOS; do not infer an exact paper count from collection pages.
+- Rights: NDLI open access is access status, not automatically a republication licence. Keep metadata/links pending item-level terms.
+
+## 34. Council of Higher Secondary Education, Manipur (COHSEM) — NDLI record
+- NDLI record: Higher Secondary Examination Improvement 2018, Class XII: https://www.ndl.iitkgp.ac.in/se_document/cohsem/cohsem/IN__C_o_H_S_E_M__1_P_Q_P_f_C_X__5_I_2018__31_32
+- NDLI metadata identifies COHSEM as content provider, English language, Class XII, Improvement Question Paper 2018, with Open access restriction.
+- Status: one official-provider collection record located through NDLI; this does not establish a complete COHSEM annual paper archive. Keep Improvement 2018 distinct from regular annual papers.
+- Rights: open access does not equal bulk republication permission; preserve provider attribution and review item terms.
+
+## 35. CISCE archive coverage extension via NDLI
+- NDLI CISCE collection describes ICSE Class X and ISC Class XII previous papers for 2019–2024 across various subjects; collection page: https://ndl.iitkgp.ac.in/se_document/cisce/cisce/IN__C_f_t_I_S_C_E____1_C_12__3_P_Q_P__7_8
+- NDLI also exposes individual ICSE 2017 subject records, e.g. Biology Paper 3: https://ndl.iitkgp.ac.in/se_document/cisce/cisce/icse2017_class10_523_sci_3_2017_pdf
+- This extends the CISCE discovery window beyond the 2023/2025 official circular evidence, but each item still requires source file, year, subject and rights checks. Treat NDLI as a discovery/access repository and CISCE as the content provider.
