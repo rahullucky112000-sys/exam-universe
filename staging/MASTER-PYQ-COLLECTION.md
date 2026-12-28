@@ -132,3 +132,7 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - 57 competitive question transcriptions: 19 CTET Aug 2023 Paper I Set A and 38 BPSC 70th CCE 4-Jan-2025 re-exam Series I; answers were matched against official keys, but transcription fidelity and republication rights are still unresolved.
 - Strict fully verified record count remains 0. A matched answer key does not by itself establish question-text fidelity or permission to republish.
 - Bulk dataset imports remain 0; dataset size claims and source archive counts are never included in imported-record totals.
+
+
+## Structured source inventory
+- A 29-jurisdiction State PSC/Union Territory inventory is available at `staging/STATE-PSC-SOURCE-INVENTORY.csv` (verified file creation and 29 data rows). It records official archive URLs, paper availability status, answer-key routes, reuse-rights status and next validation notes. This is a source-discovery inventory, not a question import.
