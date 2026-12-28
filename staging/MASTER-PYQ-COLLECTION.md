@@ -170,3 +170,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - MPBSE update: official old-paper index `https://mpbse.nic.in/qpapers.htm` lists actual HSC Class X and HSSC Class XII paper-image collections for 2006 and 2007. This is distinct from the current 2026–27 model-paper page. Individual image links/subjects and rights review remain pending; year labels are not question records.
 
 - NDLI discovery update: CGSOS Class X and XII previous-paper collections (2021–2023) identify Chhattisgarh State Open School as provider; COHSEM Class XII Improvement 2018 record identifies Manipur's Council of Higher Secondary Education as provider. CISCE NDLI collection extends ICSE/ISC subject-paper discovery to 2019–2024, with individual ICSE 2017 items. NDLI Open status is not republication permission; asset-level checks remain required.
+
+- NBSE/GBSHSE update: NDLI confirms NBSE Class X and XII question-paper collections for 2021–2024, and Goa GBSHSE Class X/XII collections exposing sessions from 2018–2024. Individual paper assets, exact subject/session and item-level rights checks remain pending; NDLI Open status is not republication permission.
