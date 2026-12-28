@@ -326,3 +326,32 @@ This pass rechecked the live official index pages. The following are source-inde
 - APPSC: official paper archive and staged answer-key archive confirmed, with paper-level notification/post/subject structure.
 - TGPSC: official old-question-paper and candidate key/OMR routes confirmed, with multiple recruitment-paper categories visible.
 - No new question records imported. Archive entries, notifications and key files remain source metadata, not question imports.
+
+
+## Karnataka and Maharashtra PSC — expanded archive audit, 28 December 2026
+
+### Karnataka Public Service Commission (KPSC)
+- Official portal: https://kpsc.kar.nic.in/
+- Official KAS/previous-question-paper routes surfaced through KPSC's old portal and paper links: https://kpsc.kar.nic.in/QuestionPaper.aspx (verify current redirect and official navigation before use).
+- Official-hosted paper examples surfaced with source-domain evidence:
+  - Recruitment Examinations for Other Posts, General Paper Paper-I, held 16 Jun 2023; bilingual English/Hindi.
+  - Same examination family, General Paper Paper-I, held 21 Sep 2023; bilingual English/Hindi.
+  - Gazetted Probationers (Group A and B) Prelims Paper-II (General Studies, Science & Mental Ability), held 24 Aug 2020; English/Kannada.
+  - FDA/SDA 2011 booklets are explicitly marked SPECIMEN; classify as specimen/model material, not actual PYQ.
+- Current KAS archive discovery indexes report prelims/mains papers for 2020–2026 and older recruitment-paper collections. These are discovery leads; verify each PDF against KPSC's own listing, notification and answer-key chart.
+- KPSC answer-key pages may distinguish provisional and final key answers. Do not mark a question verified from a provisional key if a final key exists.
+- Import rule: separate KAS Prelims Paper I and II, Mains language/essay/GS papers, and recruitment-specific general/specific papers. Record the actual exam date, notification, paper code, language and key stage. No KPSC questions imported in this audit.
+
+### Maharashtra Public Service Commission (MPSC)
+- Official portal: https://mpsc.gov.in/
+- Official candidate-information menu reportedly exposes Previous Question Papers and Answer Keys of Examinations; direct portal is a JavaScript application and the archive could not be independently parsed in this pass.
+- Official-source discovery indexes report a broad archive from 2009–2026 across Rajyaseva/State Services, Group B, Group C, Engineering, Forest, Judicial and other recruitments. One index claims 1,284 question papers and 773 answer keys; this is a third-party count, not verified project inventory and not to be imported as a count.
+- Specific discovery example: MPSC Group C Prelims 2021, exam held 3 Apr 2022, Booklet Set A, 100-question General Ability Test, with first and final answer keys linked to MPSC. Capture and verify the original MPSC files before digitization.
+- Another index reports 2025 Maharashtra Civil Services Gazetted Combined Prelims Advertisement 012/2025 Paper I and Paper II, plus 2025 mains optional papers. Verify exact official file and advertisement association.
+- Import rule: use advertisement number as primary key; preserve exam year vs actual exam date (they can differ), stage, paper, set, language, first/provisional/final/revised key status. Treat re-uploads of the same paper as duplicate files, not separate exams. No MPSC questions imported in this audit.
+
+### Evidence and count controls
+- KPSC: multiple official-domain paper examples found, but full official inventory and reuse permission need per-file verification.
+- MPSC: official portal and archive workflow identified; third-party indexes provide candidate inventory leads but not independently validated file-by-file.
+- Specimen papers, model papers, actual PYQs, first keys, revised keys and final keys remain distinct records.
+- No question records imported by this audit; no third-party claimed archive total is counted toward Exam Universe's question target.
