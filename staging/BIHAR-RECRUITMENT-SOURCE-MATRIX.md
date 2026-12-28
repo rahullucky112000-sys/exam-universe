@@ -41,3 +41,29 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - CSBC: official portal identified; 2025 Constable papers for six dates reported as official; no permanent central archive.
 - BPSSC: official portal identified; no official PYQ archive found; circulated papers must be treated as memory-based unless an official source is located.
 - No new Bihar recruitment question records are imported by this matrix.
+
+
+## Bihar paper-level corrections and official evidence — 28 December 2026
+
+### BPSC 70th and 71st CCE: distinguish exam sittings and answer-key cycles
+- Official BPSC question-booklet hub: https://bpsc.bihar.gov.in/question-booklets/
+- Official 70th CCE (Preliminary) final answer key for the original sitting dated 13 December 2024: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/NB-2025-01-17-02.pdf . It explicitly identifies the 70th Integrated CCE, exam date 13-12-2024, final key, booklet sets E/F/G/H. Do not apply this key to the 4 January 2025 re-exam sitting.
+- Official 71st CCE (Preliminary) final answer key for 13 September 2025: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/31-10-25-3-Final-Answer-Key-71st-CCE-Pre_BPSC-20251031-bmkwic.pdf . It contains sets E/F/G/H and explicit deleted-question remarks. Keep deleted questions and reasons in the audit trail; do not score them as ordinary answered questions.
+- Third-party indexes link to official BPSC-hosted question-booklet PDFs for the 67th re-exam, 68th, 69th, 70th and 71st cycles, but the index itself is not a question source. Resolve every PDF on the BPSC domain and pair with the exact sitting's final key before import. BPSC question papers are not assumed to be freely republishable merely because PDFs are public; preserve official links and metadata unless a clear reuse permission is documented.
+- Existing 38 records in `competitive-pyq-data.js` are labelled BPSC 70th CCE Re-exam 2025 Series I. Keep the separate 4 January 2025 sitting identity; do not cross-match with the 13 December 2024 key. Re-audit every item against its own exact booklet and the correct official key.
+
+### BSEB: official model paper is not a historical paper archive
+- Official BSEB model-paper routes: https://biharboardonline.com/modelpapermatric.html and https://biharboardonline.com/modelpaperinter.html
+- Current source audit did not establish a permanent official BSEB historical PYQ archive. A current independent source review reports that official BSEB website provides model papers, while papers advertised elsewhere as prior-year papers are aggregator-hosted and not linked as official BSEB releases. Treat these copies as unverified unless the original official paper provenance is established.
+- Store BSEB official model papers under `official_model_paper`; store verified historical papers under `verified_pyq` only after primary-source confirmation. Original Exam Universe practice stays under `original_practice`.
+
+### CSBC Constable 2025: six exam-date records, not one generic paper
+- Official recruitment page: https://csbc.bihar.gov.in/advertisement-by-group-details/29 (Advt. 01/2025).
+- The official recruitment page identifies Bihar Police Constable, Advt. 01/2025, 19,838 vacancies. The source audit identifies six official question-paper dates for this cycle: 16, 20, 23, 27, 30 July and 3 August 2025. Capture each paper separately with its exact exam date, booklet/set and source PDF. Do not assume there is a single combined paper file.
+- The official portal's recruitment page and notices are the source of truth; third-party compilations are discovery aids only. Older circulating Constable papers are memory-based unless an official paper is located.
+
+### Status update
+- BPSC: official final-key PDFs for 70th original sitting and 71st CCE confirmed; exact 70th re-exam key matching remains a separate task.
+- BSEB: model-paper sources confirmed; historical PYQ archive not established in this audit.
+- CSBC: official Advt. 01/2025 page and six paper-date leads recorded; individual PDFs still require per-file validation and rights review.
+- No new question records imported by this source audit. Answer-key entries, exam dates and source-page links are not question records.
