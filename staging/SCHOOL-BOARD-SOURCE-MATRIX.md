@@ -204,3 +204,33 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - These are subject question banks, not necessarily past annual examination papers. Store as `official_question_bank`, not `verified_pyq`.
 - Status: official question bank confirmed; direct files and current session coverage need enumeration.
 
+
+
+## 27. Delhi Directorate of Education (DoE), GNCT Delhi
+- Official examination-material hub: https://www.edudel.nic.in/edu/examinationmaterial.html
+- Official previous-year question-paper index: https://edustud.nic.in/edu/pyqp_2020_21.html
+- The index lists CBSE Class X and XII Main and Compartment papers for 2017, 2018, 2019 and 2020. These are CBSE examination papers mirrored by Delhi DoE, not a separate Delhi state board examination.
+- Official DoE question-bank page: https://edustud.nic.in/edu/question_bank_2020_21.html — includes chapter-wise resources described as question banks on CBSE previous-year papers for Class X/XII (2025 and 2026 listings), plus other question-bank entries.
+- Official DoE sample/practice page: https://edustud.nic.in/edu/SampleQuestionPapers.html — includes DoE practice papers for Classes 3–12 (2025–26/2026–27) and earlier sample/practice sets. Keep these as official practice papers, not PYQ.
+- Status: actual CBSE Main/Compartment paper index confirmed for 2017–2020; DoE practice and chapter-wise question banks separately confirmed. Deduplicate against CBSE source records by exact paper/session/set.
+- Rights: Delhi DoE hosting does not itself establish republication permission; preserve CBSE/DoE provenance and review reuse terms.
+
+## 28. Himachal Pradesh Board of School Education (HPBOSE)
+- Official model-paper page: https://www.hpbose.org/ModelQuesPpr.aspx
+- The current page lists model question papers across Classes 3, 5, 8, 9, Matric, Plus One and Plus Two, including regular and E-Series resources and vocational subjects.
+- Official notification index: https://www.hpbose.org/notification.aspx — notices include availability/revision of model papers.
+- Status: official model-paper source confirmed; a public official archive of actual past annual board question papers was not established in this pass. Do not label model papers as PYQs.
+- Rights: model-paper publication is not blanket republication permission; retain official links and item-level rights review.
+
+## 29. Tripura Board of Secondary Education (TBSE)
+- Official board portal: https://tbse.tripura.gov.in/
+- Official Class XII model-question PDF: https://tbse.tripura.gov.in/sites/default/files/Model%20Question%20Papers%20-XII.pdf — includes subject-wise Class XII model questions marked 2020–2021.
+- Status: official model-paper PDF confirmed. No official public archive of actual past Madhyamik/Higher Secondary examination papers was confirmed in this audit. Third-party PYQ pages are discovery leads only and are not approved primary-source imports.
+- Rights: link to the official model PDF; do not infer permission to republish question text.
+
+## 30. Jammu & Kashmir Board of School Education (JKBOSE)
+- Official board portal: https://jkbose.nic.in/
+- Official model-paper/question-bank discovery route: use the board's current academic/download sections; the exact stable page URL needs a fresh direct-link capture before ingest.
+- Third-party archive leads report actual papers for some 2022–2026 sessions, but these are not primary official sources and remain unverified for source provenance and reuse. Do not ingest them as verified PYQs without original paper/source confirmation.
+- Status: public official model papers and question-bank materials are discoverable; an official public archive of actual past annual papers was not confirmed in this pass.
+- Rights: no third-party redistribution assumed; keep any leads in a separate research queue until verified.
