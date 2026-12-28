@@ -286,3 +286,11 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - NDLI metadata identifies GBSHSE as content provider and exposes question-paper collections for 2018–2024, including academic sessions 2018, 2019, 2021–22, 2022–23, 2023–24 and 2024–25. Separate subject/session links are listed inside each collection.
 - Status: both levels confirmed. Capture year/session and subject separately; do not merge SSC and HSSC or treat session labels as individual question records. Cross-check against the board's official Question Papers section.
 - Rights: open repository access does not itself authorize republication; retain source links pending item-level rights review.
+
+
+## 38. NDLI item-level paper lead register and source attribution corrections
+- Item-level paper lead CSV: `staging/NDLI-INDIVIDUAL-PAPER-LEADS.csv`. It records seven individual NBSE papers with NDLI metadata (year, level, subject, page count) plus collection-only leads for MBSE Mizoram and MBOSE Meghalaya.
+- NBSE examples include Class X English 2024, Class XII Hindi 2023/2024, Computer Science 2024, and History 2021–2023. These are discovery records only; no question text has been imported. Rights review remains required.
+- Important board-name correction: NDLI collection URL under `mbse_mizoram/mbse` identifies **Mizoram Board of School Education (MBSE)**, including Class XI/XII papers 2021–2025. It must not be attributed to Meghalaya. Meghalaya's MBOSE records use the separate `mbse/mbose` collection namespace.
+- BSEB NDLI Class XII record located during audit describes model question papers and syllabus, not actual past board examination papers. It is explicitly excluded from PYQ classification. This supports the existing rule that Bihar Board model papers stay in the model-paper category.
+- Lead counts are source records only, not imported question counts. The CSV currently has 12 data rows; collection rows are not paper/question records.
