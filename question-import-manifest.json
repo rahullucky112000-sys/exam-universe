@@ -245,13 +245,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-010",
+      "file": "question-import-batches/bseb-2027-practice-set-010.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original Class 12 MCQs: 20 Mathematics and 20 Physics.",
+        "Syllabus-oriented original practice aligned broadly to BSEB Intermediate 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "Structural shape, unique IDs and duplicate-question checks pass; factual, subject-expert and current-syllabus review remains mandatory.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 466,
+    "recordsStaged": 506,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 406,
+    "recordsPendingReview": 446,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
