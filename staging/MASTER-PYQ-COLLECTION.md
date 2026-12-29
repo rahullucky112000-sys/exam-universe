@@ -433,3 +433,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Run with Node.js: `node scripts/validate-question-imports.js`
 - Checks manifest/file record-count agreement, JSON/JSONL parsing, stable-ID duplicates, exact duplicate-question warnings, MCQ option count and answer-index range.
 - The script deliberately skips non-JSON JavaScript bank files and reports them. It is structural QA only; it does not prove factual correctness, answer-key correctness, PYQ provenance, source fidelity or republication rights.
+
+
+## Original BSEB practice batch 008 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-008.json`
+- 40 original MCQs: 10 each for Class 10 English, Class 10 Hindi, Class 12 Physics and Class 12 Chemistry.
+- Unique IDs and non-duplicate question stems were checked across the practice batches; answer-index and four-option structure checks pass.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Subject-expert and current-syllabus review remains mandatory.
+- Updated tracked total: 426 staged, 0 strictly verified, 60 existing published records, 366 pending review. Batch 008 remains staging-only.
