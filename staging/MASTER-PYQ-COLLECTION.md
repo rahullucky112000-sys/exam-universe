@@ -318,3 +318,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - The 70th CCE Mains catalogue lists 42 paper entries; 28 direct BPSC PDF URLs are now individually recorded, with 14 entries still unresolved.
 - Added six more CCE optional papers (Mechanical Engineering, Philosophy, Physics, Psychology, Sociology, Statistics) and separate CDPO Psychology/Labour papers. Keep CCE optional subjects distinct from CDPO and FAO specialist papers.
 - Core paper dates and optional/specialist dates are recorded in the BPSC CSV; no question text imported and rights review required.
+
+
+### BPSC 70th CCE-linked FAO papers — all three subjects
+- Added FAO Economics (code 44), Mathematics (code 45) and Statistics (code 46), each 3h/300 marks, exam 30-04-2025, with official serials recorded.
+- Added regular CCE optional Zoology (code 28, 100 questions, 24 pages). Keep it distinct from the FAO specialist papers.
+- The 70th CCE index has 42 entries; 31 direct official PDFs are now catalogued, with 11 entries unresolved.
