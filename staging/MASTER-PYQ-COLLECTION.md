@@ -359,3 +359,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSSC Police SI source audit
 - Advt. 02/2023 and 05/2025 official notice trails were reviewed. They expose exam schedules, admit-card/centre lists, results and specimen OMR instructions, but no public permanent question-booklet PDF or official answer-key PDF was found in this pass.
 - Specimen OMR sheets and candidate marks/results are not question papers. Third-party circulated scans remain excluded until primary official provenance is established.
+
+
+### BSEB source reclassification and one separate official coaching paper
+- The 2025 Class X Arabic (SIL) PDF previously treated as an actual paper is in fact a handwritten candidate answer/response script, not a clean question booklet. It is now excluded from PYQ question-paper counts.
+- A separate official BSEB Free Coaching Programme JEE entrance booklet from December 2025 is catalogued: Class 11, Set A, code 3333-X, serial 3333-003461, 100 questions, 3 hours, 52 pages, Physics/Chemistry/Mathematics/Mental Ability. This is a coaching-admission test, not an annual Matric/Intermediate board paper. The scan has handwritten ticks/annotations and the booklet states COPYRIGHT RESERVED; answers require independent review and question-text republication requires rights clearance.
