@@ -210,3 +210,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Official booklet leads are now tracked in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`: General Studies/GK (100 Q, 20 pages, serial 312578), Civil Engineering (100 Q, 16 pages, serial 108418), and Mechanical Engineering (serial 203218; cover metadata pending).
 - Important discrepancy: the official BSSC upload notice maps booklet code VIC22 to “Industrial Engineering”, but the official PDF at the linked Civil filename has a cover reading “Civil Engineering”. Keep this unresolved; do not silently relabel or import the content under an assumed subject.
 - These are source leads only. Rights review is required and no question text has been imported. Official model answers, if located, must remain separate from booklet text and be matched by exact booklet serial.
+
+
+### BSSC 2018 Utpad Rasayan Parikshak — direct paper/key leads
+- Official BSSC notice confirms Advt. 18010116, exam date 19-08-2018, and model answers for booklet serials 500313 (GK) and 400313 (Chemistry).
+- Official combined paper/key PDFs: `G.K & N.A_M.A.PDF` (General Knowledge & Numerical Ability, 150 questions) and `CHEMISTRY_M.A.PDF` (Chemistry, 150 questions). Exact links and booklet codes are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- Question booklet and model-answer sections must be split into separate source layers; answers must be mapped by exact booklet serial. Rights review required; no question text imported.
