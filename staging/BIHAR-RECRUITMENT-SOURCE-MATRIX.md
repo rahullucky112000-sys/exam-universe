@@ -270,3 +270,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Mains (April 2026): all 37 official BPSC PDFs now catalogued — 29 optional subjects, four compulsory papers (General Hindi, Essay, GS-I, GS-II) and four Financial Administrative Officer (FAO) specialist papers (Commerce, Economics, Mathematics, Statistics).
 - Schedule dates: General Hindi and Essay 25-04-2026; GS-I 27-04-2026; GS-II 28-04-2026; 29 optional papers 29-04-2026; four FAO papers 30-04-2026. Optional-paper question counts remain pending cover verification for some subjects; do not infer them from marks.
 - Direct official links and PDF page counts are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Keep regular CCE optionals separate from FAO papers. No question text imported; rights review required.
+
+### BPSC Assistant Engineer official paper additions — direct PDFs checked
+- Advt. 32/2024 & 33/2024: General English Paper I (code 10/CME/M-2025-01, 50 questions, 12 pages), General Studies Paper III (code 10/CME/M-2025-03, 50 questions, 16 pages) and General Engineering Science Paper IV (code 10/CME/M-2025-04, 50 questions, 12 pages) are catalogued as separate papers. The latter two have official answer-key evidence for the advertisement; the English paper is direct official BPSC PDF, but its exact sitting date is not independently matched.
+- Combined Assistant Engineer Advt. 29/2025–31/2025: Civil Engineering Papers V and VI (codes 10/CME/M-2025-05 and -06) and Electrical Engineering Papers V and VI (codes -09 and -10) are direct official BPSC PDFs. Each has 50 questions, 1 hour, 12 printed pages; booklet series/serials were inspected and recorded in `BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Exam date 19-07-2025 is consistent with official exam programme.
+- All seven additions remain rights-review-only; no question text imported. Similar set/series variants are not counted as separate subject papers.
+
