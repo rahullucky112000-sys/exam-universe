@@ -195,3 +195,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - TRE 1.0 primary-school General Studies Paper-2, first sitting: code 16/PV/M-2023-02, 120 questions, 48 pages, exam 24-08-2023, direct official PDF catalogued.
 - TRE 2.0 Advt. 27/2023: Class 06–08 Mathematics & Science paper (09-12-2023), code 22/MIV/M-2023-05, 150 questions, 48 pages; Class 01–05 Language & General Studies (14-12-2023), code 21/PV/M-2023, 150 questions, 56 pages. Both direct official PDFs cover-checked.
 - This expands the direct BPSC paper register beyond TRE 3.0. It is still a partial extraction of the 99-paper 2023 catalogue; do not treat 99 as collected/imported records.
+
+
+### BPSC Assistant Engineer objective papers — 2024 and 2025
+- Advt. 32/2024 (Civil) and 33/2024 (Mechanical), PHED: eight official booklets catalogued — common Papers I–IV, Civil Papers V–VI, Mechanical Papers V–VI. Exam window 18–19 Dec 2024; exact paper-wise date/shift remains to be reconciled with the detailed schedule. Each booklet has 50 questions and generally 12 printed pages; cover codes, series and serials recorded where visible.
+- Advt. 29/2025 (Civil), 30/2025 (Mechanical), 31/2025 (Electrical): ten official booklets catalogued — common Papers I–IV and Civil/Mechanical/Electrical Papers V–VI. Official schedule: Paper I 17-07-2025, Paper II 17-07-2025, Paper III 18-07-2025, Paper IV 18-07-2025, Papers V–VI 19-07-2025. Each booklet has 50 questions; pages are 12 except Paper III (16). Direct PDFs and booklet metadata are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- Keep all branch-specific papers and paper numbers distinct. These are direct official paper leads; no question text imported and rights review is required before republication.
