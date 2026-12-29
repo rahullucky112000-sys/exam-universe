@@ -529,15 +529,15 @@
       "chapter": "Narration",
       "questionType": "MCQ",
       "marks": 1,
-      "question": "Choose the correct indirect speech: She said, ‘Where do you live?’",
+      "question": "Choose the correct indirect speech: The teacher asked me, ‘Where do you live?’",
       "options": [
-        "She asked where did I live.",
-        "She asked where I lived.",
-        "She said where I live.",
-        "She asked where do I live."
+        "The teacher asked me where did I live.",
+        "The teacher asked me where I lived.",
+        "The teacher said me where I live.",
+        "The teacher asked where do I live."
       ],
       "answerIndex": 1,
-      "explanation": "In indirect questions, normal statement word order is used and ‘do’ is removed; the tense backshifts to ‘lived’.",
+      "explanation": "In an indirect question, statement word order is used and the present tense ‘do you live’ changes to ‘I lived’ after the past reporting verb.",
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
