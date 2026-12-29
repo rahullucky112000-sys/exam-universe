@@ -179,3 +179,12 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Field Assistant Mains, Advt. 03/25: scheduled for 14-12-2026, then postponed by official notice dated 08-12-2026; new date not announced in the notice. No mains question paper exists from a completed sitting yet. Official: https://bssc.bihar.gov.in/Advertisement/5405_03_25_exam_postpone.pdf
 - Sports Trainer, Advt. 08/25: scheduled for 15-12-2026, then postponed by official notice dated 08-12-2026; new date not announced in the notice. No completed exam paper yet. Official: https://bssc.bihar.gov.in/Advertisement/5407_08_25_exam_postpone.pdf
 - The BSSC stenographer practice-test demo is only a CBT-interface familiarization tool, not an exam question paper or pattern benchmark.
+
+
+### BPSC TRE 3.0 — bulk official-paper index mapped to direct PDFs
+- The BPSC Question Booklets page's TRE 3.0 (Advt. 22/2024) section is indexed with 52 individual official paper entries covering Classes 1–5, 6–8, 9–10, 11–12 and a 6–10 Computer second sitting. An independent catalogue links each entry to the original BPSC domain and identifies dates/subjects; BPSC's own PDFs were opened for direct-source verification.
+- 26 individual TRE 3.0 direct official PDF URLs have now been added to `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`, with class, subject, sitting/date, question count and printed-page metadata where confirmed. This is a partial extraction of the 52-entry catalogue, not a claim that all 52 have been imported or verified.
+- Newly covered direct papers include Class 1–5 Language & GS; Class 6–8 English, Hindi, Sanskrit, Social Science; Class 9–10 Arabic, Bengali, Dance, English, Fine Arts, Maithili; and Class 11–12 Accountancy, Arabic, Bengali, Bhojpuri, Botany, Business Studies, Chemistry, Computer Science, Economics, English, Entrepreneurship, Geography, Home Science and Maithili; plus Class 6–10 Computer (2nd Sitting).
+- Common TRE 3.0 paper structure is 150 questions, 150 marks, 2h30; individual covers and printed pages have been inspected for the papers whose codes/pages are stated in the CSV. Keep each class/subject/sitting distinct. No question text imported; rights review is still required.
+- Additional BPSC official paper: Mineral Development Officer Advt. 36/2025, General Knowledge, booklet code 12/KVPP/M-2025-01, serial 2000953, 100 questions, 32 pages, exam 09-08-2025.
+- BPSC 2023 Philosophy booklet code 24/HV/M-2023-24 (40 pages, 150 marks) is now catalogued as a direct official paper, but exact advertisement/class level remains unconfirmed.
