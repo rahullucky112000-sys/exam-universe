@@ -248,3 +248,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC TRE 2023 model-booklet false positive excluded
 - `NB-2023-07-11-05.pdf` (Secondary School Social Science Teacher) is a blank model/template with placeholder question numbers, not the actual exam paper. Exclude it from PYQ imports and counts.
 - The BPSC Question Booklets web page currently renders an empty PDF selector / TablePress activation message, so the official archive remains incompletely enumerable.
+
+
+### BSSC late-2026 access and postponed examinations
+- Advt. 07/25 Stenographer CBT was held 01-12-2026. BSSC provided candidate-specific question/response/key access for roll-number + DOB logins only from 14–18 Dec 2026; objections cost ₹50 per question. This is not a public permanent paper archive and must not be bulk-scraped or redistributed.
+- Advt. 03/25 Field Assistant Mains (scheduled 14-12-2026) and Advt. 08/25 Sports Trainer (scheduled 15-12-2026) were both postponed by official BSSC notices dated 08-12-2026. No completed exam paper is available for these postponed sittings.
