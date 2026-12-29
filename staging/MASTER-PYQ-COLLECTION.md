@@ -473,3 +473,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Structural QA across all twelve original-practice batches confirms 460 original practice records, unique IDs, four options and valid answer indexes; no duplicate question stems found.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and current-syllabus review remains mandatory.
 - Updated tracked total: 586 staged, 0 strictly verified, 60 existing published records, 526 pending review. Batch 012 remains staging-only.
+
+
+### BPSC 69th CCE Prelims 2023 — key-only
+- Official provisional and final GS answer keys exist for the 30-09-2023 sitting, covering Series A–D. No direct official question booklet was located in this pass.
+- Keep both key PDFs as answer-key assets only; they do not increase question-bank record counts.
