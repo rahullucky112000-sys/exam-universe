@@ -301,3 +301,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC 69th CCE Mains — 22 optional subjects catalogued
 - The BPSC lead register now contains 22 distinct 69th CCE optional papers plus General Hindi and GS-I/II. Added Psychology, Physics, Statistics and Zoology with official booklet codes; all four are 100-question / 32-page papers.
 - The 22-subject list is a partial official-paper extraction, not a claim that every BPSC optional subject is present.
+
+
+### BPSC lead-register integrity checkpoint
+- The BPSC individual-paper lead register has 107 data rows and 107 unique official PDF URLs after deduplication. This is not 107 imported questions or verified question records; question text has not been imported in this source-audit pass.
+- Coverage and pending identity/rights checks remain recorded in the BPSC source matrix and individual lead CSV.
