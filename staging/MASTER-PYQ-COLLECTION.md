@@ -260,3 +260,10 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Paper metadata is tracked per class, subject and sitting; duplicate subjects across different classes are separate booklets. Direct links and current verification notes are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
 - Added the BPSC MDO Advt. 36/2025 General Knowledge paper (100 Q, booklet 12/KVPP/M-2025-01) and the 2023 Philosophy booklet (advertisement/class identity pending).
 - No question text imported. BPSC content remains rights-review-only until reuse permission is confirmed.
+
+
+### BPSC TRE 1.0 / TRE 2.0 official paper additions
+- Added 20 direct BPSC TRE 1.0 subject-paper leads for Classes 09–10 and 11–12, plus the primary-school GS Paper-2 first-sitting paper.
+- Added TRE 2.0 Advt. 27/2023 Class 06–08 Mathematics & Science (09-12-2023) and Class 01–05 Language & General Studies (14-12-2023).
+- The BPSC register now distinguishes TRE 1.0, TRE 2.0 and TRE 3.0 by advertisement, class, subject, date and booklet code where verified. Direct PDF URLs are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- The 99-paper 2023 catalogue is not fully extracted. No question text imported; rights review remains mandatory.
