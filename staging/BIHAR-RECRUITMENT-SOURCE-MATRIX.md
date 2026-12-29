@@ -243,3 +243,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Mains (25–29 Nov 2023 window): General Knowledge, Elementary General Science, General Hindi, General English, Law of Evidence & Procedure, plus five optional law papers: Constitutional & Administrative Law, Hindu & Muhammadan Law, Transfer of Property/Equity/Trusts/Specific Relief, Contracts & Torts, Commercial Law.
 - All ten Mains papers are direct official BPSC student-copy PDFs. Compulsory paper codes 15/CBL/M-2023-01 to -05; optional law codes -06 to -10. Page counts and marks recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Candidates choose three optional law papers; do not count all five as compulsory for each candidate.
 - Rights review required; no question text imported.
+
+
+### BPSC 70th CCE Mains — expanded direct official paper register
+- The 70th CCE Mains paper index lists 42 individual entries across optional subjects, core papers and related CDPO/FAO specialist papers. 28 direct BPSC PDF URLs are now individually catalogued in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`; 14 index entries remain to be resolved to distinct official PDFs or verified as separate records.
+- Newly cover-checked optional papers include Mechanical Engineering (code 20, 100 Q/32 pp), Philosophy (21, 100/32), Physics (22, Series K, 100/32), Psychology (24, Series K, 100/32), Sociology (26, 100/32), Statistics (27, 100/40).
+- Added CDPO Labour & Social Welfare and Psychology descriptive papers (29-04-2025, 3h/300 marks) alongside the already catalogued Home Science CDPO paper; these are separate from CCE optional papers. FAO Economics remains separate (30-04-2025, 3h/300 marks).
+- Core papers: Essay (25-04-2025), General Hindi (25-04-2025), GS-I (26-04-2025), GS-II (28-04-2025). CCE optional MCQ papers are dated 29-04-2025. All direct official links and metadata are in the CSV; no question text imported.
