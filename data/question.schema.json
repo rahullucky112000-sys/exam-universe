@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/exam-universe/question.schema.json",
+  "title": "Exam Universe Question Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "category",
+    "question",
+    "language",
+    "exam",
+    "subject",
+    "questionType",
+    "answer",
+    "reviewStatus",
+    "rightsStatus"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{2,79}$"
+    },
+    "category": {
+      "enum": [
+        "verified_pyq",
+        "official_model_paper",
+        "original_practice"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 5
+    },
+    "language": {
+      "enum": [
+        "hi",
+        "en",
+        "hi-en"
+      ]
+    },
+    "exam": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "session": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paperSet": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "class": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chapter": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "topic": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "questionType": {
+      "enum": [
+        "mcq",
+        "multiple_select",
+        "true_false",
+        "fill_blank",
+        "short_answer",
+        "long_answer",
+        "match",
+        "assertion_reason",
+        "passage",
+        "diagram_reference"
+      ]
+    },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "answer": {
+      "type": "object",
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "explanation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "marks": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "official_paper",
+            "official_answer_key",
+            "official_model_paper",
+            "licensed_source",
+            "original_authoring",
+            "other"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "documentTitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "reviewStatus": {
+      "enum": [
+        "draft",
+        "needs_review",
+        "answer_checked",
+        "fully_verified",
+        "published",
+        "rejected"
+      ]
+    },
+    "rightsStatus": {
+      "enum": [
+        "not_assessed",
+        "permission_required",
+        "permission_confirmed",
+        "open_license",
+        "public_domain_confirmed",
+        "original_content",
+        "do_not_republish"
+      ]
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
