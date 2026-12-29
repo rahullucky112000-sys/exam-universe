@@ -789,184 +789,192 @@
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "पुष्पीय प्रजनन",
-      "chapter": "परागण का अर्थ क्या है?",
+      "subject": "Biology",
+      "chapter": "पुष्पीय प्रजनन",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "परागण का अर्थ क्या है?",
+      "options": [
         "परागकण का परागकोष से वर्तिकाग्र तक पहुँचना",
         "बीज का अंकुरण",
         "फल का पकना",
         "भ्रूण का विकास"
       ],
-      "options": 0,
-      "answerIndex": "परागण में परागकोष से परागकण वर्तिकाग्र तक स्थानांतरित होते हैं।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "परागण में परागकोष से परागकण वर्तिकाग्र तक स्थानांतरित होते हैं।"
     },
     {
       "id": "bseb27-12-biology-034",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "पुष्पीय प्रजनन",
-      "chapter": "निषेचन के बाद आवृतबीजी पौधों में अंडाशय सामान्यतः किसमें विकसित होता है?",
+      "subject": "Biology",
+      "chapter": "पुष्पीय प्रजनन",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "निषेचन के बाद आवृतबीजी पौधों में अंडाशय सामान्यतः किसमें विकसित होता है?",
+      "options": [
         "बीज",
         "फल",
         "परागकण",
         "भ्रूणपोष"
       ],
-      "options": 1,
-      "answerIndex": "निषेचन के बाद अंडाशय फल में और बीजांड बीज में विकसित होता है।",
+      "answerIndex": 1,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "निषेचन के बाद अंडाशय फल में और बीजांड बीज में विकसित होता है।"
     },
     {
       "id": "bseb27-12-biology-035",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "पुष्पीय प्रजनन",
-      "chapter": "सामान्य आवृतबीजी भ्रूणकोष में कितनी कोशिकाएँ और कितने केंद्रक होते हैं?",
+      "subject": "Biology",
+      "chapter": "पुष्पीय प्रजनन",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "सामान्य आवृतबीजी भ्रूणकोष में कितनी कोशिकाएँ और कितने केंद्रक होते हैं?",
+      "options": [
         "7 कोशिकाएँ और 8 केंद्रक",
         "8 कोशिकाएँ और 7 केंद्रक",
         "4 कोशिकाएँ और 4 केंद्रक",
         "8 कोशिकाएँ और 8 केंद्रक"
       ],
-      "options": 0,
-      "answerIndex": "परिपक्व सामान्य भ्रूणकोष सात कोशिकीय और आठ केंद्रकीय होता है।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "परिपक्व सामान्य भ्रूणकोष सात कोशिकीय और आठ केंद्रकीय होता है।"
     },
     {
       "id": "bseb27-12-biology-036",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "जैव प्रौद्योगिकी",
-      "chapter": "PCR तकनीक का प्रमुख उपयोग क्या है?",
+      "subject": "Biology",
+      "chapter": "जैव प्रौद्योगिकी",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "PCR तकनीक का प्रमुख उपयोग क्या है?",
+      "options": [
         "DNA की अनेक प्रतियाँ बनाना",
         "प्रोटीन को सीधे पचाना",
         "रक्तचाप मापना",
         "कोशिका भित्ति बनाना"
       ],
-      "options": 0,
-      "answerIndex": "Polymerase Chain Reaction प्रयोगशाला में विशिष्ट DNA खंडों का प्रवर्धन करती है।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "Polymerase Chain Reaction प्रयोगशाला में विशिष्ट DNA खंडों का प्रवर्धन करती है।"
     },
     {
       "id": "bseb27-12-biology-037",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "जैव प्रौद्योगिकी",
-      "chapter": "ELISA परीक्षण का उपयोग सामान्यतः किसके पता लगाने में किया जाता है?",
+      "subject": "Biology",
+      "chapter": "जैव प्रौद्योगिकी",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "ELISA परीक्षण का उपयोग सामान्यतः किसके पता लगाने में किया जाता है?",
+      "options": [
         "प्रतिजन या प्रतिपिंड",
         "केवल रक्त समूह",
         "केवल रक्तचाप",
         "केवल शरीर ताप"
       ],
-      "options": 0,
-      "answerIndex": "ELISA एंजाइम-लिंक्ड इम्यूनोऐसे है, जिसका उपयोग विशिष्ट प्रतिजन या प्रतिपिंड पहचानने में होता है।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "ELISA एंजाइम-लिंक्ड इम्यूनोऐसे है, जिसका उपयोग विशिष्ट प्रतिजन या प्रतिपिंड पहचानने में होता है।"
     },
     {
       "id": "bseb27-12-biology-038",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "पारिस्थितिकी",
-      "chapter": "पारिस्थितिक पिरामिड में ऊर्जा का प्रवाह किस दिशा में होता है?",
+      "subject": "Biology",
+      "chapter": "पारिस्थितिकी",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "पारिस्थितिक पिरामिड में ऊर्जा का प्रवाह किस दिशा में होता है?",
+      "options": [
         "उपभोक्ताओं से उत्पादकों की ओर",
         "उत्पादकों से उच्च पोषी स्तरों की ओर",
         "केवल अपघटकों से सूर्य की ओर",
         "दोनों दिशाओं में समान"
       ],
-      "options": 1,
-      "answerIndex": "ऊर्जा उत्पादकों से प्राथमिक और फिर उच्च उपभोक्ताओं तक एकदिशीय रूप से प्रवाहित होती है।",
+      "answerIndex": 1,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "ऊर्जा उत्पादकों से प्राथमिक और फिर उच्च उपभोक्ताओं तक एकदिशीय रूप से प्रवाहित होती है।"
     },
     {
       "id": "bseb27-12-biology-039",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "जीव और समष्टियाँ",
-      "chapter": "किसी क्षेत्र में प्रति इकाई क्षेत्रफल में व्यक्तियों की संख्या क्या कहलाती है?",
+      "subject": "Biology",
+      "chapter": "जीव और समष्टियाँ",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "किसी क्षेत्र में प्रति इकाई क्षेत्रफल में व्यक्तियों की संख्या क्या कहलाती है?",
+      "options": [
         "जन्म दर",
         "जनसंख्या घनत्व",
         "मृत्यु दर",
         "लिंग अनुपात"
       ],
-      "options": 1,
-      "answerIndex": "जनसंख्या घनत्व किसी क्षेत्र में प्रति इकाई क्षेत्रफल या आयतन व्यक्तियों की संख्या है।",
+      "answerIndex": 1,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "जनसंख्या घनत्व किसी क्षेत्र में प्रति इकाई क्षेत्रफल या आयतन व्यक्तियों की संख्या है।"
     },
     {
       "id": "bseb27-12-biology-040",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "पारिस्थितिकी",
-      "chapter": "नंगी चट्टान पर पारिस्थितिक अनुक्रमण में लाइकेन के बाद सामान्यतः कौन-सा चरण आ सकता है?",
+      "subject": "Biology",
+      "chapter": "पारिस्थितिकी",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "नंगी चट्टान पर पारिस्थितिक अनुक्रमण में लाइकेन के बाद सामान्यतः कौन-सा चरण आ सकता है?",
+      "options": [
         "छोटी घास और शाकीय पौधे",
         "तुरंत परिपक्व वन",
         "केवल जलीय जीव",
         "हिमनद"
       ],
-      "options": 0,
-      "answerIndex": "लाइकेन चट्टान को अपक्षयित कर मिट्टी बनने में मदद करते हैं; इसके बाद काई, घास और शाकीय पौधे बस सकते हैं।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "लाइकेन चट्टान को अपक्षयित कर मिट्टी बनने में मदद करते हैं; इसके बाद काई, घास और शाकीय पौधे बस सकते हैं।"
     }
   ]
 }
