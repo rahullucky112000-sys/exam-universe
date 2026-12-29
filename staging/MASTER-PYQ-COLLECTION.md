@@ -329,3 +329,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC 70th CCE Mains — language optional papers
 - Added Sanskrit, Pali and Maithili Language & Literature official papers (codes 33, 36 and 37 respectively), each with 100 questions and 29-04-2025 optional-paper date.
 - The 70th CCE paper index now has 34 direct official PDFs catalogued out of 42 entries; eight remain unresolved.
+
+
+### BPSC 71st CCE — 38 official papers catalogued
+- Added the official 71st Prelims General Studies paper (13-09-2025) and all 37 Mains PDFs: 29 optional subjects, four compulsory papers and four FAO specialist papers.
+- Mains dates: 25-04-2026 General Hindi/Essay; 27-04-2026 GS-I; 28-04-2026 GS-II; 29-04-2026 optional subjects; 30-04-2026 FAO papers.
+- Question text has not been imported; direct PDF leads and page counts are recorded in the BPSC lead CSV, with rights review still required.
