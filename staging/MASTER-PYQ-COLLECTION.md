@@ -232,5 +232,5 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 ### BSSC Office Attendant 2024 and recruitment papers 2025 — official source leads
 - Added official BSSC paper/key links for Office Attendant 8th-level and 10th-level 2024 (two separate papers), Office Attendant Advt. 02/2022 prelims 11-05-2025, Welfare Organiser/LDC Advt. 02/25, and Field Assistant Advt. 03/25.
-- Exact PDF URLs and verification caveats are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Office Attendant 2024 covers/exam dates remain pending. Welfare Organiser/LDC date remains pending. Field Assistant key covers Q1–150; reported 10-08-2025 date still needs cover confirmation.
+- Exact PDF URLs and verification caveats are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Office Attendant 2024 covers/exam dates remain pending. Welfare Organiser/LDC Advt. 02/25 exam date is confirmed as 29-06-2025 by official BSSC notice; cover metadata remains pending. Field Assistant key covers Q1–150; reported 10-08-2025 date still needs cover confirmation.
 - Official answer keys remain separate assets, matched by exact advertisement and set. No question text imported; rights review required.
