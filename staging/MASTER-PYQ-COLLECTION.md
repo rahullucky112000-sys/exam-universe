@@ -441,3 +441,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Unique IDs and non-duplicate question stems were checked across the practice batches; answer-index and four-option structure checks pass.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Subject-expert and current-syllabus review remains mandatory.
 - Updated tracked total: 426 staged, 0 strictly verified, 60 existing published records, 366 pending review. Batch 008 remains staging-only.
+
+
+## Original BSEB practice batch 009 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-009.json`
+- 40 original Class 12 MCQs: 10 each for Political Science, Business Studies, Psychology and Geography.
+- Stable IDs, four-option structure and answer indexes are present. Drafting was assistant-assisted; Exam Universe itself has no runtime AI/API dependency.
+- Human subject-expert and current-syllabus review remains mandatory. Batch 009 is not published and contains no PYQ claim.
+- Updated tracked total: 466 staged, 0 strictly verified, 60 existing published records, 406 pending review.
