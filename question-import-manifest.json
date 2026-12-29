@@ -219,9 +219,15 @@
     "recordsInBiharPYQReviewQueue": 9
   },
   "nextSteps": [
+    "Run node scripts/validate-question-imports.js for structural checks; separately complete factual, syllabus, PYQ provenance and rights review.",
     "Continue official source inventory and record exact PDF, exam date, set and answer-key provenance.",
     "Resolve lawful republication status and exact primary-paper provenance for all candidate PYQ transcriptions.",
-    "Keep candidate PYQ, official model paper, original practice and benchmark/legal Q&A separate.",
-    "Run schema, duplicate, answer-index and source-integrity checks across all 386 staged records before expanding imports."
-  ]
+    "Keep candidate PYQ, official model-paper, original practice and benchmark/legal Q&A separate."
+  ],
+  "validationTool": {
+    "file": "scripts/validate-question-imports.js",
+    "run": "node scripts/validate-question-imports.js",
+    "scope": "JSON/JSONL structure, record counts, duplicate IDs, duplicate question text warnings and MCQ answer indexes",
+    "limitations": "Does not verify factual correctness, exact source transcription, PYQ provenance, answer-key correctness or republication rights; non-JSON JS banks are reported as skipped."
+  }
 }
