@@ -315,3 +315,12 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Official BSSC Notice Board confirms the Office Attendant Mains examination was held 26-05-2026. The commission published official ideal-answer PDFs for Sets A, B, C and D on 04-06-2026; each key covers Q1–100. Example Set A: https://bssc.bihar.gov.in/Advertisement/02_2022_main_set_A.pdf
 - The related official objection form confirms exam date, candidate-specific roll number and set selection. The four answer-key PDFs are answer-key assets, not question booklets. No public permanent Mains question-paper PDF was located in this pass.
 - Do not infer or reconstruct question text from the answer keys; keep the four sets as separate key assets and do not add them as question records.
+
+
+### CSBC additional completed recruitment cycles — official paper availability audit
+- Bihar Police Constable Advt. 01/2023: official notice confirms six written-exam sittings on 07, 11, 18, 21, 25 and 28-08-2024; written result 14-11-2024 and final selection list 09-05-2025. The reviewed official group/department archive exposes admit-card/OMR instructions, results and recruitment notices; no public question-booklet PDF or official answer-key PDF located.
+- Prohibition Constable Advt. 02/2022: official centre notice confirms written exam 14-05-2023, 10:00–12:00; result notices follow in July/November 2023. No public official question booklet or answer key located; OMR instructions are not question content.
+- Prohibition Constable Advt. 02/2021: official centre notice confirms written exam 27-02-2022, 10:00–12:00. The indexed official archive contains centre/admit-card/OMR and result notices; no public question booklet or answer key located.
+- CSBC combined Advt. 03/2025 (Prohibition Constable, Jail Warder, Mobile Squad Constable): written-exam result notices were published 18-08-2026 for all three departments, confirming completed written examinations. Exact sitting date not inferred from result date. No public official question booklet or answer-key PDF surfaced in the indexed archive.
+- CSBC Constable Advt. 01/2026 (General Duty Close Cadre) and Advt. 02/2026 (Constable Operator): official written-result notices were published 18-08-2026. The notices reviewed provide result/selection trail, not question booklets; no public question-paper PDF or answer-key archive located in this pass.
+- These completed exam cycles expand the source audit only; exam dates, result dates and OMR templates are not question records.
