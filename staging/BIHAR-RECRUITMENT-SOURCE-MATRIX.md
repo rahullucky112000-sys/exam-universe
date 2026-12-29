@@ -201,3 +201,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Advt. 32/2024 (Civil) and 33/2024 (Mechanical), PHED: eight official booklets catalogued — common Papers I–IV, Civil Papers V–VI, Mechanical Papers V–VI. Exam window 18–19 Dec 2024; exact paper-wise date/shift remains to be reconciled with the detailed schedule. Each booklet has 50 questions and generally 12 printed pages; cover codes, series and serials recorded where visible.
 - Advt. 29/2025 (Civil), 30/2025 (Mechanical), 31/2025 (Electrical): ten official booklets catalogued — common Papers I–IV and Civil/Mechanical/Electrical Papers V–VI. Official schedule: Paper I 17-07-2025, Paper II 17-07-2025, Paper III 18-07-2025, Paper IV 18-07-2025, Papers V–VI 19-07-2025. Each booklet has 50 questions; pages are 12 except Paper III (16). Direct PDFs and booklet metadata are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
 - Keep all branch-specific papers and paper numbers distinct. These are direct official paper leads; no question text imported and rights review is required before republication.
+
+
+### BPSC MDO Advt. 36/2025 — second subject paper confirmed
+- In addition to General Knowledge (12/KVPP/M-2025-01), the official Mineral Policy and Related Acts, Rules and Regulations booklet is available: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/Mineral-Policy-and-Related-Acts-Rules-and-Regulation.pdf
+- Cover confirms code 12/KVPP/M-2025-04, Series E, serial 2110629, 100 questions, 1.5 hours and 32 pages. Official final key confirms exam date 09-08-2025 and sets E–H.
+- Keep GK and Mineral Policy as separate papers; final key contains deleted-question markers. Rights review required; no question text imported.
