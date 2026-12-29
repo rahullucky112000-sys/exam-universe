@@ -11,7 +11,6 @@ import { createHash } from "node:crypto";
 const root = resolve(process.argv[2] || "data/batches");
 const output = resolve(process.argv[3] || "data/manifest.json");
 const categories = new Set(["verified_pyq", "official_model_paper", "original_practice"]);
-const publishableRights = new Set(["permission_confirmed", "open_license", "public_domain_confirmed", "original_content"]);
 const totals = { scannedRecords: 0, publishedEligibleRecords: 0, needsReview: 0, rightsHold: 0, rejected: 0, invalid: 0 };
 const batches = [];
 
@@ -51,7 +50,7 @@ async function processBatch(path) {
       counts.rightsHold++; totals.rightsHold++; continue;
     }
     const originalRightsOK = q.category === "original_practice" && q.rightsStatus === "original_content";
-    const licensedRightsOK = publishableRights.has(q.rightsStatus);
+    const licensedRightsOK = q.category !== "original_practice" && new Set(["permission_confirmed", "open_license", "public_domain_confirmed"]).has(q.rightsStatus);
     if (q.reviewStatus === "published" && (originalRightsOK || licensedRightsOK)) {
       counts.publishedEligible++; totals.publishedEligibleRecords++;
     } else {
