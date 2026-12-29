@@ -337,7 +337,7 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Question text has not been imported; direct PDF leads and page counts are recorded in the BPSC lead CSV, with rights review still required.
 
 ### BPSC Assistant Engineer official paper register expanded
-- Added seven direct official paper PDFs: three from Advt. 32/2024 & 33/2024 (General English I, General Studies III, General Engineering Science IV) and four from combined AE Advt. 29/2025–31/2025 (Civil V/VI and Electrical V/VI).
-- Individual paper codes, booklet series, serials, question counts, printed pages and date confidence are recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. The 2024 common-paper exam-window date for English remains unconfirmed at paper level.
+- Added one additional direct official PDF, General English Paper I, to the combined AE Advt. 29/2025–31/2025 register; existing 2025 common/branch-specific papers are catalogued separately.
+- Individual paper codes, booklet series, serials, question counts, printed pages and date confidence are recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. The 2025 common-paper date for General English remains pending exact shift cross-check.
 - No question text imported; reuse rights must be cleared before republication.
 
