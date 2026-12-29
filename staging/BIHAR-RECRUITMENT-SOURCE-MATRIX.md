@@ -207,3 +207,8 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - In addition to General Knowledge (12/KVPP/M-2025-01), the official Mineral Policy and Related Acts, Rules and Regulations booklet is available: https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/Mineral-Policy-and-Related-Acts-Rules-and-Regulation.pdf
 - Cover confirms code 12/KVPP/M-2025-04, Series E, serial 2110629, 100 questions, 1.5 hours and 32 pages. Official final key confirms exam date 09-08-2025 and sets E–H.
 - Keep GK and Mineral Policy as separate papers; final key contains deleted-question markers. Rights review required; no question text imported.
+
+
+### BPSC 2025 DSO and 71st CCE — answer-key-only checks
+- District Statistical Officer/Assistant Director Advt. 38/2025 Preliminary: official answer-key PDF exists for General Studies, sets I–L, 150 questions, exam date 03-08-2025. The answer key is not a question booklet; no public official question-paper PDF was located in this pass. Keep key separate; do not count 150 answer positions as question text.
+- Integrated 71st CCE Mains (April 2026): official result/DV records confirm the examination cycle, but no public official question-paper PDF was located in the question-booklet/archive search pass. Keep this as an archive gap, not an imported paper.
