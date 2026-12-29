@@ -218,3 +218,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - General Studies-I (04-01-2024) and General Studies-II (05-01-2024) official student-copy descriptive papers are direct BPSC PDFs, 3 hours / 300 marks each.
 - Seven optional papers now catalogued with official cover metadata: Anthropology (134 questions, 48 pages), Political Science & International Relations (100/32), Management (100/32), Public Administration (100/40), Urdu Language & Literature (100/19), Philosophy (100/32), Sociology (100/32). Optional exam date 20-01-2024, confirmed by BPSC schedule.
 - Direct PDFs and booklet codes/serials are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. These are Mains papers, not 69th CCE Prelims. A public official Prelims question booklet was not located in this pass.
+
+
+### BPSC 69th CCE Mains — further optional subjects and linked specialist papers
+- The 69th CCE optional-subject register now has 18 direct official BPSC papers: Anthropology, Botany, Commerce & Accountancy, Economics, Electrical Engineering, Geology, Geography, History, Law, Labour & Social Welfare, Management, Mathematics, Mechanical Engineering, Philosophy, Political Science & International Relations, Public Administration, Sociology and Urdu Language & Literature.
+- Most optional papers are 100 questions / 100 marks / 2 hours; Electrical Engineering has 125 questions / 56 pages. Booklet codes, series, serials and page counts are recorded where verified; uncertain cover metadata remains explicitly pending in the CSV.
+- General Hindi (03-01-2024) has also been added as a descriptive core Mains paper. GS-I and GS-II are already catalogued. The 69th CCE Essay paper and Prelims booklet were not located in this pass.
+- Separate linked specialist papers, not to be merged into the CCE optional-subject set: CDPO Psychology (20-01-2024, 3h/300 marks), FAO Economics and Statistics (21-01-2024, each 3h/300 marks). Their exact advertisement number remains pending; source codes distinguish them from regular CCE optional papers.
