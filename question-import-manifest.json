@@ -131,13 +131,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-004",
+      "file": "question-import-batches/bseb-2027-practice-set-004.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original MCQs: 10 Class 10 Science, 10 Class 12 Physics, 10 Class 12 Chemistry and 10 Class 12 Biology.",
+        "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "All records pass structural shape checks; subject-expert answer and syllabus review is still required before publication.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 226,
+    "recordsStaged": 266,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 166,
+    "recordsPendingReview": 206,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
@@ -146,6 +165,6 @@
     "Continue official source inventory and record exact PDF, exam date, set and answer-key provenance.",
     "Resolve lawful republication status and exact primary-paper provenance for all candidate PYQ transcriptions.",
     "Keep candidate PYQ, official model paper, original practice and benchmark/legal Q&A separate.",
-    "Run schema, duplicate, answer-index and source-integrity checks across all 226 staged records before expanding imports."
+    "Run schema, duplicate, answer-index and source-integrity checks across all 266 staged records before expanding imports."
   ]
 }
