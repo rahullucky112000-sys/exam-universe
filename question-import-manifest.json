@@ -264,13 +264,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-011",
+      "file": "question-import-batches/bseb-2027-practice-set-011.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original Class 12 MCQs: 10 each for English, Hindi, Economics and Sociology.",
+        "Syllabus-oriented original practice aligned broadly to BSEB Intermediate 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "Structural shape, unique-ID and duplicate-question checks pass; factual, subject-expert and current-syllabus review remains mandatory.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 506,
+    "recordsStaged": 546,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 446,
+    "recordsPendingReview": 486,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
