@@ -12,6 +12,17 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 - **Source and rights checks:** retain exam/year/source provenance; do not republish third-party paper text unless reuse permission or a suitable licence is confirmed.
 - **Delivery order:** finish and test the website first; package an Android APK only afterward.
 
+## Question-bank import workflow
+
+- [Question batch import rules](data/batches/README.md)
+- [Question schema](data/question.schema.json)
+- [CSV import template](data/question-import-template.csv)
+- [Question record validator](scripts/validate-questions.mjs)
+- [SHA-256 batch manifest builder](scripts/build-question-manifest.mjs)
+- [3-crore question-bank architecture](docs/QUESTION-BANK-30-MILLION-PLAN.md)
+
+Question counts must be based on actual parsed records. Candidate dataset totals, paper links, source catalogues and unreviewed drafts are not imported questions. The automated manifest is a counting aid, not a substitute for editorial, answer-key or rights review.
+
 ## Initial website foundation
 
 - Responsive home page
