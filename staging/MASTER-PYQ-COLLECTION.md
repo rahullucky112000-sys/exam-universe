@@ -349,3 +349,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 - Added Advt. 07/2020 Assistant Engineer Civil General Engineering Science Paper IV (14-10-2022), cover-checked: code 27/AE/C/M-2022-4, serial 102101, 50 questions, 12 pages. Official final revised key notice confirms the date. Rights review remains pending.
+
+
+### CSBC Driver Constable Advt. 02/2025
+- Official notice confirms a single written exam sitting on 10-12-2025, 12:00–14:00. Its appendix is a specimen OMR answer sheet, not an exam paper; no public permanent official question booklet or key was located in the official archive search.
+- Do not count the specimen OMR as question-bank content.
