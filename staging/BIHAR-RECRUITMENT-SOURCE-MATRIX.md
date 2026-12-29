@@ -256,3 +256,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Added official 70th CCE optional Zoology booklet: code 02/GO/CC/M-2025-28, Series K, serial 9080034, 100 questions, 24 pages, exam 29-04-2025.
 - The three FAO specialist papers are now individually catalogued: Economics (code 44, serial 3400063), Mathematics (code 45, serial 3450011) and Statistics (code 46, serial 3500017). Each is a 3-hour / 300-mark descriptive paper dated 30-04-2025. Keep them separate from regular CCE objective optional Economics/Statistics.
 - The 70th CCE 42-entry catalogue now has 31 direct official BPSC PDF records in the lead CSV; 11 entries remain to be matched or resolved. This is still a source-lead count, not an imported question count.
+
+
+### BPSC 70th CCE Mains — three additional language optional papers
+- Sanskrit Language & Literature: code 02/GO/CC/M-2025-33, Series I, 100 questions, 16 pages.
+- Pali Language & Literature: code 02/GO/CC/M-2025-36, Series K, 100 questions.
+- Maithili Language & Literature: code 02/GO/CC/M-2025-37, Series K, 100 questions, 16 pages.
+- All three are direct official BPSC PDFs for the 29-04-2025 optional-paper sitting. The 70th CCE catalogue now has 34 direct official PDFs out of 42 indexed entries; eight entries remain unresolved.
