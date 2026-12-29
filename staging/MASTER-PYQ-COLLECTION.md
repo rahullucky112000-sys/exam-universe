@@ -465,3 +465,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Across the eleven original-practice batches, stable IDs, four-option structures and answer indexes pass structural checks; no duplicate question stems were found.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and current-syllabus review remains mandatory.
 - Updated tracked total: 546 staged, 0 strictly verified, 60 existing published records, 486 pending review. Batch 011 remains staging-only.
+
+
+## Original BSEB practice batch 012 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-012.json`
+- 40 original MCQs: 10 Class 10 Science, 10 Class 10 Social Science, 10 Class 12 Chemistry and 10 Class 12 Biology.
+- Structural QA across all twelve original-practice batches confirms 460 original practice records, unique IDs, four options and valid answer indexes; no duplicate question stems found.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and current-syllabus review remains mandatory.
+- Updated tracked total: 586 staged, 0 strictly verified, 60 existing published records, 526 pending review. Batch 012 remains staging-only.
