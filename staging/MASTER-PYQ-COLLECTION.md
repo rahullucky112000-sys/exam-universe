@@ -234,3 +234,7 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added official BSSC paper/key links for Office Attendant 8th-level (15-09-2024) and 10th-level (19-09-2024) (two separate papers), Office Attendant Advt. 02/2022 prelims 11-05-2025, Welfare Organiser/LDC Advt. 02/25, and Field Assistant Advt. 03/25.
 - Exact PDF URLs and verification caveats are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Office Attendant 2024 dates are confirmed by official BSSC notice dated 09-10-2024: 8th-level 15-09-2024, 10th-level 19-09-2024; direct cover serials remain pending. Welfare Organiser/LDC Advt. 02/25 exam date is confirmed as 29-06-2025 by official BSSC notice; official Set A key covers Q1–50; cover metadata remains pending. Field Assistant key covers Q1–150; reported 10-08-2025 date still needs cover confirmation.
 - Official answer keys remain separate assets, matched by exact advertisement and set. No question text imported; rights review required.
+
+
+### BSSC Office Attendant Mains 2026 — answer-key-only record
+- Four official Set A–D answer keys exist for the 26-05-2026 Mains, each covering Q1–100. They are answer keys, not question papers; no official public question booklet located in this pass. Keep them separate and do not add any question count to the PYQ bank.
