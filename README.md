@@ -4,7 +4,7 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 
 ## Project constraints and targets
 
-- **Feature target:** 2,100 features. The existing 300-entry registry is the first defined core tranche; the remaining 1,800 are to be specified and delivered in later roadmap batches.
+- **Feature target:** 2,100 planned features, now split into a 300-entry core registry and an 1,800-entry expansion registry. Roadmap entries are not claims of implementation. See [core roadmap](docs/FEATURE-ROADMAP-300.md) and [features 301–2,100](docs/FEATURE-ROADMAP-301-2100.md).
 - **Question-bank target:** 30,000,000 (3 crore) actual question records, built and published in verified batches.
 - **AI-free runtime:** no AI features, AI APIs, or AI-dependent services in the platform.
 - **Budget:** ₹0 only. Do not add paid APIs, subscriptions, hosting, domains, SMS/OTP, or services with hidden or uncertain future fees.
