@@ -449,3 +449,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Stable IDs, four-option structure and answer indexes are present. Drafting was assistant-assisted; Exam Universe itself has no runtime AI/API dependency.
 - Human subject-expert and current-syllabus review remains mandatory. Batch 009 is not published and contains no PYQ claim.
 - Updated tracked total: 466 staged, 0 strictly verified, 60 existing published records, 406 pending review.
+
+
+## Original BSEB practice batch 010 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-010.json`
+- 40 original Class 12 MCQs: 20 Mathematics and 20 Physics.
+- Unique IDs, four-option structure, answer indexes and duplicate-question checks pass across all ten original-practice batches.
+- Drafting was assistant-assisted; Exam Universe itself has no runtime AI/API dependency. Human subject-expert and syllabus review is mandatory.
+- Updated tracked total: 506 staged, 0 strictly verified, 60 existing published records, 446 pending review. Batch 010 remains staging-only.
