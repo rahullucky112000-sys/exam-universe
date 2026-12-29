@@ -274,3 +274,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added ten Advt. 29/2025–31/2025 booklets (common Papers I–IV, Civil V–VI, Mechanical V–VI, Electrical V–VI; exam dates 17–19 Jul 2025).
 - All are 50-question objective booklets. Exact official PDF links, booklet codes, series, serials, page counts and date confidence are tracked in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
 - These are source records only; no question text imported. Rights review remains mandatory.
+
+
+### BPSC MDO Advt. 36/2025 — both official papers
+- Added the separate Mineral Policy and Related Acts, Rules and Regulations paper (code 12/KVPP/M-2025-04, serial 2110629, 100 questions, 32 pages) alongside the existing General Knowledge paper (12/KVPP/M-2025-01).
+- Both are from the 09-08-2025 MDO examination; keep their official final keys separate by subject and set.
