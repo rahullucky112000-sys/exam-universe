@@ -426,3 +426,10 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Each record has a unique ID, four options, answer index, explanation and `historicalPYQClaim:false`.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Subject-expert and current-syllabus review is mandatory before release.
 - Updated tracked total: 386 staged, 0 strictly verified, 60 existing published records, 326 pending review. Batch 007 remains staging-only.
+
+
+## Zero-dependency structural validator
+- Script: `scripts/validate-question-imports.js`
+- Run with Node.js: `node scripts/validate-question-imports.js`
+- Checks manifest/file record-count agreement, JSON/JSONL parsing, stable-ID duplicates, exact duplicate-question warnings, MCQ option count and answer-index range.
+- The script deliberately skips non-JSON JavaScript bank files and reports them. It is structural QA only; it does not prove factual correctness, answer-key correctness, PYQ provenance, source fidelity or republication rights.
