@@ -212,3 +212,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 ### BPSC 2025 DSO and 71st CCE — answer-key-only checks
 - District Statistical Officer/Assistant Director Advt. 38/2025 Preliminary: official answer-key PDF exists for General Studies, sets I–L, 150 questions, exam date 03-08-2025. The answer key is not a question booklet; no public official question-paper PDF was located in this pass. Keep key separate; do not count 150 answer positions as question text.
 - Integrated 71st CCE Mains (April 2026): official result/DV records confirm the examination cycle, but no public official question-paper PDF was located in the question-booklet/archive search pass. Keep this as an archive gap, not an imported paper.
+
+
+### BPSC 69th CCE Mains — official descriptive and optional papers
+- General Studies-I (04-01-2024) and General Studies-II (05-01-2024) official student-copy descriptive papers are direct BPSC PDFs, 3 hours / 300 marks each.
+- Seven optional papers now catalogued with official cover metadata: Anthropology (134 questions, 48 pages), Political Science & International Relations (100/32), Management (100/32), Public Administration (100/40), Urdu Language & Literature (100/19), Philosophy (100/32), Sociology (100/32). Optional exam date 20-01-2024, confirmed by BPSC schedule.
+- Direct PDFs and booklet codes/serials are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. These are Mains papers, not 69th CCE Prelims. A public official Prelims question booklet was not located in this pass.
