@@ -234,7 +234,7 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 
 ### BPSC lead-register integrity checkpoint
-- `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` now contains 153 data rows and 153 unique official PDF URLs after removing a duplicate General Hindi entry. This is a source-lead count only; it is not a count of question records imported into Exam Universe.
+- `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` now contains 191 data rows and 191 unique official PDF URLs after removing a duplicate General Hindi entry. This is a source-lead count only; it is not a count of question records imported into Exam Universe.
 - Coverage includes TRE 1.0 (21 papers including primary GS), TRE 2.0 (2 direct papers), TRE 3.0 (26 direct papers), 69th CCE Mains (22 optional subjects plus core papers and linked specialist papers), Assistant Engineer 2024/2025 (18 papers), MDO 2025 (2), Vice Principal 2024/2025 (2), and other BPSC booklets. Remaining archive entries and unverified cover metadata remain open.
 
 
