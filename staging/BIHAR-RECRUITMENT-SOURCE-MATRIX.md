@@ -300,3 +300,6 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - BPSSC e-admit-card notices contain specimen OMR instructions/templates, including paragraph-copy fields; these are answer-sheet practice materials, not question booklets.
 - Advt. 01/2019 result notice records historical incidents of question-booklet removal/social-media upload; third-party circulated scans are not official source provenance. Exclude those from verified PYQ until an official BPSC/BPSSC source is identified.
 - Official source: https://bpssc.bihar.gov.in/ ; examples of OMR-only notices: https://bpssc.bihar.gov.in/Notices/Notice%20E-Admit%20Card%20on%20website%203.pdf and https://bpssc.bihar.gov.in/Notices/NB-2024-02-01-01.pdf
+
+
+- The coaching portal also lists the 2027–2029 JEE/NEET free-coaching admission test with a tentative date of 27-12-2026 and admit-card access. As of the latest indexed portal snapshot, no post-exam 2026 question booklet or answer key was found. Treat this as a pending source lead only; do not infer that the exam occurred or add any 2026 question records until an official paper is located.
