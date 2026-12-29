@@ -302,13 +302,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-013",
+      "file": "question-import-batches/bseb-2027-practice-set-013.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original MCQs: 10 Class 10 Science, 10 Class 10 Social Science, 10 Class 12 Chemistry and 10 Class 12 Biology.",
+        "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "All 40 records pass structural shape, unique-ID and duplicate-question checks; human factual and syllabus review remains mandatory.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 586,
+    "recordsStaged": 626,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 526,
+    "recordsPendingReview": 566,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
