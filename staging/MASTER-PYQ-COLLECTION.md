@@ -253,3 +253,10 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BSSC late-2026 access and postponed examinations
 - Advt. 07/25 Stenographer CBT was held 01-12-2026. BSSC provided candidate-specific question/response/key access for roll-number + DOB logins only from 14–18 Dec 2026; objections cost ₹50 per question. This is not a public permanent paper archive and must not be bulk-scraped or redistributed.
 - Advt. 03/25 Field Assistant Mains (scheduled 14-12-2026) and Advt. 08/25 Sports Trainer (scheduled 15-12-2026) were both postponed by official BSSC notices dated 08-12-2026. No completed exam paper is available for these postponed sittings.
+
+
+### BPSC TRE 3.0 official paper collection — 26 direct PDFs catalogued
+- An independent index of the BPSC Question Booklets page lists 52 TRE 3.0 paper entries. The collection register now has 26 direct official BPSC PDF URLs individually catalogued across Classes 1–5, 6–8, 9–10, 11–12 and the Class 6–10 Computer second sitting. This is not a complete 52-paper extraction.
+- Paper metadata is tracked per class, subject and sitting; duplicate subjects across different classes are separate booklets. Direct links and current verification notes are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- Added the BPSC MDO Advt. 36/2025 General Knowledge paper (100 Q, booklet 12/KVPP/M-2025-01) and the 2023 Philosophy booklet (advertisement/class identity pending).
+- No question text imported. BPSC content remains rights-review-only until reuse permission is confirmed.
