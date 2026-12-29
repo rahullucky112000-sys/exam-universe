@@ -4,8 +4,8 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 
 ## Project constraints and targets
 
-- **Feature target:** 300 carefully selected features (not 2,100).
-- **Question-bank target:** 500,000 questions, built and published in verified batches.
+- **Feature target:** 2,100 features. The existing 300-entry registry is the first defined core tranche; the remaining 1,800 are to be specified and delivered in later roadmap batches.
+- **Question-bank target:** 30,000,000 (3 crore) actual question records, built and published in verified batches.
 - **AI-free runtime:** no AI features, AI APIs, or AI-dependent services in the platform.
 - **Budget:** ₹0 only. Do not add paid APIs, subscriptions, hosting, domains, SMS/OTP, or services with hidden or uncertain future fees.
 - **Content integrity:** keep verified previous-year questions, official model-paper questions, and original practice questions in separate categories. Never label an original practice question as a PYQ.
@@ -24,7 +24,7 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 
 ## Current status
 
-This is the first website foundation, not a completed exam platform. Student accounts, cloud database, admin panel, verified previous-year papers, full 500,000-question bank, expanded timed mock tests, OMR answer sheet, rankings, and APK packaging are not implemented yet. The 300-feature target is a roadmap limit, not a claim that 300 features are already built.
+This is the first website foundation, not a completed exam platform. Student accounts, cloud database, admin panel, verified previous-year papers, full 3-crore-question bank, expanded timed mock tests, OMR answer sheet, rankings, and APK packaging are not implemented yet. The 2,100-feature target is a roadmap target, not a claim that 300 features are already built.
 
 ## Run
 
@@ -34,8 +34,8 @@ Open `index.html` in a browser. Service-worker offline caching requires HTTPS (f
 
 1. Stabilize the bilingual website foundation and navigation.
 2. Build a lawful, source-tracked question import and review workflow.
-3. Grow the question bank in audited batches toward 500,000 records; publish only records that pass the applicable review.
-4. Implement and test the 300-feature scope in practical phases, prioritizing offline-capable and static/local features.
+3. Grow the question bank in audited batches toward 30,000,000 records; publish only records that pass the applicable review.
+4. Implement and test the 2,100-feature scope in practical phases, prioritizing offline-capable and static/local features.
 5. Add accounts, admin tools, backups, and other server-dependent capabilities only if a genuinely free and sustainable option exists; otherwise omit or defer them.
 6. Complete security, accessibility, mobile, and offline testing.
 7. Package the Android APK only after the website is stable.
