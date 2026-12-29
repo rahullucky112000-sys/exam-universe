@@ -58,10 +58,11 @@ function inspectRecord(record, batch, lineNumber) {
   const answerIndex = record.answerIndex ?? record.a;
 
   if (options !== undefined) {
-    if (!Array.isArray(options) || options.length !== 4) {
+    const optionCount = Array.isArray(options) ? options.length : 0;
+    if (!Array.isArray(options) || optionCount !== 4) {
       errors.push(where + ': MCQ must have exactly four options');
     }
-    if (!Number.isInteger(answerIndex) || answerIndex < 0 || answerIndex >= options.length) {
+    if (!Number.isInteger(answerIndex) || answerIndex < 0 || answerIndex >= optionCount) {
       errors.push(where + ': answer index is missing or outside the options array');
     }
   } else if (typeof record.answer !== 'string' || !record.answer.trim()) {
