@@ -365,3 +365,9 @@ This is a discovery inventory, not an import log. A board's official sample/mode
 - This is an actual examination paper, not a model paper. Record it as Class X / 2025 / Arabic (SIL) / Set-II / code 107; preserve the official URL exactly.
 - The paper is currently a single verified direct-paper lead. This search did not establish a complete year/subject/set archive or any broader count. Further BSEB subject links need individual capture and internal-cover verification.
 - Rights: official hosting does not establish republication permission. Retain bibliographic metadata and official link only until BSEB reuse rights are confirmed. No question text imported.
+
+## BSEB model-vs-actual verification addendum — 29 December 2026
+- One direct BSEB official-domain Class X actual-paper lead remains catalogued: 2025 Annual Secondary School Examination, Arabic (SIL), Set-II, subject code 107: https://biharboardonline.com/files/107-ARABIC%20%28SIL%29.pdf.
+- Other 2025 search hits on the same domain explicitly identify themselves as `MODEL QUESTION` (Intermediate Prakrit, Intermediate Music, Secondary Dance) and are excluded from the actual PYQ lane. Example official PDFs: https://biharboardonline.com/files/110_210_310_506_Prakrit.pdf and https://biharboardonline.com/files/326_Music.pdf.
+- A Science PDF search hit appeared to be a handwritten candidate answer/marked script rather than a clean question booklet; quarantine from import. Do not treat it as a paper simply because the URL is on the official domain.
+- Current finding: one direct actual-paper URL identified in this targeted search, not a complete archive. Rights review required; no question text imported.
