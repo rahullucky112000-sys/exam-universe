@@ -367,3 +367,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 - BSEB coaching portal's 2027–2029 JEE/NEET admission page lists 27-12-2026 as a tentative exam date and admit-card access, but no official post-exam question booklet or answer key was located in the latest indexed snapshot. Keep this as a pending lead, not a paper record.
+
+
+### BPSC combined Assistant Engineer 2022 papers
+- Added eight official BPSC PDFs: common Papers I–IV (English, Hindi, GS, General Engineering Science) plus Mechanical V/VI and Electrical V/VI. All contain 50 questions; page counts, booklet series and serials are recorded in the BPSC register.
+- Official revised key evidence confirms Paper IV exam date 14-10-2022. Dates for common Papers I–III and branch-specific papers remain unconfirmed; mechanical/electrical advertisement mapping remains pending.
+- Keep these distinct from the 2022 Civil-only AE paper series. No question text imported; rights review required.
