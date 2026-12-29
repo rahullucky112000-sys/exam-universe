@@ -238,3 +238,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 ### BSSC Office Attendant Mains 2026 — answer-key-only record
 - Four official Set A–D answer keys exist for the 26-05-2026 Mains, each covering Q1–100. They are answer keys, not question papers; no official public question booklet located in this pass. Keep them separate and do not add any question count to the PYQ bank.
+
+
+### CSBC Constable Advt. 01/2025 — sitting evidence is not paper evidence
+- Official recruitment notice specifies 100 MCQs, 100 marks, 2 hours. Official written-exam result notice confirms six exam sittings on 16/20/23/27/30 July and 3 August 2025.
+- Publicly indexed official documents reviewed include OMR specimen sheets/instructions only; no public question-booklet PDF or permanent public key was located in this pass. OMR templates and six sittings do not increase the PYQ question count.
