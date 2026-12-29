@@ -234,7 +234,7 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 
 ### BPSC lead-register integrity checkpoint
-- `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` now contains 191 data rows and 191 unique official PDF URLs after removing a duplicate General Hindi entry. This is a source-lead count only; it is not a count of question records imported into Exam Universe.
+- `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` now contains 201 data rows and 201 unique official PDF URLs after removing a duplicate General Hindi entry. This is a source-lead count only; it is not a count of question records imported into Exam Universe.
 - Coverage includes TRE 1.0 (21 papers including primary GS), TRE 2.0 (2 direct papers), TRE 3.0 (26 direct papers), 69th CCE Mains (22 optional subjects plus core papers and linked specialist papers), Assistant Engineer 2024/2025 (18 papers), MDO 2025 (2), Vice Principal 2024/2025 (2), and other BPSC booklets. Remaining archive entries and unverified cover metadata remain open.
 
 
@@ -255,7 +255,7 @@ This matrix records source discovery, not imported-question totals. Official PDF
 ### BPSC 70th CCE-linked FAO papers and Zoology
 - Added official 70th CCE optional Zoology booklet: code 02/GO/CC/M-2025-28, Series K, serial 9080034, 100 questions, 24 pages, exam 29-04-2025.
 - The three FAO specialist papers are now individually catalogued: Economics (code 44, serial 3400063), Mathematics (code 45, serial 3450011) and Statistics (code 46, serial 3500017). Each is a 3-hour / 300-mark descriptive paper dated 30-04-2025. Keep them separate from regular CCE objective optional Economics/Statistics.
-- The 70th CCE 42-entry catalogue now has 31 direct official BPSC PDF records in the lead CSV; 11 entries remain to be matched or resolved. This is still a source-lead count, not an imported question count.
+- The 70th CCE official catalogue has all 44 direct BPSC PDFs catalogued: two Prelims sittings, four compulsory Mains papers, 31 optional subjects and seven FAO/CDPO specialist papers. No entries remain unresolved in this 44-PDF catalogue.
 
 
 ### BPSC 70th CCE Mains — three additional language optional papers
