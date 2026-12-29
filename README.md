@@ -2,20 +2,42 @@
 
 Bilingual (Hindi and English), mobile-first exam preparation website.
 
+## Project constraints and targets
+
+- **Feature target:** 300 carefully selected features (not 2,100).
+- **Question-bank target:** 500,000 questions, built and published in verified batches.
+- **AI-free runtime:** no AI features, AI APIs, or AI-dependent services in the platform.
+- **Budget:** ₹0 only. Do not add paid APIs, subscriptions, hosting, domains, SMS/OTP, or services with hidden or uncertain future fees.
+- **Content integrity:** keep verified previous-year questions, official model-paper questions, and original practice questions in separate categories. Never label an original practice question as a PYQ.
+- **Source and rights checks:** retain exam/year/source provenance; do not republish third-party paper text unless reuse permission or a suitable licence is confirmed.
+- **Delivery order:** finish and test the website first; package an Android APK only afterward.
+
 ## Initial website foundation
+
 - Responsive home page
 - Hindi / English language toggle
 - Exam discovery cards: Bihar Board 10th/12th, BPSC, SSC, Railway, Banking, UPSC and CTET
 - Exam search
-- 40 sample practice questions with answer feedback and explanations
+- Starter practice questions with answer feedback and explanations
 - Timed 10-question mock test with navigation, countdown, +1/−0.25 scoring and result summary
 - Basic service-worker caching for the website shell after first successful load
 
 ## Current status
-This is the first website foundation, not a completed exam platform. Student accounts, cloud database, admin panel, verified previous-year papers, full question bank, expanded timed mock tests, OMR answer sheet, rankings, subscriptions and APK packaging are not implemented yet.
+
+This is the first website foundation, not a completed exam platform. Student accounts, cloud database, admin panel, verified previous-year papers, full 500,000-question bank, expanded timed mock tests, OMR answer sheet, rankings, and APK packaging are not implemented yet. The 300-feature target is a roadmap limit, not a claim that 300 features are already built.
 
 ## Run
-Open index.html in a browser. Service-worker offline caching requires HTTPS (for example GitHub Pages) or localhost.
+
+Open `index.html` in a browser. Service-worker offline caching requires HTTPS (for example GitHub Pages) or localhost.
 
 ## Roadmap
-Build in phases: question bank and verified content; practice and revision; mock tests; notes/PDF library; student accounts and dashboard; leaderboards; admin tools; stronger security and backups; testing and publishing; then expand toward the long-term 1200+ feature target.
+
+1. Stabilize the bilingual website foundation and navigation.
+2. Build a lawful, source-tracked question import and review workflow.
+3. Grow the question bank in audited batches toward 500,000 records; publish only records that pass the applicable review.
+4. Implement and test the 300-feature scope in practical phases, prioritizing offline-capable and static/local features.
+5. Add accounts, admin tools, backups, and other server-dependent capabilities only if a genuinely free and sustainable option exists; otherwise omit or defer them.
+6. Complete security, accessibility, mobile, and offline testing.
+7. Package the Android APK only after the website is stable.
+
+Do not count source catalogue entries, paper links, candidate datasets, or unreviewed records as published questions. Never claim a feature, question count, permission, deployment, or test result without evidence.
