@@ -290,3 +290,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added General Studies-I (04-01-2024), General Studies-II (05-01-2024) and seven optional papers (Anthropology, Political Science & IR, Management, Public Administration, Urdu, Philosophy, Sociology) from direct official BPSC PDFs.
 - Optional papers are dated 20-01-2024 and have verified booklet codes/serials, question counts and page counts in the BPSC lead CSV.
 - These are Mains papers; no public official 69th Prelims question booklet was found in this pass.
+
+
+### BPSC 69th CCE Mains — 18 optional papers and specialist subjects
+- The official BPSC register now contains 18 optional papers (Anthropology, Botany, Commerce & Accountancy, Economics, Electrical Engineering, Geology, Geography, History, Law, Labour & Social Welfare, Management, Mathematics, Mechanical Engineering, Philosophy, Political Science & IR, Public Administration, Sociology, Urdu), plus General Hindi and GS-I/II.
+- Added separate CDPO Psychology (20-01-2024) and Financial Administrative Officer Economics/Statistics (21-01-2024) papers. These are not to be merged with the standard CCE optional set.
+- Essay and 69th CCE Prelims question booklets remain unlocated; keep as gaps. Exact official URLs and metadata are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
