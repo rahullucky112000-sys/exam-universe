@@ -250,3 +250,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Newly cover-checked optional papers include Mechanical Engineering (code 20, 100 Q/32 pp), Philosophy (21, 100/32), Physics (22, Series K, 100/32), Psychology (24, Series K, 100/32), Sociology (26, 100/32), Statistics (27, 100/40).
 - Added CDPO Labour & Social Welfare and Psychology descriptive papers (29-04-2025, 3h/300 marks) alongside the already catalogued Home Science CDPO paper; these are separate from CCE optional papers. FAO Economics remains separate (30-04-2025, 3h/300 marks).
 - Core papers: Essay (25-04-2025), General Hindi (25-04-2025), GS-I (26-04-2025), GS-II (28-04-2025). CCE optional MCQ papers are dated 29-04-2025. All direct official links and metadata are in the CSV; no question text imported.
+
+
+### BPSC 70th CCE-linked FAO papers and Zoology
+- Added official 70th CCE optional Zoology booklet: code 02/GO/CC/M-2025-28, Series K, serial 9080034, 100 questions, 24 pages, exam 29-04-2025.
+- The three FAO specialist papers are now individually catalogued: Economics (code 44, serial 3400063), Mathematics (code 45, serial 3450011) and Statistics (code 46, serial 3500017). Each is a 3-hour / 300-mark descriptive paper dated 30-04-2025. Keep them separate from regular CCE objective optional Economics/Statistics.
+- The 70th CCE 42-entry catalogue now has 31 direct official BPSC PDF records in the lead CSV; 11 entries remain to be matched or resolved. This is still a source-lead count, not an imported question count.
