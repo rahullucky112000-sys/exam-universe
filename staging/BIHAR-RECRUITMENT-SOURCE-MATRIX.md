@@ -276,3 +276,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Combined Assistant Engineer Advt. 29/2025–31/2025: Civil Engineering Papers V and VI (codes 10/CME/M-2025-05 and -06) and Electrical Engineering Papers V and VI (codes -09 and -10) are direct official BPSC PDFs. Each has 50 questions, 1 hour, 12 printed pages; booklet series/serials were inspected and recorded in `BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Exam date 19-07-2025 is consistent with official exam programme.
 - All seven additions remain rights-review-only; no question text imported. Similar set/series variants are not counted as separate subject papers.
 
+
+
+### BPSC Assistant Engineer Civil 2022 — four additional direct official papers
+- Advt. 07/2020: General English Paper I (code 27/AE/C/M-2022-1, Series A, serial 102742, 50 questions, 8 pages); General Hindi Paper II (code -2, serial 102639, 50 questions, 8 pages); General Studies Paper III (code -3, serial 103602, 50 questions, 8 pages); and Civil Engineering Paper VI (code -6, Series C, serial 302698, 50 questions, 11 pages).
+- Each booklet cover and question count were inspected from the official BPSC PDF. The exact sitting date is not inferred from handwritten annotations or filename metadata.
+- Combined with the already catalogued Civil Engineering Paper V, these are separate papers within the same Assistant Engineer Civil mains sequence. Rights review remains required; no question text imported.
