@@ -304,7 +304,7 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 ### BPSC lead-register integrity checkpoint
-- The BPSC individual-paper lead register has 107 data rows and 107 unique official PDF URLs after deduplication. This is not 107 imported questions or verified question records; question text has not been imported in this source-audit pass.
+- The BPSC individual-paper lead register has 153 data rows and 153 unique official PDF URLs after deduplication. This is not 107 imported questions or verified question records; question text has not been imported in this source-audit pass.
 - Coverage and pending identity/rights checks remain recorded in the BPSC source matrix and individual lead CSV.
 
 
