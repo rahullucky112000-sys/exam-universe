@@ -5,7 +5,7 @@
  * No dependencies, network calls, AI services, or paid services.
  */
 import { readdir, readFile, writeFile, stat } from "node:fs/promises";
-import { join, relative, resolve, basename } from "node:path";
+import { join, relative, resolve } from "node:path";
 import { createHash } from "node:crypto";
 
 const root = resolve(process.argv[2] || "data/batches");
@@ -19,7 +19,7 @@ async function walk(dir) {
   let entries;
   try { entries = await readdir(dir, { withFileTypes: true }); }
   catch (error) { if (error.code === "ENOENT") return; throw error; }
-  for (const entry of entries.sort((a,b) => a.name.localeCompare(b.name))) {
+  for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) await walk(path);
     else if (entry.isFile() && entry.name.endsWith(".jsonl")) await processBatch(path);
@@ -29,7 +29,7 @@ async function walk(dir) {
 async function processBatch(path) {
   const bytes = await readFile(path);
   const text = bytes.toString("utf8");
-  const lines = text.split(/\\r?\\n/).filter(line => line.trim());
+  const lines = text.split(/\r?\n/).filter(line => line.trim());
   const digest = createHash("sha256").update(bytes).digest("hex");
   const counts = { total: 0, publishedEligible: 0, needsReview: 0, rightsHold: 0, rejected: 0, invalid: 0 };
   const ids = new Set();
@@ -59,10 +59,11 @@ async function processBatch(path) {
     }
   }
   const fileStat = await stat(path);
+  const rel = relative(root, path);
   batches.push({
-    batchId: relative(root, path).replaceAll("\\\\", "/").replace(/\\.jsonl$/, ""),
-    category: relative(root, path).split(/[\\/]/)[0] || "unknown",
-    file: relative(resolve(root, ".."), path).replaceAll("\\\\", "/"),
+    batchId: rel.replace(/\.jsonl$/, "").split(/[\\/]/).join("/"),
+    category: rel.split(/[\\/]/)[0] || "unknown",
+    file: relative(resolve(root, ".."), path).split(/[\\/]/).join("/"),
     records: counts.total,
     counts,
     bytes: fileStat.size,
@@ -87,5 +88,5 @@ const manifest = {
   batchCount: batches.length,
   batches
 };
-await writeFile(output, JSON.stringify(manifest, null, 2) + "\\n", "utf8");
+await writeFile(output, JSON.stringify(manifest, null, 2) + "\n", "utf8");
 console.log(JSON.stringify({ output, batchCount: batches.length, ...totals }, null, 2));
