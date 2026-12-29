@@ -12,7 +12,13 @@ Bilingual (Hindi and English), mobile-first exam preparation website.
 - **Source and rights checks:** retain exam/year/source provenance; do not republish third-party paper text unless reuse permission or a suitable licence is confirmed.
 - **Delivery order:** finish and test the website first; package an Android APK only afterward.
 
-## Question-bank import workflow
+## Question-bank workflow (mandatory order)
+
+1. **Collect first:** gather the full target of 30,000,000 actual question records in a separate staging area. Track source, licence and provenance; catalogue entries and claimed dataset totals do not count.
+2. **Test second:** only after collection is complete, validate schema, duplicates, rights, answer keys and editorial quality across the collection.
+3. **Import in batches last:** after testing, move only approved records into immutable batches for publication. Do not start batch imports before the collection and testing phases are complete.
+
+## Later batch-import tools
 
 - [Question batch import rules](data/batches/README.md)
 - [Question schema](data/question.schema.json)
