@@ -279,3 +279,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC MDO Advt. 36/2025 — both official papers
 - Added the separate Mineral Policy and Related Acts, Rules and Regulations paper (code 12/KVPP/M-2025-04, serial 2110629, 100 questions, 32 pages) alongside the existing General Knowledge paper (12/KVPP/M-2025-01).
 - Both are from the 09-08-2025 MDO examination; keep their official final keys separate by subject and set.
+
+
+### BPSC answer-key-only exclusions
+- DSO/Assistant Director Advt. 38/2025 Prelims has official General Studies keys for Sets I–L (150 answer positions) for 03-08-2025, but no public official question booklet was located in this pass. Do not count key positions as questions.
+- 71st CCE Mains 2026 question papers were not located in the official public archive search; keep the archive gap visible.
