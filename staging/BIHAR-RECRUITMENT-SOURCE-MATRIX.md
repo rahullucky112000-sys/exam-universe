@@ -225,3 +225,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Most optional papers are 100 questions / 100 marks / 2 hours; Electrical Engineering has 125 questions / 56 pages. Booklet codes, series, serials and page counts are recorded where verified; uncertain cover metadata remains explicitly pending in the CSV.
 - General Hindi (03-01-2024) has also been added as a descriptive core Mains paper. GS-I and GS-II are already catalogued. The 69th CCE Essay paper and Prelims booklet were not located in this pass.
 - Separate linked specialist papers, not to be merged into the CCE optional-subject set: CDPO Psychology (20-01-2024, 3h/300 marks), FAO Economics and Statistics (21-01-2024, each 3h/300 marks). Their exact advertisement number remains pending; source codes distinguish them from regular CCE optional papers.
+
+
+### BPSC 69th CCE Mains — four more optional subjects and General Hindi
+- Added official 69th CCE optional papers: Psychology (code 20/FI/CC/M-2023-24, Series B, serial 20966), Physics (20/FI/CC/M-2023-22), Statistics (20/FI/CC/M-2023-27) and Zoology (20/FI/CC/M-2023-28). Each is 100 questions, 100 marks, 2 hours and 32 pages; Series B confirmed, serials pending where not extracted.
+- Added General Hindi core Mains paper (code 20/FI/CC/M-2023-01), 3 hours / 100 marks, exam 03-01-2024.
+- The 69th CCE optional register now contains 22 distinct subject papers; it is still not asserted to be the complete optional-subject list. Keep CCE optional Psychology/Statistics distinct from CDPO Psychology and FAO Statistics papers.
