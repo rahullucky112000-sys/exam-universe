@@ -64,7 +64,7 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 ### Status update
 - BPSC: official final-key PDFs for 70th original sitting and 71st CCE confirmed; exact 70th re-exam key matching remains a separate task.
-- BSEB: model-paper sources confirmed; historical PYQ archive not established in this audit.
+- BSEB annual Matric/Intermediate model-paper sources confirmed; no permanent official annual historical-paper archive established. One distinct BSEB Free Coaching JEE entrance question booklet (Dec 2025) is available; it is a coaching admission test, not a board annual paper.
 - CSBC: official Advt. 01/2025 page and six paper-date leads recorded; individual PDFs still require per-file validation and rights review.
 - No new question records imported by this source audit. Answer-key entries, exam dates and source-page links are not question records.
 
@@ -95,9 +95,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - BPSSC official portal: https://bpssc.bihar.gov.in/. Search-indexed official notices confirm SI recruitment cycles and exam dates, but this pass did not locate a public permanent question-booklet archive or official question-paper PDF. Candidate centre lists, admit-card notices and result notices are not question papers. Keep circulated SI sets out of verified PYQ until primary-source booklet provenance is found.
 
 ### BSEB actual vs model paper evidence — additional separation
-- Official-domain direct PDF already catalogued: Class X Secondary School Examination 2025 Annual, Arabic (SIL), subject code 107, Set-II: https://biharboardonline.com/files/107-ARABIC%20%28SIL%29.pdf. Keep as a single direct actual-paper lead; rights review required before text reuse.
+- The previously catalogued Class X Secondary School Examination 2025 Arabic (SIL), subject code 107, Set-II PDF (https://biharboardonline.com/files/107-ARABIC%20%28SIL%29.pdf) was opened and inspected. It is a handwritten candidate answer/response script with answer-booklet pages, not a clean question booklet. Reclassify it as an answer-script artifact and exclude it from actual PYQ/question-paper counts.
 - Additional search hits from the same domain include files explicitly headed `MODEL QUESTION` (e.g. Intermediate 2025 Prakrit and Music, Secondary 2025 Dance) and must remain in the official-model dataset, not verified PYQ. A 2025 Science PDF result appears to contain a handwritten candidate response/marked script rather than a clean question paper; quarantine it and do not import. Examples: https://biharboardonline.com/files/110_210_310_506_Prakrit.pdf and https://biharboardonline.com/files/326_Music.pdf.
-- No complete public BSEB annual actual-paper archive was established by this search. One verified direct paper link does not imply a complete subject/year collection. No question text imported by this source audit.
+- A separate BSEB Free Coaching Programme JEE entrance Question Booklet-X, December 2025, is publicly hosted on the official coaching subdomain: https://coaching.biharboardonline.com/FILE/JEE%20Previous%20Paper%202026-2028.pdf. Cover identifies Class 11, Set A, booklet code 3333-X, serial 3333-003461, 100 MCQs across Physics/Chemistry/Mathematics/Mental Ability, 3-hour exam, 52 pages. It is a real BSEB-administered coaching-admission paper, not an annual Matric/Intermediate board exam. The scan contains handwritten answer ticks/annotations; treat answers as unverified and keep source scan for review. The booklet states COPYRIGHT RESERVED; rights review is mandatory before reproducing question text.
 
 ### Additional BPSC direct official booklet links — 29 December 2026
 - Head Master Competitive Examination booklet, code `26/HM/M-2023`, Series A, 150 questions, three parts (Language 1–30, General Studies 31–70, Head Master 71–150): https://bpsc.bihar.gov.in/wp-content/uploads/2025/01/NB-2023-12-08-02.pdf. Keep distinct from Head Teacher Advt. 25/2024 (29 June 2024) and Head Master Advt. 26/2024 (28 June 2024) answer-key notices; verify exact advertisement/date on the complete booklet before mapping a key.
