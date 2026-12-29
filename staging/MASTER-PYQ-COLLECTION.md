@@ -312,3 +312,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added two Prelims papers (General Studies and Law) and ten Mains papers (five compulsory + five optional law papers) from direct official BPSC PDFs.
 - Prelims date 04-06-2023; Mains window 25–29 Nov 2023. Mains paper codes, marks, page counts and optional-paper structure are in the BPSC lead CSV.
 - No question text imported; rights review required.
+
+
+### BPSC 70th CCE Mains — 28 direct official paper leads
+- The 70th CCE Mains catalogue lists 42 paper entries; 28 direct BPSC PDF URLs are now individually recorded, with 14 entries still unresolved.
+- Added six more CCE optional papers (Mechanical Engineering, Philosophy, Physics, Psychology, Sociology, Statistics) and separate CDPO Psychology/Labour papers. Keep CCE optional subjects distinct from CDPO and FAO specialist papers.
+- Core paper dates and optional/specialist dates are recorded in the BPSC CSV; no question text imported and rights review required.
