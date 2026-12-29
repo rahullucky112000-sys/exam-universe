@@ -386,3 +386,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 - CSBC Prohibition Constable Advt. 01/2022 is a separate 76-vacancy cycle with written exam on 16-10-2022; official result notices follow 28-10-2022. No public question booklet or official key located. Do not merge it with Advt. 02/2022.
+
+
+## Original BSEB practice batch 003 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-003.json`
+- 40 original MCQs: 10 Class 10 Hindi, 10 Class 10 English, 10 Class 12 Mathematics and 10 Class 12 Economics.
+- Each record has a stable ID, chapter, options, answer index, explanation, source label and `historicalPYQClaim:false`. This is original practice, not actual PYQ or official model-paper transcription.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. All 40 records require human subject-expert and syllabus review before release.
+- Import manifest updated: 226 total staged records, 0 strictly verified, 60 published/learner-facing records from existing project, 166 pending review. The 40 new records are staging-only and not published.
