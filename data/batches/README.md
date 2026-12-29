@@ -1,5 +1,15 @@
 # Question batch import and manifest workflow
 
+## Mandatory project sequence
+
+Follow this order without starting early batch imports:
+
+1. **Collection first:** gather candidate question files and records into a separate staging/collection area until the full target of 30,000,000 actual question records has been collected. Preserve source provenance and licence evidence as records are collected. A dataset's advertised size, source-catalogue row, paper link or un-downloaded file is not a collected question.
+2. **Testing second:** after the collection target is reached, run structural/schema validation, duplicate detection, source/licence audits, answer-key checks and editorial review across the collected corpus. Report actual counts and unresolved/held records honestly.
+3. **Batch import third:** only after testing, import approved records into `data/batches/` in controlled, immutable batches. Rejected, rights-held or unverified records must not be published.
+
+Do not import batches during the collection phase. The batch scripts and directory below define the later import process; they are not permission to skip the collection-first sequence.
+
 This folder is the canonical location for **approved, immutable JSONL batches**. Candidate datasets and paper/source catalogues stay outside it until their licence, provenance, schema, answer quality, and deduplication have been reviewed.
 
 ## Directory convention
