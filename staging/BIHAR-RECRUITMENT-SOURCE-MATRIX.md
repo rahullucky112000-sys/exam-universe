@@ -131,3 +131,11 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - General Knowledge & Numerical Ability, booklet serial 500313, 150 questions: https://bssc.bihar.gov.in/Advertisement/G.K%20%26%20N.A_M.A.PDF . The official model-answer pages are included in the same PDF after the question booklet.
 - Chemistry, booklet serial 400313, 150 questions: https://bssc.bihar.gov.in/Advertisement/CHEMISTRY_M.A.PDF . The official model-answer pages are included in the same PDF after the question booklet.
 - Keep model answers as a separate answer-key layer and match by booklet serial. No question text imported; rights review required.
+
+
+### BSSC Advt. 0111 — 2018 limited clerk booklets
+- Official Notice Board records three uploads on 20-09-2018 for the Limited Competitive Examination of Clerk from Group D to Group C for appointment in Rajkiyakrit High Schools, Advt. 0111.
+- Hindi booklet and model answer: https://bssc.bihar.gov.in/Advertisement/hindi1.PDF — official model-answer page identifies booklet serial 100301 and Q1–100.
+- General Knowledge booklet and model answer: https://bssc.bihar.gov.in/Advertisement/GK1.PDF — official model-answer page identifies booklet serial 200329 and Q1–100.
+- Mathematics booklet and model answer: https://bssc.bihar.gov.in/Advertisement/maths.PDF — answer page covers Q1–100; booklet serial OCR is unclear and remains unresolved.
+- These are combined question-booklet/model-answer PDFs; split question and key sections and preserve the booklet serial. Exact examination date is not confirmed by the notice-board upload date. Rights review required; no question text imported.
