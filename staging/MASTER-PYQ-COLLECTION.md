@@ -341,3 +341,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Individual paper codes, booklet series, serials, question counts, printed pages and date confidence are recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. The 2025 common-paper date for General English remains pending exact shift cross-check.
 - No question text imported; reuse rights must be cleared before republication.
 
+
+
+### BPSC Assistant Engineer Civil 2022 official-paper leads
+- Added four official BPSC PDFs for Advt. 07/2020: General English I, General Hindi II, General Studies III and Civil Engineering VI. All are cover-inspected, each contains 50 questions; booklet serials and printed page counts are in `BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- The exact exam date remains blank until independently confirmed. Keep Paper V and VI separate. No question text imported; rights review pending.
