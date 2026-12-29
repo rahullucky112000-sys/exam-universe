@@ -222,3 +222,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - The official Notice Board records Hindi, General Knowledge and Mathematics test-booklet/model-answer uploads on 20-09-2018 for Advt. 0111.
 - Direct official PDFs and exact metadata are recorded in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Hindi serial 100301 and GK serial 200329 are visible in official model-answer pages; Mathematics booklet serial remains OCR-unresolved.
 - Upload date is not treated as exam date. Split question booklet and answer key; rights review required. No question text imported.
+
+
+### BSSC Graduate Assistant Teacher 2016 — official booklet lead
+- Advt. 01010116 General Studies booklet is linked at `https://bssc.bihar.gov.in/Advertisement/01010116-QB-GK.pdf`; catalogue metadata says 150 questions, Test Booklet 2016. Direct cover inspection remains pending.
+- Matching official Hindi model-answer file `https://bssc.bihar.gov.in/Advertisement/01010116-MA-Hindi.pdf` identifies booklet 23537 and answers Q1–100. Keep the key separate and do not assume it matches the 150-question GS booklet without confirming booklet serial.
+- Rights review required; no question text imported.
