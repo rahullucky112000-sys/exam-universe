@@ -284,3 +284,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC answer-key-only exclusions
 - DSO/Assistant Director Advt. 38/2025 Prelims has official General Studies keys for Sets I–L (150 answer positions) for 03-08-2025, but no public official question booklet was located in this pass. Do not count key positions as questions.
 - 71st CCE Mains 2026 question papers were not located in the official public archive search; keep the archive gap visible.
+
+
+### BPSC 69th CCE Mains official papers
+- Added General Studies-I (04-01-2024), General Studies-II (05-01-2024) and seven optional papers (Anthropology, Political Science & IR, Management, Public Administration, Urdu, Philosophy, Sociology) from direct official BPSC PDFs.
+- Optional papers are dated 20-01-2024 and have verified booklet codes/serials, question counts and page counts in the BPSC lead CSV.
+- These are Mains papers; no public official 69th Prelims question booklet was found in this pass.
