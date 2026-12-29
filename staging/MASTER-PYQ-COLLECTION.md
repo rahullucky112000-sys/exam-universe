@@ -203,3 +203,10 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - BPSC's 2023 Head Master booklet code 26/HM/M-2023 is a different examination document; do not conflate it with Advt. 26/2024.
 - CSBC's publicly indexed OMR specimens/instructions, including the 2025 100-question OMR, are not question papers. Six Constable 2025 dates remain six exam sittings; individual public question-booklet PDFs are not yet confirmed.
 - Source leads, answer keys, dates and OMR specimens do not increase imported-question totals. No new question text imported.
+
+
+## BSSC direct official booklet discovery — 29 December 2026
+- Official BSSC Notice Board identifies the Junior Engineer Examination 2011 (Advt. 0411), held 25-09-2016, and three booklet uploads.
+- Official booklet leads are now tracked in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`: General Studies/GK (100 Q, 20 pages, serial 312578), Civil Engineering (100 Q, 16 pages, serial 108418), and Mechanical Engineering (serial 203218; cover metadata pending).
+- Important discrepancy: the official BSSC upload notice maps booklet code VIC22 to “Industrial Engineering”, but the official PDF at the linked Civil filename has a cover reading “Civil Engineering”. Keep this unresolved; do not silently relabel or import the content under an assumed subject.
+- These are source leads only. Rights review is required and no question text has been imported. Official model answers, if located, must remain separate from booklet text and be matched by exact booklet serial.
