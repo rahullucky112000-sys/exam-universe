@@ -669,46 +669,48 @@
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "ऐमीन",
-      "chapter": "ऐरोमैटिक प्राथमिक ऐमीन को कम ताप पर नाइट्रस अम्ल से अभिक्रिया कराने पर कौन-सा मध्यवर्ती बन सकता है?",
+      "subject": "Chemistry",
+      "chapter": "ऐमीन",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "ऐरोमैटिक प्राथमिक ऐमीन को कम ताप पर नाइट्रस अम्ल से अभिक्रिया कराने पर कौन-सा मध्यवर्ती बन सकता है?",
+      "options": [
         "डायजोनीयम लवण",
         "अल्कीन",
         "ईथर",
         "कीटोन"
       ],
-      "options": 0,
-      "answerIndex": "ऐनिलीन जैसे प्राथमिक ऐरोमैटिक ऐमीन 0–5°C पर डायजोनीकरण करके डायजोनीयम लवण बनाते हैं।",
+      "answerIndex": 0,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "ऐनिलीन जैसे प्राथमिक ऐरोमैटिक ऐमीन 0–5°C पर डायजोनीकरण करके डायजोनीयम लवण बनाते हैं।"
     },
     {
       "id": "bseb27-12-chemistry-039",
       "board": "BSEB",
       "exam": "Bihar Board Annual Examination 2027 preparation",
       "classLevel": "12",
-      "subject": "जैव-अणु",
-      "chapter": "सुक्रोज किस प्रकार की शर्करा है?",
+      "subject": "Chemistry",
+      "chapter": "जैव-अणु",
       "questionType": "MCQ",
       "marks": 1,
-      "question": [
+      "question": "सुक्रोज किस प्रकार की शर्करा है?",
+      "options": [
         "अपचायक शर्करा",
         "अनअपचायक शर्करा",
         "मोनोसैकेराइड",
         "पॉलीसेकेराइड"
       ],
-      "options": 1,
-      "answerIndex": "सुक्रोज में दोनों एनोमेरिक कार्बन ग्लाइकोसिडिक बंध में भाग लेते हैं, इसलिए यह अनअपचायक शर्करा है।",
+      "answerIndex": 1,
       "sourceType": "original_practice",
       "sourceUrl": "https://biharboardonline.com/modelpaperinter.html",
       "sourceLabel": "BSEB official model-paper portal; original Exam Universe question",
       "verificationStatus": "editorial_review_required",
-      "historicalPYQClaim": false
+      "historicalPYQClaim": false,
+      "explanation": "सुक्रोज में दोनों एनोमेरिक कार्बन ग्लाइकोसिडिक बंध में भाग लेते हैं, इसलिए यह अनअपचायक शर्करा है।"
     },
     {
       "id": "bseb27-12-chemistry-040",
