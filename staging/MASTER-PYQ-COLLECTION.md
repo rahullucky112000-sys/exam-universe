@@ -195,3 +195,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 - BPSC archive expansion (29 December 2026): added three direct official paper leads to `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`: Head Master Competitive Examination code 26/HM/M-2023 (150 questions; advertisement/date mapping still needs full-cover verification), and 68th CCE Main General Studies-I and General Studies-II (codes 03/FH/CC/M-2023-02 and -03). These are Mains/descriptive booklets, not Prelims. Rights review and exact metadata validation pending; no question text imported.
 - BPSC PDF-level follow-up: Head Master booklet code 26/HM/M-2023 verified as 48 printed pages and 150 questions; booklet itself does not state an exam date, so date remains unassigned. 68th CCE Main GS-I and GS-II direct PDFs verified as separate 3-hour, 300-mark descriptive papers. See `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`; no question text imported.
+
+
+## Bihar direct-booklet audit addendum — 29 December 2026
+- BPSC Head Teacher Advt. 25/2024 official paper lead is recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`: 29-Jun-2024, code 06/HT/M-2024, Series E, 150 questions, 48 pages, GS Q1–75 and D.El.Ed. Q76–150. Rights review required; no question text imported.
+- BPSC Head Master Advt. 26/2024 official release is linked by contemporaneous reporting to the legacy official URL https://www.bpsc.bih.nic.in/Notices/NB-2024-07-02-02.pdf; the file itself was not independently accessible in this pass. Keep as a lead pending primary PDF inspection and do not substitute third-party transcripts.
+- BPSC's 2023 Head Master booklet code 26/HM/M-2023 is a different examination document; do not conflate it with Advt. 26/2024.
+- CSBC's publicly indexed OMR specimens/instructions, including the 2025 100-question OMR, are not question papers. Six Constable 2025 dates remain six exam sittings; individual public question-booklet PDFs are not yet confirmed.
+- Source leads, answer keys, dates and OMR specimens do not increase imported-question totals. No new question text imported.
