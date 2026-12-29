@@ -228,3 +228,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Advt. 01010116 General Studies booklet is linked at `https://bssc.bihar.gov.in/Advertisement/01010116-QB-GK.pdf`; catalogue metadata says 150 questions, Test Booklet 2016. Direct cover inspection remains pending.
 - Matching official Hindi model-answer file `https://bssc.bihar.gov.in/Advertisement/01010116-MA-Hindi.pdf` identifies booklet 23537 and answers Q1–100. Keep the key separate and do not assume it matches the 150-question GS booklet without confirming booklet serial.
 - Rights review required; no question text imported.
+
+
+### BSSC Office Attendant 2024 and recruitment papers 2025 — official source leads
+- Added official BSSC paper/key links for Office Attendant 8th-level and 10th-level 2024 (two separate papers), Office Attendant Advt. 02/2022 prelims 11-05-2025, Welfare Organiser/LDC Advt. 02/25, and Field Assistant Advt. 03/25.
+- Exact PDF URLs and verification caveats are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Office Attendant 2024 covers/exam dates remain pending. Welfare Organiser/LDC date remains pending. Field Assistant key covers Q1–150; reported 10-08-2025 date still needs cover confirmation.
+- Official answer keys remain separate assets, matched by exact advertisement and set. No question text imported; rights review required.
