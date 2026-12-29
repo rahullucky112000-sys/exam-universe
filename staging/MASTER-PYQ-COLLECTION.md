@@ -354,3 +354,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### CSBC Driver Constable Advt. 02/2025
 - Official notice confirms a single written exam sitting on 10-12-2025, 12:00–14:00. Its appendix is a specimen OMR answer sheet, not an exam paper; no public permanent official question booklet or key was located in the official archive search.
 - Do not count the specimen OMR as question-bank content.
+
+
+### BPSSC Police SI source audit
+- Advt. 02/2023 and 05/2025 official notice trails were reviewed. They expose exam schedules, admit-card/centre lists, results and specimen OMR instructions, but no public permanent question-booklet PDF or official answer-key PDF was found in this pass.
+- Specimen OMR sheets and candidate marks/results are not question papers. Third-party circulated scans remain excluded until primary official provenance is established.
