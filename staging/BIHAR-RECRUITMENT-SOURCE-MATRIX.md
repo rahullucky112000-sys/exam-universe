@@ -303,3 +303,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 
 - The coaching portal also lists the 2027–2029 JEE/NEET free-coaching admission test with a tentative date of 27-12-2026 and admit-card access. As of the latest indexed portal snapshot, no post-exam 2026 question booklet or answer key was found. Treat this as a pending source lead only; do not infer that the exam occurred or add any 2026 question records until an official paper is located.
+
+
+### BPSC Assistant Engineer 2022 — combined Civil/Mechanical/Electrical paper series
+- Additional common papers for the combined AE cycle (Advt. 03/2020, 08/2020 and 09/2020): General English Paper I (code 28/AE/CME/M-2022-1, Series D, serial 400214, 50 questions, 8 pages); General Hindi Paper II (code -2, Series D, serial 405131, 50 questions, 8 pages); General Studies Paper III (code -3, Series A, serial 105667, 50 questions, 8 pages); and General Engineering Science Paper IV (code -4, Series A, serial 105911, 50 questions, 12 pages). The official revised final key notice confirms 14-10-2022 for Paper IV; exact sitting dates for Papers I–III are not independently mapped.
+- Branch-specific booklets: Mechanical Engineering Paper V (code 28/AE/CME/M-2022-7, Series B, serial 203531) and Paper VI (code -8, Series A, serial 103769); Electrical Engineering Paper V (code -9, Series B, serial 200055) and Paper VI (code -10, Series A, serial 100082). Each contains 50 questions and 12 pages. Branch-to-advertisement mapping and exact sitting dates remain pending; do not infer from filenames.
+- These eight direct official PDFs are separate from the 2022 Civil-only series (code 27/AE/C/M-2022). All remain rights-review-only; no question text imported.
