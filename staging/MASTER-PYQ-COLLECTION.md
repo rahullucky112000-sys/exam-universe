@@ -304,7 +304,7 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 
 
 ### BPSC lead-register integrity checkpoint
-- The BPSC individual-paper lead register has 191 data rows and 191 unique official PDF URLs after deduplication. This is not 107 imported questions or verified question records; question text has not been imported in this source-audit pass.
+- The BPSC individual-paper lead register has 201 data rows and 201 unique official PDF URLs after deduplication. This is not 107 imported questions or verified question records; question text has not been imported in this source-audit pass.
 - Coverage and pending identity/rights checks remain recorded in the BPSC source matrix and individual lead CSV.
 
 
@@ -323,12 +323,12 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC 70th CCE-linked FAO papers — all three subjects
 - Added FAO Economics (code 44), Mathematics (code 45) and Statistics (code 46), each 3h/300 marks, exam 30-04-2025, with official serials recorded.
 - Added regular CCE optional Zoology (code 28, 100 questions, 24 pages). Keep it distinct from the FAO specialist papers.
-- The 70th CCE index has 42 entries; 31 direct official PDFs are now catalogued, with 11 entries unresolved.
+- The 70th CCE official catalogue has all 44 direct BPSC PDFs catalogued: two Prelims sittings, four compulsory Mains papers, 31 optional subjects and seven FAO/CDPO specialist papers.
 
 
 ### BPSC 70th CCE Mains — language optional papers
 - Added Sanskrit, Pali and Maithili Language & Literature official papers (codes 33, 36 and 37 respectively), each with 100 questions and 29-04-2025 optional-paper date.
-- The 70th CCE paper index now has 34 direct official PDFs catalogued out of 42 entries; eight remain unresolved.
+- The 70th CCE paper index is now complete at 44 direct official PDFs: two Prelims, four compulsory Mains, 31 optional and seven FAO/CDPO specialist papers.
 
 
 ### BPSC 71st CCE — 38 official papers catalogued
