@@ -188,3 +188,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Common TRE 3.0 paper structure is 150 questions, 150 marks, 2h30; individual covers and printed pages have been inspected for the papers whose codes/pages are stated in the CSV. Keep each class/subject/sitting distinct. No question text imported; rights review is still required.
 - Additional BPSC official paper: Mineral Development Officer Advt. 36/2025, General Knowledge, booklet code 12/KVPP/M-2025-01, serial 2000953, 100 questions, 32 pages, exam 09-08-2025.
 - BPSC 2023 Philosophy booklet code 24/HV/M-2023-24 (40 pages, 150 marks) is now catalogued as a direct official paper, but exact advertisement/class level remains unconfirmed.
+
+
+### BPSC TRE 1.0 and TRE 2.0 additional paper leads
+- TRE 1.0 Advt. 26/2023: 20 official subject-paper PDFs (Class 09–10 and 11–12) have been catalogued from the BPSC Question Booklets page. The subject papers use 120 questions, 120 marks, 2 hours; official PDFs are bilingual. Class 09–10 and Class 11–12 subject papers were held 26-08-2023 (different sittings). One direct URL could not be retrieved in this pass; all other links have PDF page counts and many have cover codes verified. Individual records are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- TRE 1.0 primary-school General Studies Paper-2, first sitting: code 16/PV/M-2023-02, 120 questions, 48 pages, exam 24-08-2023, direct official PDF catalogued.
+- TRE 2.0 Advt. 27/2023: Class 06–08 Mathematics & Science paper (09-12-2023), code 22/MIV/M-2023-05, 150 questions, 48 pages; Class 01–05 Language & General Studies (14-12-2023), code 21/PV/M-2023, 150 questions, 56 pages. Both direct official PDFs cover-checked.
+- This expands the direct BPSC paper register beyond TRE 3.0. It is still a partial extraction of the 99-paper 2023 catalogue; do not treat 99 as collected/imported records.
