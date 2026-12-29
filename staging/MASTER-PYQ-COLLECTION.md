@@ -243,3 +243,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### CSBC Constable Advt. 01/2025 — sitting evidence is not paper evidence
 - Official recruitment notice specifies 100 MCQs, 100 marks, 2 hours. Official written-exam result notice confirms six exam sittings on 16/20/23/27/30 July and 3 August 2025.
 - Publicly indexed official documents reviewed include OMR specimen sheets/instructions only; no public question-booklet PDF or permanent public key was located in this pass. OMR templates and six sittings do not increase the PYQ question count.
+
+
+### BPSC TRE 2023 model-booklet false positive excluded
+- `NB-2023-07-11-05.pdf` (Secondary School Social Science Teacher) is a blank model/template with placeholder question numbers, not the actual exam paper. Exclude it from PYQ imports and counts.
+- The BPSC Question Booklets web page currently renders an empty PDF selector / TablePress activation message, so the official archive remains incompletely enumerable.
