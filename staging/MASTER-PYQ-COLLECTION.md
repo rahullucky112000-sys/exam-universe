@@ -378,3 +378,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BSSC Office Attendant Advt. 02/2022 Mains — 26-05-2026
 - Official Set A–D ideal-answer PDFs, each covering 100 questions, are catalogued as answer-key-only assets. The exam date is confirmed by the official objection form.
 - No public official question booklet was located. Do not count answer-key entries as question records or reconstruct missing question text.
+
+
+### CSBC archive audit extended through 2026
+- Added source-coverage notes for Bihar Police Constable Advt. 01/2023 (six Aug 2024 sittings), Prohibition Constable Advt. 02/2022 (14-05-2023), Prohibition Constable Advt. 02/2021 (27-02-2022), combined Advt. 03/2025, and Constable Advt. 01/2026 / 02/2026.
+- Official archives confirm completed written examinations/results, but no public official question booklet or answer-key PDFs were found in the indexed records reviewed. Admit-card notices, OMR templates, centre lists and results remain excluded from question counts.
