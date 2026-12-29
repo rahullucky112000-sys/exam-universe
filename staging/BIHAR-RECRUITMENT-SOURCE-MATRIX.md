@@ -114,3 +114,13 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - BPSC official Question Booklets HTML still exposes a TablePress placeholder rather than enumerable PDF links in text extraction. Its FAQ confirms the archive location, but the full archive is not yet enumerated.
 - CSBC new-domain root https://csbc-bih.bihar.gov.in could not be fetched by the current web reader. Official legacy CSBC search results expose OMR instructions/specimen answer sheets, including the Constable 2025 specimen OMR for 100 questions; these are not question booklets and must not be counted as PYQ papers. The six Constable Advt. 01/2025 exam dates remain six sittings, not six confirmed public paper PDFs.
 - No new question text imported; no rights clearance established.
+
+
+### BSSC official question-booklet archive discovery — 29 December 2026
+- BSSC Notice Board: https://bssc.bihar.gov.in/NoticeBoard.htm. The official 29-10-2016 notice states that the Junior Engineer Examination 2011 (Advt. 0411) was held on 25-09-2016 and that three test booklets were uploaded on 29-10-2016: General Studies (NEG21, booklet serial 312578), Engineering paper VIC22 (serial 108418) and Mechanical Engineering CEM23 (serial 203218).
+- Direct official booklets:
+  - General Knowledge / General Studies: https://bssc.bihar.gov.in/Advertisement/JE-0411-QB-GK-GS.pdf — cover confirms Test Booklet-2016, 100 questions, 20 pages, booklet serial 312578.
+  - Civil Engineering: https://bssc.bihar.gov.in/Advertisement/JE-0411-QB-Civil.pdf — cover confirms Civil Engineering, 100 questions, 16 pages, serial 108418. The BSSC upload notice labels VIC22 as Industrial Engineering while this PDF cover says Civil Engineering; preserve this source discrepancy for manual reconciliation and do not silently normalize.
+  - Mechanical Engineering: https://bssc.bihar.gov.in/Advertisement/JE-0411-QB-Mechanical.pdf — official notice maps CEM23 / serial 203218 to Mechanical Engineering; complete cover metadata still pending.
+- These are actual BSSC question-booklet source leads, not model papers. Exact question text remains unpublished pending rights review. No questions imported.
+- BSSC also exposes official 2018 answer-key PDFs for other recruitments (e.g. Utpad Rasayan Parikshak), but an answer key alone is not a question booklet. Do not count those as paper leads unless the matching official booklet is located.
