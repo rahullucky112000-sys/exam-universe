@@ -160,3 +160,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 ### BSSC Office Attendant Mains 2026 — answer keys only, no question booklet found
 - BSSC published four Set A–D answer-key PDFs for Advt. 02/2022 Mains, exam date 26-05-2026: https://bssc.bihar.gov.in/Advertisement/02_2022_main_set_A.pdf and corresponding `_set_B.pdf`, `_set_C.pdf`, `_set_D.pdf`.
 - Each file is a one-page key grid for Q1–100, not a question booklet. Do not count as PYQ question text or infer question content from answers. A public official question booklet was not located in this pass.
+
+
+### CSBC 2025 Constable — official result and OMR evidence checked
+- Advt. 01/2025 official recruitment notice (10-03-2025) specifies one 100-question, 100-mark objective written paper, two hours: https://csbc.bihar.gov.in/Advt/Notice%20-%2011-03-2025.pdf
+- Official CSBC written-exam result notice confirms six sittings: 16-07-2025, 20-07-2025, 23-07-2025, 27-07-2025, 30-07-2025 and 03-08-2025, and total attendance; this confirms sittings, not six paper PDFs: https://csbc.bihar.gov.in/Advt/Results-01-2025-Written-Exam-for-PET.pdf
+- Official 2025 notice and earlier 2023/2024 documents expose specimen OMR sheets and instructions only (e.g. https://csbc.bihar.gov.in/Advt/NB-2023-09-11-01.pdf and https://csbc.bihar.gov.in/Advt/NB-2024-07-11-01.pdf). These are answer-sheet templates, not question booklets.
+- No public permanent official question booklet PDF or public answer-key PDF was located for Advt. 01/2025 in this pass. Do not count six sittings or OMR specimens as papers/questions.
