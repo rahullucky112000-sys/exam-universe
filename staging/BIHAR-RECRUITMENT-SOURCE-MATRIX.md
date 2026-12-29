@@ -327,3 +327,9 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 
 - Prohibition Constable Advt. 01/2022 (separate 76-vacancy cycle): official archive confirms written examination on 16-10-2022 and written-result/PET-shortlisting notices on 28-10-2022. No public question booklet or official answer-key PDF located; keep separate from Advt. 02/2022 and Advt. 02/2021.
+
+
+### BPSC 69th CCE Prelims 2023 — answer-key-only assets
+- Official provisional GS key for the 30-09-2023 examination: https://bpsc.bihar.gov.in/Archive/2023/NB-2023-10-06-03.pdf
+- Official final GS key for the same sitting: https://bpsc.bihar.gov.in/Archive/2023/NB-2023-10-28-03.pdf
+- Both PDFs contain Series A–D answer mappings and remarks; they are answer keys, not the question booklet. No direct official 69th Prelims question-paper PDF was located in this pass. Keep the answer-key assets separate from question records and do not reconstruct question text from them.
