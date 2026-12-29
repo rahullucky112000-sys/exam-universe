@@ -146,3 +146,12 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Official-linked catalogue records Test Booklet 2016, General Studies, 150 questions and 2h15 duration. Direct PDF was not accessible to the web reader in this pass, so booklet serial, printed pages and full cover metadata remain pending primary-file inspection.
 - Matching official Hindi model-answer PDF: https://bssc.bihar.gov.in/Advertisement/01010116-MA-Hindi.pdf; answer key is for booklet 23537, Q1–100, with deleted-question markers. Keep as a separate answer-key asset and do not apply it to the General Studies booklet without booklet serial confirmation.
 - Rights review required; no question text imported.
+
+
+### BSSC Office Attendant 2024 and recruitment papers 2025 — official links catalogued
+- Office Attendant 8th-level 2024: official paper PDF https://bssc.bihar.gov.in/Advertisement/5101136_08_A.pdf; matching answer key https://bssc.bihar.gov.in/Advertisement/08_Model.pdf. Exact exam date, question count and booklet serial pending cover inspection.
+- Office Attendant 10th-level 2024: official paper PDF https://bssc.bihar.gov.in/Advertisement/3102059_10_I.pdf; matching answer key https://bssc.bihar.gov.in/Advertisement/10_Model.pdf. Exact exam date, question count and booklet serial pending cover inspection. Keep 8th/10th-level papers distinct.
+- Office Attendant Advt. 02/2022, Preliminary 11-05-2025: official paper https://bssc.bihar.gov.in/Advertisement/Qn_SET_A.pdf; official model answer https://bssc.bihar.gov.in/Advertisement/Model_ans.pdf. 100-question pattern is confirmed; booklet serial/cover details pending.
+- Welfare Organiser and Lower Division Clerk (Sainik Kalyan), Advt. 02/25: official Set A paper https://bssc.bihar.gov.in/Advertisement/0225_SET-A.pdf; official model answer https://bssc.bihar.gov.in/Advertisement/0225_MODEL_ANS.pdf. Exam date and cover metadata pending.
+- Field Assistant (Agriculture Department), Advt. 03/25: official Set A paper https://bssc.bihar.gov.in/Advertisement/03_25_SET_A.pdf; official model answer https://bssc.bihar.gov.in/Advertisement/03_25_Model_Ans.pdf. Official key covers Q1–150; exam date reported as 10-08-2025, pending confirmation from the paper cover.
+- The 2025 paper and key PDFs are separate official assets; answer keys must be mapped by advertisement and set. All listed records remain source leads, not imported question text. Rights review required.
