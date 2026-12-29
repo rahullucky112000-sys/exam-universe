@@ -139,3 +139,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - General Knowledge booklet and model answer: https://bssc.bihar.gov.in/Advertisement/GK1.PDF — official model-answer page identifies booklet serial 200329 and Q1–100.
 - Mathematics booklet and model answer: https://bssc.bihar.gov.in/Advertisement/maths.PDF — answer page covers Q1–100; booklet serial OCR is unclear and remains unresolved.
 - These are combined question-booklet/model-answer PDFs; split question and key sections and preserve the booklet serial. Exact examination date is not confirmed by the notice-board upload date. Rights review required; no question text imported.
+
+
+### BSSC Graduate Assistant Teacher (Trained) — 2016 official booklet lead
+- Advt. 01010116, Rajkiya Ambedkar Awasiya Uchch Vidyalaya, General Studies question booklet: https://bssc.bihar.gov.in/Advertisement/01010116-QB-GK.pdf
+- Official-linked catalogue records Test Booklet 2016, General Studies, 150 questions and 2h15 duration. Direct PDF was not accessible to the web reader in this pass, so booklet serial, printed pages and full cover metadata remain pending primary-file inspection.
+- Matching official Hindi model-answer PDF: https://bssc.bihar.gov.in/Advertisement/01010116-MA-Hindi.pdf; answer key is for booklet 23537, Q1–100, with deleted-question markers. Keep as a separate answer-key asset and do not apply it to the General Studies booklet without booklet serial confirmation.
+- Rights review required; no question text imported.
