@@ -263,3 +263,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Pali Language & Literature: code 02/GO/CC/M-2025-36, Series K, 100 questions.
 - Maithili Language & Literature: code 02/GO/CC/M-2025-37, Series K, 100 questions, 16 pages.
 - All three are direct official BPSC PDFs for the 29-04-2025 optional-paper sitting. The 70th CCE catalogue now has 34 direct official PDFs out of 42 indexed entries; eight entries remain unresolved.
+
+
+### BPSC 71st CCE — official Prelims and all 37 Mains PDFs
+- Prelims (13-09-2025): General Studies booklet code 11/GA/CC/PT-2025, 150 questions, 2 hours; direct BPSC PDF scan has 46 pages while printed booklet has 48 including two rough-work pages omitted from the scan.
+- Mains (April 2026): all 37 official BPSC PDFs now catalogued — 29 optional subjects, four compulsory papers (General Hindi, Essay, GS-I, GS-II) and four Financial Administrative Officer (FAO) specialist papers (Commerce, Economics, Mathematics, Statistics).
+- Schedule dates: General Hindi and Essay 25-04-2026; GS-I 27-04-2026; GS-II 28-04-2026; 29 optional papers 29-04-2026; four FAO papers 30-04-2026. Optional-paper question counts remain pending cover verification for some subjects; do not infer them from marks.
+- Direct official links and PDF page counts are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Keep regular CCE optionals separate from FAO papers. No question text imported; rights review required.
