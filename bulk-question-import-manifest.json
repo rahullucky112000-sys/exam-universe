@@ -1,6 +1,6 @@
 {
   "project": "Exam Universe",
-  "phase": "bulk-question-import",
+  "phase": "collection-first",
   "targetQuestions": 30000000,
   "longTermTargetQuestions": 30000000,
   "aiFree": true,
@@ -9,6 +9,7 @@
   "createdAt": "2026-12-28",
   "targetUpdatedAt": "2026-12-28",
   "policy": [
+    "Mandatory sequence: collect the full 30,000,000 actual question records first; test the completed collection second; import approved records in batches only third. Do not begin batch imports during collection.",
     "Do not count a dataset's claimed total as imported records.",
     "Only count records after actual file ingestion and structural validation.",
     "Preserve source URL, dataset license, attribution, source ID and original language.",
@@ -269,5 +270,10 @@
     "DIKSHA's official VidyaDaan program accepts practice questions and competency-based items for grades 1–12, contributed under Creative Commons licensing; it is a possible source for individual rights-cleared resources, not a blanket bulk-download permission.",
     "NDLI lists an individual DIKSHA Practice Items record as open, CC BY 4.0. This licence applies only to that record as described, not all DIKSHA content.",
     "DIKSHA Question Bank NDLI record is open-access, but the retrieved metadata did not establish an item-level republication licence; held from import."
+  ],
+  "workflowOrder": [
+    "collect the full target of 30000000 actual question records into a separate staging/collection area",
+    "after collection is complete, test the corpus for schema validity, duplicates, provenance, licence/rights, answer keys and editorial quality",
+    "only after testing, import approved records in controlled immutable batches"
   ]
 }
