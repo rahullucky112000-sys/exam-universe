@@ -1,13 +1,13 @@
-# Exam Universe — 300-feature scope
+# Exam Universe — 2,100-feature roadmap (core tranche: 300)
 
-This is the approved planning ceiling: exactly 300 scoped feature entries. It is a roadmap, not a claim that these features are already implemented.
+The approved project target is 2,100 features. This file currently defines the first 300 core feature entries; 1,800 additional features remain to be specified in subsequent domain-specific roadmap batches. This is a roadmap, not a claim that these features are already implemented.
 
 ## Non-negotiable constraints
 - Runtime platform must remain AI-free: no AI feature, model, API, or AI-dependent integration.
 - ₹0 budget only. Do not introduce paid services, paid APIs, paid hosting, subscriptions, SMS/OTP, or services with uncertain future charges.
 - Prefer browser-native, static, local, and offline-capable implementations. Defer or omit any item that cannot be delivered sustainably at ₹0.
 - Website first. Android APK packaging begins only after the website is stable and tested.
-- Question-bank target is 500,000 actual question records. Keep verified PYQs, official model-paper questions, and original practice questions separate.
+- Question-bank target is 30,000,000 (3 crore) actual question records. Keep verified PYQs, official model-paper questions, and original practice questions separate.
 - Never count source links, paper counts, candidate rows, or unreviewed drafts as published questions. Preserve provenance and confirm reuse rights before republishing third-party text.
 
 ## Feature registry
@@ -342,7 +342,7 @@ This is the approved planning ceiling: exactly 300 scoped feature entries. It is
 299. Release checklist
 300. Content quality sampling
 
-**Registry count: exactly 300 features.**
+**Core registry count: exactly 300 defined features. Project target: 2,100 features (1,800 more to be detailed).
 
 ## Delivery rule
 Implement in small tested releases. Mark each feature as planned, in progress, implemented, and verified only when evidence supports the status. A planned item is not a delivered feature.
