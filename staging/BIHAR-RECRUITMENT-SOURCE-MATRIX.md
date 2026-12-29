@@ -236,3 +236,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 ### BPSC lead-register integrity checkpoint
 - `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv` now contains 107 data rows and 107 unique official PDF URLs after removing a duplicate General Hindi entry. This is a source-lead count only; it is not a count of question records imported into Exam Universe.
 - Coverage includes TRE 1.0 (21 papers including primary GS), TRE 2.0 (2 direct papers), TRE 3.0 (26 direct papers), 69th CCE Mains (22 optional subjects plus core papers and linked specialist papers), Assistant Engineer 2024/2025 (18 papers), MDO 2025 (2), Vice Principal 2024/2025 (2), and other BPSC booklets. Remaining archive entries and unverified cover metadata remain open.
+
+
+### BPSC 32nd Bihar Judicial Services — 12 official papers
+- Preliminary (04-06-2023): General Studies (100 questions, 100 marks, 90 minutes, 32-page official PDF) and Law (150 questions, 150 marks, 2 hours; official PDF link confirmed but not retrievable in this pass).
+- Mains (25–29 Nov 2023 window): General Knowledge, Elementary General Science, General Hindi, General English, Law of Evidence & Procedure, plus five optional law papers: Constitutional & Administrative Law, Hindu & Muhammadan Law, Transfer of Property/Equity/Trusts/Specific Relief, Contracts & Torts, Commercial Law.
+- All ten Mains papers are direct official BPSC student-copy PDFs. Compulsory paper codes 15/CBL/M-2023-01 to -05; optional law codes -06 to -10. Page counts and marks recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. Candidates choose three optional law papers; do not count all five as compulsory for each candidate.
+- Rights review required; no question text imported.
