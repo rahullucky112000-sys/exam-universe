@@ -262,7 +262,7 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Sanskrit Language & Literature: code 02/GO/CC/M-2025-33, Series I, 100 questions, 16 pages.
 - Pali Language & Literature: code 02/GO/CC/M-2025-36, Series K, 100 questions.
 - Maithili Language & Literature: code 02/GO/CC/M-2025-37, Series K, 100 questions, 16 pages.
-- All three are direct official BPSC PDFs for the 29-04-2025 optional-paper sitting. The 70th CCE catalogue now has 34 direct official PDFs out of 42 indexed entries; eight entries remain unresolved.
+- All three are direct official BPSC PDFs for the 29-04-2025 optional-paper sitting. The 70th CCE catalogue now has 44 direct official PDFs out of 44 catalogue entries; no entries remain unresolved in this 44-PDF catalogue.
 
 
 ### BPSC 71st CCE — official Prelims and all 37 Mains PDFs
