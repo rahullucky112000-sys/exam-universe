@@ -335,3 +335,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added the official 71st Prelims General Studies paper (13-09-2025) and all 37 Mains PDFs: 29 optional subjects, four compulsory papers and four FAO specialist papers.
 - Mains dates: 25-04-2026 General Hindi/Essay; 27-04-2026 GS-I; 28-04-2026 GS-II; 29-04-2026 optional subjects; 30-04-2026 FAO papers.
 - Question text has not been imported; direct PDF leads and page counts are recorded in the BPSC lead CSV, with rights review still required.
+
+### BPSC Assistant Engineer official paper register expanded
+- Added seven direct official paper PDFs: three from Advt. 32/2024 & 33/2024 (General English I, General Studies III, General Engineering Science IV) and four from combined AE Advt. 29/2025–31/2025 (Civil V/VI and Electrical V/VI).
+- Individual paper codes, booklet series, serials, question counts, printed pages and date confidence are recorded in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`. The 2024 common-paper exam-window date for English remains unconfirmed at paper level.
+- No question text imported; reuse rights must be cleared before republication.
+
