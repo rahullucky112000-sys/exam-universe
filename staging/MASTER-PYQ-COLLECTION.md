@@ -267,3 +267,10 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added TRE 2.0 Advt. 27/2023 Class 06–08 Mathematics & Science (09-12-2023) and Class 01–05 Language & General Studies (14-12-2023).
 - The BPSC register now distinguishes TRE 1.0, TRE 2.0 and TRE 3.0 by advertisement, class, subject, date and booklet code where verified. Direct PDF URLs are in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
 - The 99-paper 2023 catalogue is not fully extracted. No question text imported; rights review remains mandatory.
+
+
+### BPSC Assistant Engineer 2024–2025 — 18 official objective papers
+- Added eight Advt. 32/2024 and 33/2024 PHED booklets (common Papers I–IV, Civil V–VI, Mechanical V–VI; exam window 18–19 Dec 2024).
+- Added ten Advt. 29/2025–31/2025 booklets (common Papers I–IV, Civil V–VI, Mechanical V–VI, Electrical V–VI; exam dates 17–19 Jul 2025).
+- All are 50-question objective booklets. Exact official PDF links, booklet codes, series, serials, page counts and date confidence are tracked in `staging/BPSC-INDIVIDUAL-PAPER-LEADS.csv`.
+- These are source records only; no question text imported. Rights review remains mandatory.
