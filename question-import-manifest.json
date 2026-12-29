@@ -207,13 +207,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-008",
+      "file": "question-import-batches/bseb-2027-practice-set-008.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original MCQs: 10 Class 10 English, 10 Class 10 Hindi, 10 Class 12 Physics and 10 Class 12 Chemistry.",
+        "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "Structural shape checks pass; subject-expert answer and syllabus review is still required before publication.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 386,
+    "recordsStaged": 426,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 326,
+    "recordsPendingReview": 366,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
