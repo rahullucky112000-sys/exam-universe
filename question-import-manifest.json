@@ -188,13 +188,32 @@
       ],
       "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
       "runtimeAIDependency": false
+    },
+    {
+      "batchId": "bseb-2027-practice-set-007",
+      "file": "question-import-batches/bseb-2027-practice-set-007.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original Class 12 MCQs: 10 each for Political Science, Business Studies, Psychology and Hindi.",
+        "Syllabus-oriented original practice aligned broadly to BSEB Intermediate 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "All records require human subject-expert and current-syllabus review before publication.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 346,
+    "recordsStaged": 386,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 286,
+    "recordsPendingReview": 326,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
@@ -203,6 +222,6 @@
     "Continue official source inventory and record exact PDF, exam date, set and answer-key provenance.",
     "Resolve lawful republication status and exact primary-paper provenance for all candidate PYQ transcriptions.",
     "Keep candidate PYQ, official model paper, original practice and benchmark/legal Q&A separate.",
-    "Run schema, duplicate, answer-index and source-integrity checks across all 346 staged records before expanding imports."
+    "Run schema, duplicate, answer-index and source-integrity checks across all 386 staged records before expanding imports."
   ]
 }
