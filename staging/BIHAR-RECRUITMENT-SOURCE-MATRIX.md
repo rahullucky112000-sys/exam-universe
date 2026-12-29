@@ -282,3 +282,6 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Advt. 07/2020: General English Paper I (code 27/AE/C/M-2022-1, Series A, serial 102742, 50 questions, 8 pages); General Hindi Paper II (code -2, serial 102639, 50 questions, 8 pages); General Studies Paper III (code -3, serial 103602, 50 questions, 8 pages); and Civil Engineering Paper VI (code -6, Series C, serial 302698, 50 questions, 11 pages).
 - Each booklet cover and question count were inspected from the official BPSC PDF. The exact sitting date is not inferred from handwritten annotations or filename metadata.
 - Combined with the already catalogued Civil Engineering Paper V, these are separate papers within the same Assistant Engineer Civil mains sequence. Rights review remains required; no question text imported.
+
+
+- Additional Advt. 07/2020 Civil mains paper located: General Engineering Science Paper IV, code 27/AE/C/M-2022-4, Series A, serial 102101, 50 questions, 12 pages. Official final revised answer-key notice identifies the examination date as 14-10-2022. Direct PDF and key notice are recorded in the BPSC paper register/source notes.
