@@ -402,3 +402,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Records use unique IDs, chapter labels, four options, answer indices, explanations, original-practice source type and `historicalPYQClaim:false`.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and syllabus review is required before publication.
 - Updated tracked total: 266 records staged; 0 strictly verified; 60 published records from existing project; 206 pending review. Batch 004 remains staging-only.
+
+
+## Original BSEB practice batch 005 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-005.json`
+- 40 original MCQs: 10 Class 10 Mathematics, 10 Class 12 Accountancy, 10 Class 12 History and 10 Class 12 Geography.
+- Each record carries an original-practice source type, stable ID, four options, answer index, explanation and `historicalPYQClaim:false`.
+- Drafting was assistant-assisted; no runtime AI/API dependency is introduced into Exam Universe. Human subject-expert and syllabus review is required before release.
+- Updated collection totals: 306 staged, 0 strictly verified, 60 existing published records, 246 pending review. Batch 005 remains staging-only.
