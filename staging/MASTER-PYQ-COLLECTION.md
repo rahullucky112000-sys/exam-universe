@@ -478,3 +478,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 ### BPSC 69th CCE Prelims 2023 — key-only
 - Official provisional and final GS answer keys exist for the 30-09-2023 sitting, covering Series A–D. No direct official question booklet was located in this pass.
 - Keep both key PDFs as answer-key assets only; they do not increase question-bank record counts.
+
+
+## Original BSEB practice batch 013 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-013.json`
+- 40 original MCQs: 10 Class 10 Science, 10 Class 10 Social Science, 10 Class 12 Chemistry and 10 Class 12 Biology.
+- Structural QA across all thirteen original-practice batches confirms 500 original practice records, unique IDs, four options and valid answer indexes; no duplicate question stems found.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and current-syllabus review remains mandatory.
+- Updated tracked total: 626 staged, 0 strictly verified, 60 existing published records, 566 pending review. Batch 013 remains staging-only.
