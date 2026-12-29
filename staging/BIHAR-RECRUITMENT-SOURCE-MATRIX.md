@@ -124,3 +124,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
   - Mechanical Engineering: https://bssc.bihar.gov.in/Advertisement/JE-0411-QB-Mechanical.pdf — official notice maps CEM23 / serial 203218 to Mechanical Engineering; complete cover metadata still pending.
 - These are actual BSSC question-booklet source leads, not model papers. Exact question text remains unpublished pending rights review. No questions imported.
 - BSSC also exposes official 2018 answer-key PDFs for other recruitments (e.g. Utpad Rasayan Parikshak), but an answer key alone is not a question booklet. Do not count those as paper leads unless the matching official booklet is located.
+
+
+### BSSC 2018 Utpad Rasayan Parikshak — two official paper/key PDFs confirmed
+- Advt. 18010116, Utpad Rasayan Parikshak examination held 19-08-2018. Official notice/form PDF records the appeared candidates and the model-answer publication for booklet numbers 500313 (GK) and 400313 (Chemistry): https://bssc.bihar.gov.in/Advertisement/NOTICE%20%26%20FORM_2.PDF
+- General Knowledge & Numerical Ability, booklet serial 500313, 150 questions: https://bssc.bihar.gov.in/Advertisement/G.K%20%26%20N.A_M.A.PDF . The official model-answer pages are included in the same PDF after the question booklet.
+- Chemistry, booklet serial 400313, 150 questions: https://bssc.bihar.gov.in/Advertisement/CHEMISTRY_M.A.PDF . The official model-answer pages are included in the same PDF after the question booklet.
+- Keep model answers as a separate answer-key layer and match by booklet serial. No question text imported; rights review required.
