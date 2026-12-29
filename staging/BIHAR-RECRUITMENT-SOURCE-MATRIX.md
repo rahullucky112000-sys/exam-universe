@@ -285,3 +285,10 @@ This matrix records source discovery, not imported-question totals. Official PDF
 
 
 - Additional Advt. 07/2020 Civil mains paper located: General Engineering Science Paper IV, code 27/AE/C/M-2022-4, Series A, serial 102101, 50 questions, 12 pages. Official final revised answer-key notice identifies the examination date as 14-10-2022. Direct PDF and key notice are recorded in the BPSC paper register/source notes.
+
+
+### CSBC Driver Constable Advt. 02/2025 — completed exam, specimen OMR only
+- Official notice dated 18-11-2025 confirms the written examination was held 10-12-2025 in a single shift, 12:00–14:00, for Driver Constable Advt. 02/2025 (4,361 vacancies).
+- The notice's attached appendix is explicitly a specimen OMR sheet marked as a copy specimen; it shows a 100-answer grid and paragraph-copy field. It is not a question booklet or answer key.
+- The CSBC new portal's Advt. 02/2025 archive records written-exam result on 30-12-2025 and later PET/DET notices. No public official question-booklet PDF or answer-key PDF was found in the indexed archive reviewed. Keep candidate-specific access separate; do not count the OMR template as a paper.
+- Official notice: https://csbc-bih.bihar.gov.in/storage/notification/document/Notice%20-18-11-2025-Driver.pdf ; official Advt. 02/2025 archive: https://csbc-bih.bihar.gov.in/advertisement-by-group-details/52
