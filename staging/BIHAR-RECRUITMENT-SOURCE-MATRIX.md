@@ -155,3 +155,8 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Welfare Organiser and Lower Division Clerk (Sainik Kalyan), Advt. 02/25: official Set A paper https://bssc.bihar.gov.in/Advertisement/0225_SET-A.pdf; official model answer https://bssc.bihar.gov.in/Advertisement/0225_MODEL_ANS.pdf. Exam date and cover metadata pending.
 - Field Assistant (Agriculture Department), Advt. 03/25: official Set A paper https://bssc.bihar.gov.in/Advertisement/03_25_SET_A.pdf; official model answer https://bssc.bihar.gov.in/Advertisement/03_25_Model_Ans.pdf. Official BSSC notice dated 11-09-2025 confirms exam held 10-08-2025; official key covers Q1–150. Cover metadata pending direct inspection.
 - The 2025 paper and key PDFs are separate official assets; answer keys must be mapped by advertisement and set. All listed records remain source leads, not imported question text. Rights review required.
+
+
+### BSSC Office Attendant Mains 2026 — answer keys only, no question booklet found
+- BSSC published four Set A–D answer-key PDFs for Advt. 02/2022 Mains, exam date 26-05-2026: https://bssc.bihar.gov.in/Advertisement/02_2022_main_set_A.pdf and corresponding `_set_B.pdf`, `_set_C.pdf`, `_set_D.pdf`.
+- Each file is a one-page key grid for Q1–100, not a question booklet. Do not count as PYQ question text or infer question content from answers. A public official question booklet was not located in this pass.
