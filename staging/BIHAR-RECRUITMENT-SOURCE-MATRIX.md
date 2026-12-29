@@ -292,3 +292,11 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - The notice's attached appendix is explicitly a specimen OMR sheet marked as a copy specimen; it shows a 100-answer grid and paragraph-copy field. It is not a question booklet or answer key.
 - The CSBC new portal's Advt. 02/2025 archive records written-exam result on 30-12-2025 and later PET/DET notices. No public official question-booklet PDF or answer-key PDF was found in the indexed archive reviewed. Keep candidate-specific access separate; do not count the OMR template as a paper.
 - Official notice: https://csbc-bih.bihar.gov.in/storage/notification/document/Notice%20-18-11-2025-Driver.pdf ; official Advt. 02/2025 archive: https://csbc-bih.bihar.gov.in/advertisement-by-group-details/52
+
+
+### BPSSC — Police SI Advt. 02/2023, Advt. 05/2025 and older cycles
+- Official BPSSC notice index confirms Advt. 02/2023 Police SI cycle: preliminary notices in Nov–Dec 2023, prelim result 25-01-2024, mains examination notice for 25-02-2024, mains result 15-03-2024 and final result 09-07-2024. The reviewed official notice trail contains admit-card, centre-list and result documents, but no public permanent question-booklet PDF or official answer-key PDF was located.
+- Advt. 05/2025 Police SI: official index records the preliminary exam schedule/centre notices for 21-01-2026, prelim result 16-03-2026, and later mains/PET notices. Search of the official notice index and indexed PDF results found no public permanent question booklet or answer key. Candidate marks/result records are not question papers.
+- BPSSC e-admit-card notices contain specimen OMR instructions/templates, including paragraph-copy fields; these are answer-sheet practice materials, not question booklets.
+- Advt. 01/2019 result notice records historical incidents of question-booklet removal/social-media upload; third-party circulated scans are not official source provenance. Exclude those from verified PYQ until an official BPSC/BPSSC source is identified.
+- Official source: https://bpssc.bihar.gov.in/ ; examples of OMR-only notices: https://bpssc.bihar.gov.in/Notices/Notice%20E-Admit%20Card%20on%20website%203.pdf and https://bpssc.bihar.gov.in/Notices/NB-2024-02-01-01.pdf
