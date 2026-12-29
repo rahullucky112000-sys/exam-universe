@@ -112,13 +112,32 @@
         "38 BPSC 70th CCE re-exam questions: third-party transcription matched to official BPSC final key for the re-exam sitting; keep separate from the original 13-Dec-2024 sitting.",
         "Answer-key match does not prove transcription fidelity or republication rights; source-text audit and rights review remain open."
       ]
+    },
+    {
+      "batchId": "bseb-2027-practice-set-003",
+      "file": "question-import-batches/bseb-2027-practice-set-003.json",
+      "recordsStaged": 40,
+      "sourceDataset": "Exam Universe original practice",
+      "sourceDatasetUrl": "https://biharboardonline.com/",
+      "sourceLicense": "Original content by Exam Universe",
+      "attribution": "Exam Universe",
+      "verificationStatus": "editorial_review_required",
+      "learnerFacing": false,
+      "notes": [
+        "40 original MCQs: 10 Class 10 Hindi, 10 Class 10 English, 10 Class 12 Mathematics and 10 Class 12 Economics.",
+        "Syllabus-oriented original practice aligned broadly to BSEB 2027 objective format; not copied PYQs and not guaranteed exam predictions.",
+        "All 40 records pass structural shape checks; subject-expert answer and syllabus review is still required before publication.",
+        "Drafting was ChatGPT-assisted; Exam Universe itself has no runtime AI/API dependency."
+      ],
+      "authoringMethod": "Assistant-assisted original draft; requires human subject-expert review",
+      "runtimeAIDependency": false
     }
   ],
   "totals": {
-    "recordsStaged": 186,
+    "recordsStaged": 226,
     "recordsVerified": 0,
     "recordsPublished": 60,
-    "recordsPendingReview": 126,
+    "recordsPendingReview": 166,
     "recordsWithOfficialAnswerKeyMatched": 57,
     "recordsInExistingCompetitiveBank": 57,
     "recordsInBiharPYQReviewQueue": 9
@@ -127,6 +146,6 @@
     "Continue official source inventory and record exact PDF, exam date, set and answer-key provenance.",
     "Resolve lawful republication status and exact primary-paper provenance for all candidate PYQ transcriptions.",
     "Keep candidate PYQ, official model paper, original practice and benchmark/legal Q&A separate.",
-    "Run schema, duplicate, answer-index and source-integrity checks across all 186 staged records before expanding imports."
+    "Run schema, duplicate, answer-index and source-integrity checks across all 226 staged records before expanding imports."
   ]
 }
