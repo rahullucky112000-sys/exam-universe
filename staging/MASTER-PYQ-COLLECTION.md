@@ -324,3 +324,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added FAO Economics (code 44), Mathematics (code 45) and Statistics (code 46), each 3h/300 marks, exam 30-04-2025, with official serials recorded.
 - Added regular CCE optional Zoology (code 28, 100 questions, 24 pages). Keep it distinct from the FAO specialist papers.
 - The 70th CCE index has 42 entries; 31 direct official PDFs are now catalogued, with 11 entries unresolved.
+
+
+### BPSC 70th CCE Mains — language optional papers
+- Added Sanskrit, Pali and Maithili Language & Literature official papers (codes 33, 36 and 37 respectively), each with 100 questions and 29-04-2025 optional-paper date.
+- The 70th CCE paper index now has 34 direct official PDFs catalogued out of 42 entries; eight remain unresolved.
