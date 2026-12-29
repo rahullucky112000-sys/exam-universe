@@ -457,3 +457,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Unique IDs, four-option structure, answer indexes and duplicate-question checks pass across all ten original-practice batches.
 - Drafting was assistant-assisted; Exam Universe itself has no runtime AI/API dependency. Human subject-expert and syllabus review is mandatory.
 - Updated tracked total: 506 staged, 0 strictly verified, 60 existing published records, 446 pending review. Batch 010 remains staging-only.
+
+
+## Original BSEB practice batch 011 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-011.json`
+- 40 original Class 12 MCQs: 10 each for English, Hindi, Economics and Sociology.
+- Across the eleven original-practice batches, stable IDs, four-option structures and answer indexes pass structural checks; no duplicate question stems were found.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and current-syllabus review remains mandatory.
+- Updated tracked total: 546 staged, 0 strictly verified, 60 existing published records, 486 pending review. Batch 011 remains staging-only.
