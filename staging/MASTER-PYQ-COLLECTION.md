@@ -394,3 +394,11 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Each record has a stable ID, chapter, options, answer index, explanation, source label and `historicalPYQClaim:false`. This is original practice, not actual PYQ or official model-paper transcription.
 - Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. All 40 records require human subject-expert and syllabus review before release.
 - Import manifest updated: 226 total staged records, 0 strictly verified, 60 published/learner-facing records from existing project, 166 pending review. The 40 new records are staging-only and not published.
+
+
+## Original BSEB practice batch 004 — staging only
+- File: `question-import-batches/bseb-2027-practice-set-004.json`
+- 40 original MCQs: 10 Class 10 Science, 10 Class 12 Physics, 10 Class 12 Chemistry and 10 Class 12 Biology.
+- Records use unique IDs, chapter labels, four options, answer indices, explanations, original-practice source type and `historicalPYQClaim:false`.
+- Drafting was assistant-assisted; Exam Universe has no runtime AI/API dependency. Human subject-expert and syllabus review is required before publication.
+- Updated tracked total: 266 records staged; 0 strictly verified; 60 published records from existing project; 206 pending review. Batch 004 remains staging-only.
