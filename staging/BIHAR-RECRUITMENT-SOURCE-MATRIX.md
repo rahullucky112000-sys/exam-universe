@@ -324,3 +324,6 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - CSBC combined Advt. 03/2025 (Prohibition Constable, Jail Warder, Mobile Squad Constable): written-exam result notices were published 18-08-2026 for all three departments, confirming completed written examinations. Exact sitting date not inferred from result date. No public official question booklet or answer-key PDF surfaced in the indexed archive.
 - CSBC Constable Advt. 01/2026 (General Duty Close Cadre) and Advt. 02/2026 (Constable Operator): official written-result notices were published 18-08-2026. The notices reviewed provide result/selection trail, not question booklets; no public question-paper PDF or answer-key archive located in this pass.
 - These completed exam cycles expand the source audit only; exam dates, result dates and OMR templates are not question records.
+
+
+- Prohibition Constable Advt. 01/2022 (separate 76-vacancy cycle): official archive confirms written examination on 16-10-2022 and written-result/PET-shortlisting notices on 28-10-2022. No public question booklet or official answer-key PDF located; keep separate from Advt. 02/2022 and Advt. 02/2021.
