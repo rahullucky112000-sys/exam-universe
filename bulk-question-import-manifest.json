@@ -33,8 +33,9 @@
         "Statistics",
         "Physics"
       ],
-      "status": "candidate_needs_schema_and_license_review",
-      "notes": "Large but not exam-specific MCQ; Stack Exchange answers may vary in quality. Verify upstream item-level terms and attribution."
+      "status": "hold_upstream_stackexchange_terms_and_count_reconciliation",
+      "notes": "Dataset card states CC BY 4.0 and Stack Exchange-derived content. Reconcile configurations and avoid summing overlapping subsets. Check source post attribution and applicable Stack Exchange content licence/terms before redistribution; not exam-specific and mainly long-form Q&A. No rows imported.",
+      "currentObservedRows": "Dataset page reports 4,595,432 total rows; curated subsets include 1.6M default and smaller overlapping scales"
     },
     {
       "id": "multi-subject-mcq-training-pool",
@@ -67,8 +68,9 @@
       "subjects": [
         "Multiple subject domains; specialist content requires filtering"
       ],
-      "status": "candidate_needs_scope_and_quality_review",
-      "notes": "Filter for exam relevance and language quality; do not assume every row is suitable."
+      "status": "candidate_hold_human_review_and_item_level_rights_check",
+      "notes": "Dataset page reports CC BY 4.0 and 1,631,652 rows. Its card says evaluation used an LLM-as-a-judge; that alone does not prove questions were AI-generated. Inspect actual source/creation method, exclude AI-generated items, check subset provenance, translation quality, currentness and item-level rights. No rows imported.",
+      "currentObservedRows": "1,631,652 rows on dataset viewer (observed 2026-12-29)"
     },
     {
       "id": "milu",
@@ -81,8 +83,9 @@
       "subjects": [
         "41 subjects across STEM, humanities, social sciences and governance"
       ],
-      "status": "gated_access_request_required",
-      "notes": "Do not access/import until the user completes any required terms acceptance and access approval."
+      "status": "hold_gated_access_and_source_method_review",
+      "notes": "CC BY 4.0 is stated, but Hugging Face access requires a request/approval. Do not access/import until access is granted and terms accepted by the user. Review provenance and suitability; benchmark data is not automatically verified PYQ. No rows imported.",
+      "currentObservedRows": "79,617 MCQs described; 11 Indic languages including Hindi"
     },
     {
       "id": "exams-qa",
@@ -209,5 +212,13 @@
     "verified": 0,
     "publishedFromNewBulkDatasets": 0
   },
-  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded. New sources audited: Open Quiz Commons, OpenTriviaQA, LearnClash Open Trivia and HighSchoolBench-MCQ; none imported."
+  "note": "3 crore mission. Dataset claims are not imported records. LLM-generated datasets are excluded. New sources audited: Open Quiz Commons, OpenTriviaQA, LearnClash Open Trivia and HighSchoolBench-MCQ; none imported.",
+  "lastAuditAt": "2026-12-29",
+  "auditNotes": [
+    "BhashaBench-Multi viewer reports 1,631,652 rows; source-catalogue observation only, not imported Exam Universe records.",
+    "StackMathQA page reports 4,595,432 total rows while curated configurations include 1.6M and smaller subsets; configurations may overlap and must not be summed.",
+    "MILU describes 79,617 MCQs and CC BY 4.0, but dataset access requires a request/approval.",
+    "No candidate dataset rows were imported or counted as Exam Universe questions in this audit.",
+    "Only non-AI-generated content with clear provenance, redistribution rights, structural validation and human review may be considered."
+  ]
 }
