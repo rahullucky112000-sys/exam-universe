@@ -216,3 +216,9 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Official BSSC notice confirms Advt. 18010116, exam date 19-08-2018, and model answers for booklet serials 500313 (GK) and 400313 (Chemistry).
 - Official combined paper/key PDFs: `G.K & N.A_M.A.PDF` (General Knowledge & Numerical Ability, 150 questions) and `CHEMISTRY_M.A.PDF` (Chemistry, 150 questions). Exact links and booklet codes are in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`.
 - Question booklet and model-answer sections must be split into separate source layers; answers must be mapped by exact booklet serial. Rights review required; no question text imported.
+
+
+### BSSC Advt. 0111 limited clerk examination — three official subject booklets
+- The official Notice Board records Hindi, General Knowledge and Mathematics test-booklet/model-answer uploads on 20-09-2018 for Advt. 0111.
+- Direct official PDFs and exact metadata are recorded in `staging/BSSC-INDIVIDUAL-PAPER-LEADS.csv`. Hindi serial 100301 and GK serial 200329 are visible in official model-answer pages; Mathematics booklet serial remains OCR-unresolved.
+- Upload date is not treated as exam date. Split question booklet and answer key; rights review required. No question text imported.
