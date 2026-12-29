@@ -373,3 +373,8 @@ The repository currently tracks 186 records across distinct stores, not 186 veri
 - Added eight official BPSC PDFs: common Papers I–IV (English, Hindi, GS, General Engineering Science) plus Mechanical V/VI and Electrical V/VI. All contain 50 questions; page counts, booklet series and serials are recorded in the BPSC register.
 - Official revised key evidence confirms Paper IV exam date 14-10-2022. Dates for common Papers I–III and branch-specific papers remain unconfirmed; mechanical/electrical advertisement mapping remains pending.
 - Keep these distinct from the 2022 Civil-only AE paper series. No question text imported; rights review required.
+
+
+### BSSC Office Attendant Advt. 02/2022 Mains — 26-05-2026
+- Official Set A–D ideal-answer PDFs, each covering 100 questions, are catalogued as answer-key-only assets. The exam date is confirmed by the official objection form.
+- No public official question booklet was located. Do not count answer-key entries as question records or reconstruct missing question text.
