@@ -167,3 +167,8 @@ This matrix records source discovery, not imported-question totals. Official PDF
 - Official CSBC written-exam result notice confirms six sittings: 16-07-2025, 20-07-2025, 23-07-2025, 27-07-2025, 30-07-2025 and 03-08-2025, and total attendance; this confirms sittings, not six paper PDFs: https://csbc.bihar.gov.in/Advt/Results-01-2025-Written-Exam-for-PET.pdf
 - Official 2025 notice and earlier 2023/2024 documents expose specimen OMR sheets and instructions only (e.g. https://csbc.bihar.gov.in/Advt/NB-2023-09-11-01.pdf and https://csbc.bihar.gov.in/Advt/NB-2024-07-11-01.pdf). These are answer-sheet templates, not question booklets.
 - No public permanent official question booklet PDF or public answer-key PDF was located for Advt. 01/2025 in this pass. Do not count six sittings or OMR specimens as papers/questions.
+
+
+### BPSC archive false-positive filter — TRE 2023 model booklet is not an actual paper
+- Official archive PDF https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-07-11-05.pdf is headed “For Secondary School Social Science Teacher”, but the body is a model/template: question placeholders and a “MODEL” section with blank Q1–40 / H/1–40 / G/1–40 / E/1–40 / P/1–40 entries, not actual exam questions. Exclude from actual PYQ count and do not import as a question paper.
+- BPSC Question Booklets page https://bpsc.bihar.gov.in/question-booklets/ currently exposes an empty PDF selector and a TablePress activation message in rendered page text; it does not enumerate downloadable papers in this pass. The official FAQ identifies the archive route, but completeness remains unverified.
